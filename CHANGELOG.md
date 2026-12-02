@@ -1,3 +1,8 @@
+48.2.1 - 2026-12-02
+-------------------
+- Upgrade JReleaser to 1.27.0.
+- Make third_party license reports deterministic.
+
 48.2.0 - 2026-11-11
 -------------------
 - Add support for v26_2 of the Google Ads API.
