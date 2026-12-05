@@ -27,7 +27,7 @@ This project hosts the Java client library for the Google Ads API.
 
 ## Documentation
 
-Our documentation is available [here](https://developers.google.com/google-ads/api/docs/client-libs/java).
+See the [Google Ads API client library for Java documentation](https://developers.google.com/google-ads/api/docs/client-libs/java).
 
 ## Miscellaneous
 
@@ -39,9 +39,9 @@ Our documentation is available [here](https://developers.google.com/google-ads/a
 
 - https://github.com/googleads/google-ads-java/issues
 
-### API Documentation:
+### API documentation
 
-- https://developers.google.com/google-ads/api/docs
+- https://developers.google.com/google-ads/api
 
 ### Support
 
@@ -50,6 +50,5 @@ Our documentation is available [here](https://developers.google.com/google-ads/a
 ### Authors
 
 - [Josh Radcliff](https://github.com/jradcliff)
-- [Nick Birnie](https://github.com/nwbirnie)
-- [Devin Chasanoff](https://github.com/devchas)
+- [Natalie Ng](https://github.com/ngnatng)
 - [Sarah Botwinick Pollack](https://github.com/sarahcaseybot)
