@@ -25,7 +25,7 @@ Maven (`pom.xml`):
     <dependency>
       <groupId>com.google.api-ads</groupId>
       <artifactId>google-ads-bom</artifactId>
-      <version>48.2.0</version>
+      <version>48.2.1</version>
       <type>pom</type>
       <scope>import</scope>
     </dependency>
@@ -43,7 +43,7 @@ Maven (`pom.xml`):
 Gradle (`build.gradle`):
 
 ```groovy
-implementation platform('com.google.api-ads:google-ads-bom:48.2.0')
+implementation platform('com.google.api-ads:google-ads-bom:48.2.1')
 implementation 'com.google.api-ads:google-ads'
 ```
 
@@ -53,14 +53,14 @@ implementation 'com.google.api-ads:google-ads'
 <dependency>
   <groupId>com.google.api-ads</groupId>
   <artifactId>google-ads</artifactId>
-  <version>48.2.0</version>
+  <version>48.2.1</version>
 </dependency>
 ```
 
 ## Gradle dependency
 
 ```groovy
-implementation 'com.google.api-ads:google-ads:48.2.0'
+implementation 'com.google.api-ads:google-ads:48.2.1'
 ```
 
 ## Documentation
