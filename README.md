@@ -52,3 +52,8 @@ See the [Google Ads API client library for Java documentation](https://developer
 - [Josh Radcliff](https://github.com/jradcliff)
 - [Natalie Ng](https://github.com/ngnatng)
 - [Sarah Botwinick Pollack](https://github.com/sarahcaseybot)
+
+### Past authors
+
+- [Nick Birnie](https://github.com/nwbirnie)
+- [Devin Chasanoff](https://github.com/devchas)
