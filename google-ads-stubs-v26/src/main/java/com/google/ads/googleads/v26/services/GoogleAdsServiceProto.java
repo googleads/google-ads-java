@@ -357,989 +357,993 @@ public final class GoogleAdsServiceProto extends com.google.protobuf.GeneratedFi
       "gleads/v26/resources/paid_organic_search" +
       "_term_view.proto\032=google/ads/googleads/v" +
       "26/resources/parental_status_view.proto\032" +
-      "7google/ads/googleads/v26/resources/per_" +
-      "store_view.proto\032Ggoogle/ads/googleads/v" +
-      "26/resources/performance_max_placement_v" +
-      "iew.proto\032Bgoogle/ads/googleads/v26/reso" +
-      "urces/product_category_constant.proto\032;g" +
-      "oogle/ads/googleads/v26/resources/produc" +
-      "t_group_view.proto\0325google/ads/googleads" +
-      "/v26/resources/product_link.proto\032@googl" +
-      "e/ads/googleads/v26/resources/product_li" +
-      "nk_invitation.proto\032<google/ads/googlead" +
-      "s/v26/resources/qualifying_question.prot" +
-      "o\0327google/ads/googleads/v26/resources/re" +
-      "commendation.proto\032Dgoogle/ads/googleads" +
-      "/v26/resources/recommendation_subscripti" +
-      "on.proto\032;google/ads/googleads/v26/resou" +
-      "rces/remarketing_action.proto\032Cgoogle/ad" +
-      "s/googleads/v26/resources/search_lift_ke" +
-      "yword_bundle.proto\0329google/ads/googleads" +
-      "/v26/resources/search_term_view.proto\0329g" +
-      "oogle/ads/googleads/v26/resources/shared" +
-      "_criterion.proto\0323google/ads/googleads/v" +
-      "26/resources/shared_set.proto\032Bgoogle/ad" +
-      "s/googleads/v26/resources/shopping_perfo" +
-      "rmance_view.proto\0329google/ads/googleads/" +
-      "v26/resources/shopping_product.proto\032Hgo" +
-      "ogle/ads/googleads/v26/resources/smart_c" +
-      "ampaign_search_term_view.proto\032?google/a" +
-      "ds/googleads/v26/resources/smart_campaig" +
-      "n_setting.proto\032Agoogle/ads/googleads/v2" +
-      "6/resources/targeting_expansion_view.pro" +
-      "to\032Ggoogle/ads/googleads/v26/resources/t" +
-      "hird_party_app_analytics_link.proto\0327goo" +
-      "gle/ads/googleads/v26/resources/topic_co" +
-      "nstant.proto\0323google/ads/googleads/v26/r" +
-      "esources/topic_view.proto\032Cgoogle/ads/go" +
-      "ogleads/v26/resources/travel_activity_gr" +
-      "oup_view.proto\032Igoogle/ads/googleads/v26" +
-      "/resources/travel_activity_performance_v" +
-      "iew.proto\0326google/ads/googleads/v26/reso" +
-      "urces/user_interest.proto\0322google/ads/go" +
-      "ogleads/v26/resources/user_list.proto\032@g" +
-      "oogle/ads/googleads/v26/resources/user_l" +
-      "ist_customer_type.proto\032;google/ads/goog" +
-      "leads/v26/resources/user_location_view.p" +
-      "roto\032.google/ads/googleads/v26/resources" +
-      "/video.proto\032:google/ads/googleads/v26/r" +
-      "esources/video_enhancement.proto\0325google" +
-      "/ads/googleads/v26/resources/webpage_vie" +
-      "w.proto\032=google/ads/googleads/v26/resour" +
-      "ces/youtube_video_upload.proto\032Agoogle/a" +
-      "ds/googleads/v26/services/ad_group_ad_la" +
-      "bel_service.proto\032;google/ads/googleads/" +
-      "v26/services/ad_group_ad_service.proto\032>" +
-      "google/ads/googleads/v26/services/ad_gro" +
-      "up_asset_service.proto\032Egoogle/ads/googl" +
-      "eads/v26/services/ad_group_bid_modifier_" +
-      "service.proto\032Mgoogle/ads/googleads/v26/" +
-      "services/ad_group_criterion_customizer_s" +
-      "ervice.proto\032Hgoogle/ads/googleads/v26/s" +
-      "ervices/ad_group_criterion_label_service" +
-      ".proto\032Bgoogle/ads/googleads/v26/service" +
-      "s/ad_group_criterion_service.proto\032Cgoog" +
-      "le/ads/googleads/v26/services/ad_group_c" +
-      "ustomizer_service.proto\032>google/ads/goog" +
-      "leads/v26/services/ad_group_label_servic" +
-      "e.proto\0328google/ads/googleads/v26/servic" +
-      "es/ad_group_service.proto\032<google/ads/go" +
-      "ogleads/v26/services/ad_parameter_servic" +
-      "e.proto\0322google/ads/googleads/v26/servic" +
-      "es/ad_service.proto\032Agoogle/ads/googlead" +
-      "s/v26/services/asset_group_asset_service" +
-      ".proto\032Pgoogle/ads/googleads/v26/service" +
-      "s/asset_group_listing_group_filter_servi" +
+      "Egoogle/ads/googleads/v26/resources/part" +
+      "ner_match_user_list_view.proto\0327google/a" +
+      "ds/googleads/v26/resources/per_store_vie" +
+      "w.proto\032Ggoogle/ads/googleads/v26/resour" +
+      "ces/performance_max_placement_view.proto" +
+      "\032Bgoogle/ads/googleads/v26/resources/pro" +
+      "duct_category_constant.proto\032;google/ads" +
+      "/googleads/v26/resources/product_group_v" +
+      "iew.proto\0325google/ads/googleads/v26/reso" +
+      "urces/product_link.proto\032@google/ads/goo" +
+      "gleads/v26/resources/product_link_invita" +
+      "tion.proto\032<google/ads/googleads/v26/res" +
+      "ources/qualifying_question.proto\0327google" +
+      "/ads/googleads/v26/resources/recommendat" +
+      "ion.proto\032Dgoogle/ads/googleads/v26/reso" +
+      "urces/recommendation_subscription.proto\032" +
+      ";google/ads/googleads/v26/resources/rema" +
+      "rketing_action.proto\032Cgoogle/ads/googlea" +
+      "ds/v26/resources/search_lift_keyword_bun" +
+      "dle.proto\0329google/ads/googleads/v26/reso" +
+      "urces/search_term_view.proto\0329google/ads" +
+      "/googleads/v26/resources/shared_criterio" +
+      "n.proto\0323google/ads/googleads/v26/resour" +
+      "ces/shared_set.proto\032Bgoogle/ads/googlea" +
+      "ds/v26/resources/shopping_performance_vi" +
+      "ew.proto\0329google/ads/googleads/v26/resou" +
+      "rces/shopping_product.proto\032Hgoogle/ads/" +
+      "googleads/v26/resources/smart_campaign_s" +
+      "earch_term_view.proto\032?google/ads/google" +
+      "ads/v26/resources/smart_campaign_setting" +
+      ".proto\032Agoogle/ads/googleads/v26/resourc" +
+      "es/targeting_expansion_view.proto\032Ggoogl" +
+      "e/ads/googleads/v26/resources/third_part" +
+      "y_app_analytics_link.proto\0327google/ads/g" +
+      "oogleads/v26/resources/topic_constant.pr" +
+      "oto\0323google/ads/googleads/v26/resources/" +
+      "topic_view.proto\032Cgoogle/ads/googleads/v" +
+      "26/resources/travel_activity_group_view." +
+      "proto\032Igoogle/ads/googleads/v26/resource" +
+      "s/travel_activity_performance_view.proto" +
+      "\0326google/ads/googleads/v26/resources/use" +
+      "r_interest.proto\0322google/ads/googleads/v" +
+      "26/resources/user_list.proto\032@google/ads" +
+      "/googleads/v26/resources/user_list_custo" +
+      "mer_type.proto\032;google/ads/googleads/v26" +
+      "/resources/user_location_view.proto\032.goo" +
+      "gle/ads/googleads/v26/resources/video.pr" +
+      "oto\032:google/ads/googleads/v26/resources/" +
+      "video_enhancement.proto\0325google/ads/goog" +
+      "leads/v26/resources/webpage_view.proto\032=" +
+      "google/ads/googleads/v26/resources/youtu" +
+      "be_video_upload.proto\032Agoogle/ads/google" +
+      "ads/v26/services/ad_group_ad_label_servi" +
       "ce.proto\032;google/ads/googleads/v26/servi" +
-      "ces/asset_group_service.proto\032Bgoogle/ad" +
-      "s/googleads/v26/services/asset_group_sig" +
-      "nal_service.proto\0325google/ads/googleads/" +
-      "v26/services/asset_service.proto\032?google" +
-      "/ads/googleads/v26/services/asset_set_as" +
-      "set_service.proto\0329google/ads/googleads/" +
-      "v26/services/asset_set_service.proto\0328go" +
-      "ogle/ads/googleads/v26/services/audience" +
-      "_service.proto\032Fgoogle/ads/googleads/v26" +
-      "/services/bidding_data_exclusion_service" +
-      ".proto\032Ngoogle/ads/googleads/v26/service" +
-      "s/bidding_seasonality_adjustment_service" +
-      ".proto\032@google/ads/googleads/v26/service" +
-      "s/bidding_strategy_service.proto\032>google" +
-      "/ads/googleads/v26/services/campaign_ass" +
-      "et_service.proto\032Bgoogle/ads/googleads/v" +
-      "26/services/campaign_asset_set_service.p" +
-      "roto\032Egoogle/ads/googleads/v26/services/" +
-      "campaign_bid_modifier_service.proto\032?goo" +
-      "gle/ads/googleads/v26/services/campaign_" +
-      "budget_service.proto\032Hgoogle/ads/googlea" +
-      "ds/v26/services/campaign_conversion_goal" +
-      "_service.proto\032Bgoogle/ads/googleads/v26" +
-      "/services/campaign_criterion_service.pro" +
-      "to\032Cgoogle/ads/googleads/v26/services/ca" +
-      "mpaign_customizer_service.proto\032>google/" +
-      "ads/googleads/v26/services/campaign_draf" +
-      "t_service.proto\032>google/ads/googleads/v2" +
-      "6/services/campaign_group_service.proto\032" +
-      ">google/ads/googleads/v26/services/campa" +
-      "ign_label_service.proto\0328google/ads/goog" +
-      "leads/v26/services/campaign_service.prot" +
-      "o\032Cgoogle/ads/googleads/v26/services/cam" +
-      "paign_shared_set_service.proto\032Agoogle/a" +
-      "ds/googleads/v26/services/conversion_act" +
-      "ion_service.proto\032Jgoogle/ads/googleads/" +
-      "v26/services/conversion_custom_variable_" +
-      "service.proto\032Ogoogle/ads/googleads/v26/" +
-      "services/conversion_goal_campaign_config" +
-      "_service.proto\032Egoogle/ads/googleads/v26" +
-      "/services/conversion_value_rule_service." +
-      "proto\032Igoogle/ads/googleads/v26/services" +
-      "/conversion_value_rule_set_service.proto" +
-      "\032Fgoogle/ads/googleads/v26/services/cust" +
-      "om_conversion_goal_service.proto\032>google" +
-      "/ads/googleads/v26/services/customer_ass" +
-      "et_service.proto\032Ogoogle/ads/googleads/v" +
-      "26/services/customer_budget_network_sett" +
-      "ing_service.proto\032Hgoogle/ads/googleads/" +
-      "v26/services/customer_conversion_goal_se" +
-      "rvice.proto\032Cgoogle/ads/googleads/v26/se" +
-      "rvices/customer_customizer_service.proto" +
-      "\032>google/ads/googleads/v26/services/cust" +
-      "omer_label_service.proto\032Kgoogle/ads/goo" +
-      "gleads/v26/services/customer_negative_cr" +
-      "iterion_service.proto\0328google/ads/google" +
-      "ads/v26/services/customer_service.proto\032" +
-      "Dgoogle/ads/googleads/v26/services/custo" +
-      "mizer_attribute_service.proto\032>google/ad" +
-      "s/googleads/v26/services/experiment_arm_" +
-      "service.proto\032:google/ads/googleads/v26/" +
-      "services/experiment_service.proto\032Mgoogl" +
-      "e/ads/googleads/v26/services/keyword_pla" +
-      "n_ad_group_keyword_service.proto\032Egoogle",
-      "/ads/googleads/v26/services/keyword_plan" +
-      "_ad_group_service.proto\032Mgoogle/ads/goog" +
-      "leads/v26/services/keyword_plan_campaign" +
-      "_keyword_service.proto\032Egoogle/ads/googl" +
-      "eads/v26/services/keyword_plan_campaign_" +
-      "service.proto\032<google/ads/googleads/v26/" +
-      "services/keyword_plan_service.proto\0325goo" +
-      "gle/ads/googleads/v26/services/label_ser" +
-      "vice.proto\032Kgoogle/ads/googleads/v26/ser" +
-      "vices/recommendation_subscription_servic" +
+      "ces/ad_group_ad_service.proto\032>google/ad" +
+      "s/googleads/v26/services/ad_group_asset_" +
+      "service.proto\032Egoogle/ads/googleads/v26/" +
+      "services/ad_group_bid_modifier_service.p" +
+      "roto\032Mgoogle/ads/googleads/v26/services/" +
+      "ad_group_criterion_customizer_service.pr" +
+      "oto\032Hgoogle/ads/googleads/v26/services/a" +
+      "d_group_criterion_label_service.proto\032Bg" +
+      "oogle/ads/googleads/v26/services/ad_grou" +
+      "p_criterion_service.proto\032Cgoogle/ads/go" +
+      "ogleads/v26/services/ad_group_customizer" +
+      "_service.proto\032>google/ads/googleads/v26" +
+      "/services/ad_group_label_service.proto\0328" +
+      "google/ads/googleads/v26/services/ad_gro" +
+      "up_service.proto\032<google/ads/googleads/v" +
+      "26/services/ad_parameter_service.proto\0322" +
+      "google/ads/googleads/v26/services/ad_ser" +
+      "vice.proto\032Agoogle/ads/googleads/v26/ser" +
+      "vices/asset_group_asset_service.proto\032Pg" +
+      "oogle/ads/googleads/v26/services/asset_g" +
+      "roup_listing_group_filter_service.proto\032" +
+      ";google/ads/googleads/v26/services/asset" +
+      "_group_service.proto\032Bgoogle/ads/googlea" +
+      "ds/v26/services/asset_group_signal_servi" +
+      "ce.proto\0325google/ads/googleads/v26/servi" +
+      "ces/asset_service.proto\032?google/ads/goog" +
+      "leads/v26/services/asset_set_asset_servi" +
+      "ce.proto\0329google/ads/googleads/v26/servi" +
+      "ces/asset_set_service.proto\0328google/ads/" +
+      "googleads/v26/services/audience_service." +
+      "proto\032Fgoogle/ads/googleads/v26/services" +
+      "/bidding_data_exclusion_service.proto\032Ng" +
+      "oogle/ads/googleads/v26/services/bidding" +
+      "_seasonality_adjustment_service.proto\032@g" +
+      "oogle/ads/googleads/v26/services/bidding" +
+      "_strategy_service.proto\032>google/ads/goog" +
+      "leads/v26/services/campaign_asset_servic" +
       "e.proto\032Bgoogle/ads/googleads/v26/servic" +
-      "es/remarketing_action_service.proto\032@goo" +
-      "gle/ads/googleads/v26/services/shared_cr" +
-      "iterion_service.proto\032:google/ads/google" +
-      "ads/v26/services/shared_set_service.prot" +
-      "o\032Fgoogle/ads/googleads/v26/services/sma" +
-      "rt_campaign_setting_service.proto\0329googl" +
-      "e/ads/googleads/v26/services/user_list_s" +
-      "ervice.proto\032\034google/api/annotations.pro" +
-      "to\032\027google/api/client.proto\032\037google/api/" +
-      "field_behavior.proto\032 google/protobuf/fi" +
-      "eld_mask.proto\032\027google/rpc/status.proto\"" +
-      "\322\001\n\026SearchGoogleAdsRequest\022\031\n\013customer_i" +
-      "d\030\001 \001(\tB\004\342A\001\002\022\023\n\005query\030\002 \001(\tB\004\342A\001\002\022\022\n\npa" +
-      "ge_token\030\003 \001(\t\022\021\n\tpage_size\030\004 \001(\005\022\025\n\rval" +
-      "idate_only\030\005 \001(\010\022J\n\017search_settings\030\n \001(" +
-      "\01321.google.ads.googleads.v26.services.Se" +
-      "archSettings\"\373\002\n\027SearchGoogleAdsResponse" +
-      "\022@\n\007results\030\001 \003(\0132/.google.ads.googleads" +
-      ".v26.services.GoogleAdsRow\022\027\n\017next_page_" +
-      "token\030\002 \001(\t\022\033\n\023total_results_count\030\003 \001(\003" +
-      "\022.\n\nfield_mask\030\005 \001(\0132\032.google.protobuf.F" +
-      "ieldMask\022D\n\013summary_row\030\006 \001(\0132/.google.a" +
-      "ds.googleads.v26.services.GoogleAdsRow\022\"" +
-      "\n\032query_resource_consumption\030\010 \001(\003\022N\n\021me" +
-      "tric_attributes\030\r \003(\01323.google.ads.googl" +
-      "eads.v26.services.MetricAttributes\"\264\001\n\034S" +
-      "earchGoogleAdsStreamRequest\022\031\n\013customer_" +
-      "id\030\001 \001(\tB\004\342A\001\002\022\023\n\005query\030\002 \001(\tB\004\342A\001\002\022d\n\023s" +
-      "ummary_row_setting\030\003 \001(\0162G.google.ads.go" +
-      "ogleads.v26.enums.SummaryRowSettingEnum." +
-      "SummaryRowSetting\"\337\002\n\035SearchGoogleAdsStr" +
-      "eamResponse\022@\n\007results\030\001 \003(\0132/.google.ad" +
-      "s.googleads.v26.services.GoogleAdsRow\022.\n" +
-      "\nfield_mask\030\002 \001(\0132\032.google.protobuf.Fiel" +
-      "dMask\022D\n\013summary_row\030\003 \001(\0132/.google.ads." +
-      "googleads.v26.services.GoogleAdsRow\022\022\n\nr" +
-      "equest_id\030\004 \001(\t\022\"\n\032query_resource_consum" +
-      "ption\030\006 \001(\003\022N\n\021metric_attributes\030\013 \003(\01323" +
-      ".google.ads.googleads.v26.services.Metri" +
-      "cAttributes\"\357\202\001\n\014GoogleAdsRow\022I\n\016account" +
-      "_budget\030* \001(\01321.google.ads.googleads.v26" +
-      ".resources.AccountBudget\022Z\n\027account_budg" +
-      "et_proposal\030+ \001(\01329.google.ads.googleads" +
-      ".v26.resources.AccountBudgetProposal\022F\n\014" +
-      "account_link\030\217\001 \001(\0132/.google.ads.googlea" +
-      "ds.v26.resources.AccountLink\0223\n\002ad\030\343\001 \001(" +
-      "\0132&.google.ads.googleads.v26.resources.A" +
-      "d\022=\n\010ad_group\030\003 \001(\0132+.google.ads.googlea" +
-      "ds.v26.resources.AdGroup\022B\n\013ad_group_ad\030" +
-      "\020 \001(\0132-.google.ads.googleads.v26.resourc" +
-      "es.AdGroupAd\022n\n\"ad_group_ad_asset_combin" +
-      "ation_view\030\301\001 \001(\0132A.google.ads.googleads" +
-      ".v26.resources.AdGroupAdAssetCombination" +
-      "View\022\\\n\030app_top_combination_view\030\367\001 \001(\0132" +
-      "9.google.ads.googleads.v26.resources.App" +
-      "TopCombinationView\022W\n\026ad_group_ad_asset_" +
-      "view\030\203\001 \001(\01326.google.ads.googleads.v26.r" +
-      "esources.AdGroupAdAssetView\022M\n\021ad_group_" +
-      "ad_label\030x \001(\01322.google.ads.googleads.v2" +
-      "6.resources.AdGroupAdLabel\022I\n\016ad_group_a" +
-      "sset\030\232\001 \001(\01320.google.ads.googleads.v26.r" +
-      "esources.AdGroupAsset\022P\n\022ad_group_asset_" +
-      "set\030\304\001 \001(\01323.google.ads.googleads.v26.re" +
-      "sources.AdGroupAssetSet\022W\n\026ad_group_audi" +
-      "ence_view\0309 \001(\01327.google.ads.googleads.v" +
-      "26.resources.AdGroupAudienceView\022U\n\025ad_g" +
-      "roup_bid_modifier\030\030 \001(\01326.google.ads.goo" +
-      "gleads.v26.resources.AdGroupBidModifier\022" +
-      "P\n\022ad_group_criterion\030\021 \001(\01324.google.ads" +
-      ".googleads.v26.resources.AdGroupCriterio" +
-      "n\022f\n\035ad_group_criterion_customizer\030\273\001 \001(" +
-      "\0132>.google.ads.googleads.v26.resources.A" +
-      "dGroupCriterionCustomizer\022[\n\030ad_group_cr" +
-      "iterion_label\030y \001(\01329.google.ads.googlea" +
-      "ds.v26.resources.AdGroupCriterionLabel\022e" +
-      "\n\035ad_group_criterion_simulation\030n \001(\0132>." +
-      "google.ads.googleads.v26.resources.AdGro" +
-      "upCriterionSimulation\022S\n\023ad_group_custom" +
-      "izer\030\271\001 \001(\01325.google.ads.googleads.v26.r" +
-      "esources.AdGroupCustomizer\022H\n\016ad_group_l" +
-      "abel\030s \001(\01320.google.ads.googleads.v26.re" +
-      "sources.AdGroupLabel\022R\n\023ad_group_simulat" +
-      "ion\030k \001(\01325.google.ads.googleads.v26.res" +
-      "ources.AdGroupSimulation\022F\n\014ad_parameter" +
-      "\030\202\001 \001(\0132/.google.ads.googleads.v26.resou" +
-      "rces.AdParameter\022H\n\016age_range_view\0300 \001(\013" +
-      "20.google.ads.googleads.v26.resources.Ag" +
-      "eRangeView\022L\n\020ad_schedule_view\030Y \001(\01322.g" +
-      "oogle.ads.googleads.v26.resources.AdSche" +
-      "duleView\022u\n&ai_max_search_term_ad_combin" +
-      "ation_view\030\362\001 \001(\0132D.google.ads.googleads" +
-      ".v26.resources.AiMaxSearchTermAdCombinat" +
-      "ionView\022K\n\017domain_category\030[ \001(\01322.googl" +
-      "e.ads.googleads.v26.resources.DomainCate" +
-      "gory\0228\n\005asset\030i \001(\0132).google.ads.googlea" +
-      "ds.v26.resources.Asset\022V\n\025asset_field_ty" +
-      "pe_view\030\250\001 \001(\01326.google.ads.googleads.v2" +
-      "6.resources.AssetFieldTypeView\022d\n\034channe" +
-      "l_aggregate_asset_view\030\336\001 \001(\0132=.google.a" +
-      "ds.googleads.v26.resources.ChannelAggreg" +
-      "ateAssetView\022f\n\035campaign_aggregate_asset" +
-      "_view\030\340\001 \001(\0132>.google.ads.googleads.v26." +
-      "resources.CampaignAggregateAssetView\022O\n\021" +
-      "asset_group_asset\030\255\001 \001(\01323.google.ads.go" +
-      "ogleads.v26.resources.AssetGroupAsset\022Q\n" +
-      "\022asset_group_signal\030\277\001 \001(\01324.google.ads." +
-      "googleads.v26.resources.AssetGroupSignal" +
-      "\022k\n asset_group_listing_group_filter\030\266\001 " +
-      "\001(\0132@.google.ads.googleads.v26.resources" +
-      ".AssetGroupListingGroupFilter\022g\n\036asset_g" +
-      "roup_product_group_view\030\275\001 \001(\0132>.google." +
-      "ads.googleads.v26.resources.AssetGroupPr" +
-      "oductGroupView\022k\n asset_group_top_combin" +
-      "ation_view\030\307\001 \001(\0132@.google.ads.googleads" +
-      ".v26.resources.AssetGroupTopCombinationV" +
-      "iew\022D\n\013asset_group\030\254\001 \001(\0132..google.ads.g" +
-      "oogleads.v26.resources.AssetGroup\022K\n\017ass" +
-      "et_set_asset\030\264\001 \001(\01321.google.ads.googlea" +
-      "ds.v26.resources.AssetSetAsset\022@\n\tasset_" +
-      "set\030\263\001 \001(\0132,.google.ads.googleads.v26.re" +
-      "sources.AssetSet\022R\n\023asset_set_type_view\030" +
-      "\305\001 \001(\01324.google.ads.googleads.v26.resour" +
-      "ces.AssetSetTypeView\022@\n\tbatch_job\030\213\001 \001(\013" +
-      "2,.google.ads.googleads.v26.resources.Ba" +
-      "tchJob\022Y\n\026bidding_data_exclusion\030\237\001 \001(\0132" +
-      "8.google.ads.googleads.v26.resources.Bid" +
-      "dingDataExclusion\022i\n\036bidding_seasonality" +
-      "_adjustment\030\240\001 \001(\0132@.google.ads.googlead" +
-      "s.v26.resources.BiddingSeasonalityAdjust" +
-      "ment\022M\n\020bidding_strategy\030\022 \001(\01323.google." +
-      "ads.googleads.v26.resources.BiddingStrat" +
-      "egy\022c\n\033bidding_strategy_simulation\030\236\001 \001(" +
-      "\0132=.google.ads.googleads.v26.resources.B" +
-      "iddingStrategySimulation\022G\n\rbilling_setu" +
-      "p\030) \001(\01320.google.ads.googleads.v26.resou" +
-      "rces.BillingSetup\022@\n\tcall_view\030\230\001 \001(\0132,." +
-      "google.ads.googleads.v26.resources.CallV" +
-      "iew\022K\n\017campaign_budget\030\023 \001(\01322.google.ad" +
-      "s.googleads.v26.resources.CampaignBudget" +
-      "\022>\n\010campaign\030\002 \001(\0132,.google.ads.googlead" +
-      "s.v26.resources.Campaign\022J\n\016campaign_ass" +
-      "et\030\216\001 \001(\01321.google.ads.googleads.v26.res" +
-      "ources.CampaignAsset\022Q\n\022campaign_asset_s" +
-      "et\030\265\001 \001(\01324.google.ads.googleads.v26.res" +
-      "ources.CampaignAssetSet\022X\n\026campaign_audi" +
-      "ence_view\030E \001(\01328.google.ads.googleads.v" +
-      "26.resources.CampaignAudienceView\022V\n\025cam" +
-      "paign_bid_modifier\030\032 \001(\01327.google.ads.go" +
-      "ogleads.v26.resources.CampaignBidModifie" +
-      "r\022]\n\030campaign_conversion_goal\030\257\001 \001(\0132:.g" +
-      "oogle.ads.googleads.v26.resources.Campai" +
-      "gnConversionGoal\022Q\n\022campaign_criterion\030\024" +
-      " \001(\01325.google.ads.googleads.v26.resource" +
-      "s.CampaignCriterion\022T\n\023campaign_customiz" +
-      "er\030\272\001 \001(\01326.google.ads.googleads.v26.res" +
-      "ources.CampaignCustomizer\022I\n\016campaign_dr" +
-      "aft\0301 \001(\01321.google.ads.googleads.v26.res" +
-      "ources.CampaignDraft\022I\n\016campaign_group\030\031" +
+      "es/campaign_asset_set_service.proto\032Egoo" +
+      "gle/ads/googleads/v26/services/campaign_" +
+      "bid_modifier_service.proto\032?google/ads/g" +
+      "oogleads/v26/services/campaign_budget_se" +
+      "rvice.proto\032Hgoogle/ads/googleads/v26/se" +
+      "rvices/campaign_conversion_goal_service." +
+      "proto\032Bgoogle/ads/googleads/v26/services" +
+      "/campaign_criterion_service.proto\032Cgoogl" +
+      "e/ads/googleads/v26/services/campaign_cu" +
+      "stomizer_service.proto\032>google/ads/googl" +
+      "eads/v26/services/campaign_draft_service" +
+      ".proto\032>google/ads/googleads/v26/service" +
+      "s/campaign_group_service.proto\032>google/a" +
+      "ds/googleads/v26/services/campaign_label" +
+      "_service.proto\0328google/ads/googleads/v26" +
+      "/services/campaign_service.proto\032Cgoogle" +
+      "/ads/googleads/v26/services/campaign_sha" +
+      "red_set_service.proto\032Agoogle/ads/google" +
+      "ads/v26/services/conversion_action_servi" +
+      "ce.proto\032Jgoogle/ads/googleads/v26/servi" +
+      "ces/conversion_custom_variable_service.p" +
+      "roto\032Ogoogle/ads/googleads/v26/services/" +
+      "conversion_goal_campaign_config_service." +
+      "proto\032Egoogle/ads/googleads/v26/services" +
+      "/conversion_value_rule_service.proto\032Igo" +
+      "ogle/ads/googleads/v26/services/conversi" +
+      "on_value_rule_set_service.proto\032Fgoogle/" +
+      "ads/googleads/v26/services/custom_conver" +
+      "sion_goal_service.proto\032>google/ads/goog" +
+      "leads/v26/services/customer_asset_servic" +
+      "e.proto\032Ogoogle/ads/googleads/v26/servic" +
+      "es/customer_budget_network_setting_servi" +
+      "ce.proto\032Hgoogle/ads/googleads/v26/servi" +
+      "ces/customer_conversion_goal_service.pro" +
+      "to\032Cgoogle/ads/googleads/v26/services/cu" +
+      "stomer_customizer_service.proto\032>google/" +
+      "ads/googleads/v26/services/customer_labe" +
+      "l_service.proto\032Kgoogle/ads/googleads/v2" +
+      "6/services/customer_negative_criterion_s" +
+      "ervice.proto\0328google/ads/googleads/v26/s" +
+      "ervices/customer_service.proto\032Dgoogle/a" +
+      "ds/googleads/v26/services/customizer_att" +
+      "ribute_service.proto\032>google/ads/googlea" +
+      "ds/v26/services/experiment_arm_service.p" +
+      "roto\032:google/ads/googleads/v26/services/" +
+      "experiment_service.proto\032Mgoogle/ads/goo",
+      "gleads/v26/services/keyword_plan_ad_grou" +
+      "p_keyword_service.proto\032Egoogle/ads/goog" +
+      "leads/v26/services/keyword_plan_ad_group" +
+      "_service.proto\032Mgoogle/ads/googleads/v26" +
+      "/services/keyword_plan_campaign_keyword_" +
+      "service.proto\032Egoogle/ads/googleads/v26/" +
+      "services/keyword_plan_campaign_service.p" +
+      "roto\032<google/ads/googleads/v26/services/" +
+      "keyword_plan_service.proto\0325google/ads/g" +
+      "oogleads/v26/services/label_service.prot" +
+      "o\032Kgoogle/ads/googleads/v26/services/rec" +
+      "ommendation_subscription_service.proto\032B" +
+      "google/ads/googleads/v26/services/remark" +
+      "eting_action_service.proto\032@google/ads/g" +
+      "oogleads/v26/services/shared_criterion_s" +
+      "ervice.proto\032:google/ads/googleads/v26/s" +
+      "ervices/shared_set_service.proto\032Fgoogle" +
+      "/ads/googleads/v26/services/smart_campai" +
+      "gn_setting_service.proto\0329google/ads/goo" +
+      "gleads/v26/services/user_list_service.pr" +
+      "oto\032\034google/api/annotations.proto\032\027googl" +
+      "e/api/client.proto\032\037google/api/field_beh" +
+      "avior.proto\032 google/protobuf/field_mask." +
+      "proto\032\027google/rpc/status.proto\"\322\001\n\026Searc" +
+      "hGoogleAdsRequest\022\031\n\013customer_id\030\001 \001(\tB\004" +
+      "\342A\001\002\022\023\n\005query\030\002 \001(\tB\004\342A\001\002\022\022\n\npage_token\030" +
+      "\003 \001(\t\022\021\n\tpage_size\030\004 \001(\005\022\025\n\rvalidate_onl" +
+      "y\030\005 \001(\010\022J\n\017search_settings\030\n \001(\01321.googl" +
+      "e.ads.googleads.v26.services.SearchSetti" +
+      "ngs\"\373\002\n\027SearchGoogleAdsResponse\022@\n\007resul" +
+      "ts\030\001 \003(\0132/.google.ads.googleads.v26.serv" +
+      "ices.GoogleAdsRow\022\027\n\017next_page_token\030\002 \001" +
+      "(\t\022\033\n\023total_results_count\030\003 \001(\003\022.\n\nfield" +
+      "_mask\030\005 \001(\0132\032.google.protobuf.FieldMask\022" +
+      "D\n\013summary_row\030\006 \001(\0132/.google.ads.google" +
+      "ads.v26.services.GoogleAdsRow\022\"\n\032query_r" +
+      "esource_consumption\030\010 \001(\003\022N\n\021metric_attr" +
+      "ibutes\030\r \003(\01323.google.ads.googleads.v26." +
+      "services.MetricAttributes\"\264\001\n\034SearchGoog" +
+      "leAdsStreamRequest\022\031\n\013customer_id\030\001 \001(\tB" +
+      "\004\342A\001\002\022\023\n\005query\030\002 \001(\tB\004\342A\001\002\022d\n\023summary_ro" +
+      "w_setting\030\003 \001(\0162G.google.ads.googleads.v" +
+      "26.enums.SummaryRowSettingEnum.SummaryRo" +
+      "wSetting\"\337\002\n\035SearchGoogleAdsStreamRespon" +
+      "se\022@\n\007results\030\001 \003(\0132/.google.ads.googlea" +
+      "ds.v26.services.GoogleAdsRow\022.\n\nfield_ma" +
+      "sk\030\002 \001(\0132\032.google.protobuf.FieldMask\022D\n\013" +
+      "summary_row\030\003 \001(\0132/.google.ads.googleads" +
+      ".v26.services.GoogleAdsRow\022\022\n\nrequest_id" +
+      "\030\004 \001(\t\022\"\n\032query_resource_consumption\030\006 \001" +
+      "(\003\022N\n\021metric_attributes\030\013 \003(\01323.google.a" +
+      "ds.googleads.v26.services.MetricAttribut" +
+      "es\"\324\203\001\n\014GoogleAdsRow\022I\n\016account_budget\030*" +
       " \001(\01321.google.ads.googleads.v26.resource" +
-      "s.CampaignGroup\022U\n\024campaign_goal_config\030" +
-      "\354\001 \001(\01326.google.ads.googleads.v26.resour" +
-      "ces.CampaignGoalConfig\022I\n\016campaign_label" +
-      "\030l \001(\01321.google.ads.googleads.v26.resour" +
-      "ces.CampaignLabel\022d\n\034campaign_search_ter" +
-      "m_insight\030\314\001 \001(\0132=.google.ads.googleads." +
-      "v26.resources.CampaignSearchTermInsight\022" +
-      "^\n\031campaign_search_term_view\030\363\001 \001(\0132:.go" +
-      "ogle.ads.googleads.v26.resources.Campaig" +
-      "nSearchTermView\022R\n\023campaign_shared_set\030\036" +
-      " \001(\01325.google.ads.googleads.v26.resource" +
-      "s.CampaignSharedSet\022T\n\023campaign_simulati" +
-      "on\030\235\001 \001(\01326.google.ads.googleads.v26.res" +
-      "ources.CampaignSimulation\022M\n\020carrier_con" +
-      "stant\030B \001(\01323.google.ads.googleads.v26.r" +
-      "esources.CarrierConstant\022T\n\024cart_data_sa" +
-      "les_view\030\335\001 \001(\01325.google.ads.googleads.v" +
-      "26.resources.CartDataSalesView\022F\n\014change" +
-      "_event\030\221\001 \001(\0132/.google.ads.googleads.v26" +
-      ".resources.ChangeEvent\022G\n\rchange_status\030" +
-      "% \001(\01320.google.ads.googleads.v26.resourc" +
-      "es.ChangeStatus\022P\n\021combined_audience\030\224\001 " +
-      "\001(\01324.google.ads.googleads.v26.resources" +
-      ".CombinedAudience\022?\n\010audience\030\276\001 \001(\0132,.g" +
-      "oogle.ads.googleads.v26.resources.Audien" +
-      "ce\022O\n\021conversion_action\030g \001(\01324.google.a" +
-      "ds.googleads.v26.resources.ConversionAct" +
-      "ion\022a\n\032conversion_custom_variable\030\231\001 \001(\013" +
-      "2<.google.ads.googleads.v26.resources.Co" +
-      "nversionCustomVariable\022j\n\037conversion_goa" +
-      "l_campaign_config\030\261\001 \001(\0132@.google.ads.go" +
-      "ogleads.v26.resources.ConversionGoalCamp" +
-      "aignConfig\022W\n\025conversion_value_rule\030\244\001 \001" +
-      "(\01327.google.ads.googleads.v26.resources." +
-      "ConversionValueRule\022^\n\031conversion_value_" +
-      "rule_set\030\245\001 \001(\0132:.google.ads.googleads.v" +
-      "26.resources.ConversionValueRuleSet\022A\n\nc" +
-      "lick_view\030z \001(\0132-.google.ads.googleads.v" +
-      "26.resources.ClickView\022P\n\021currency_const" +
-      "ant\030\206\001 \001(\01324.google.ads.googleads.v26.re" +
-      "sources.CurrencyConstant\022L\n\017custom_audie" +
-      "nce\030\223\001 \001(\01322.google.ads.googleads.v26.re" +
-      "sources.CustomAudience\022Y\n\026custom_convers" +
-      "ion_goal\030\260\001 \001(\01328.google.ads.googleads.v" +
-      "26.resources.CustomConversionGoal\022K\n\017cus" +
-      "tom_interest\030h \001(\01322.google.ads.googlead" +
-      "s.v26.resources.CustomInterest\022>\n\010custom" +
-      "er\030\001 \001(\0132,.google.ads.googleads.v26.reso" +
-      "urces.Customer\022J\n\016customer_asset\030\233\001 \001(\0132" +
-      "1.google.ads.googleads.v26.resources.Cus" +
-      "tomerAsset\022Q\n\022customer_asset_set\030\303\001 \001(\0132" +
-      "4.google.ads.googleads.v26.resources.Cus" +
-      "tomerAssetSet\022j\n\037customer_budget_network" +
-      "_setting\030\214\002 \001(\0132@.google.ads.googleads.v" +
-      "26.resources.CustomerBudgetNetworkSettin" +
-      "g\022c\n\033accessible_bidding_strategy\030\251\001 \001(\0132" +
-      "=.google.ads.googleads.v26.resources.Acc" +
-      "essibleBiddingStrategy\022T\n\023customer_custo" +
-      "mizer\030\270\001 \001(\01326.google.ads.googleads.v26." +
-      "resources.CustomerCustomizer\022V\n\025customer" +
-      "_manager_link\030= \001(\01327.google.ads.googlea" +
-      "ds.v26.resources.CustomerManagerLink\022T\n\024" +
-      "customer_client_link\030> \001(\01326.google.ads." +
-      "googleads.v26.resources.CustomerClientLi" +
-      "nk\022K\n\017customer_client\030F \001(\01322.google.ads" +
-      ".googleads.v26.resources.CustomerClient\022" +
-      "]\n\030customer_conversion_goal\030\256\001 \001(\0132:.goo" +
-      "gle.ads.googleads.v26.resources.Customer" +
-      "ConversionGoal\022I\n\016customer_label\030| \001(\01321" +
-      ".google.ads.googleads.v26.resources.Cust" +
-      "omerLabel\022b\n\033customer_negative_criterion" +
-      "\030X \001(\0132=.google.ads.googleads.v26.resour" +
-      "ces.CustomerNegativeCriterion\022d\n\034custome" +
-      "r_search_term_insight\030\315\001 \001(\0132=.google.ad" +
-      "s.googleads.v26.resources.CustomerSearch" +
-      "TermInsight\022U\n\024customer_user_access\030\222\001 \001" +
+      "s.AccountBudget\022Z\n\027account_budget_propos" +
+      "al\030+ \001(\01329.google.ads.googleads.v26.reso" +
+      "urces.AccountBudgetProposal\022F\n\014account_l" +
+      "ink\030\217\001 \001(\0132/.google.ads.googleads.v26.re" +
+      "sources.AccountLink\0223\n\002ad\030\343\001 \001(\0132&.googl" +
+      "e.ads.googleads.v26.resources.Ad\022=\n\010ad_g" +
+      "roup\030\003 \001(\0132+.google.ads.googleads.v26.re" +
+      "sources.AdGroup\022B\n\013ad_group_ad\030\020 \001(\0132-.g" +
+      "oogle.ads.googleads.v26.resources.AdGrou" +
+      "pAd\022n\n\"ad_group_ad_asset_combination_vie" +
+      "w\030\301\001 \001(\0132A.google.ads.googleads.v26.reso" +
+      "urces.AdGroupAdAssetCombinationView\022\\\n\030a" +
+      "pp_top_combination_view\030\367\001 \001(\01329.google." +
+      "ads.googleads.v26.resources.AppTopCombin" +
+      "ationView\022W\n\026ad_group_ad_asset_view\030\203\001 \001" +
       "(\01326.google.ads.googleads.v26.resources." +
-      "CustomerUserAccess\022j\n\037customer_user_acce" +
-      "ss_invitation\030\226\001 \001(\0132@.google.ads.google" +
-      "ads.v26.resources.CustomerUserAccessInvi" +
-      "tation\022V\n\024customizer_attribute\030\262\001 \001(\01327." +
-      "google.ads.googleads.v26.resources.Custo" +
-      "mizerAttribute\022@\n\tdata_link\030\346\001 \001(\0132,.goo" +
-      "gle.ads.googleads.v26.resources.DataLink" +
-      "\022}\n)detail_content_suitability_placement" +
-      "_view\030\356\001 \001(\0132I.google.ads.googleads.v26." +
-      "resources.DetailContentSuitabilityPlacem" +
-      "entView\022V\n\025detail_placement_view\030v \001(\01327" +
-      ".google.ads.googleads.v26.resources.Deta" +
-      "ilPlacementView\022V\n\024detailed_demographic\030" +
-      "\246\001 \001(\01327.google.ads.googleads.v26.resour" +
-      "ces.DetailedDemographic\022T\n\024display_keywo" +
-      "rd_view\030/ \001(\01326.google.ads.googleads.v26" +
-      ".resources.DisplayKeywordView\022H\n\rdistanc" +
-      "e_view\030\204\001 \001(\01320.google.ads.googleads.v26" +
-      ".resources.DistanceView\022o\n#dynamic_searc" +
-      "h_ads_search_term_view\030j \001(\0132B.google.ad" +
-      "s.googleads.v26.resources.DynamicSearchA" +
-      "dsSearchTermView\022`\n\032expanded_landing_pag" +
-      "e_view\030\200\001 \001(\0132;.google.ads.googleads.v26" +
-      ".resources.ExpandedLandingPageView\022g\n\036fi" +
-      "nal_url_expansion_asset_view\030\360\001 \001(\0132>.go" +
-      "ogle.ads.googleads.v26.resources.FinalUr" +
-      "lExpansionAssetView\022C\n\013gender_view\030( \001(\013" +
-      "2..google.ads.googleads.v26.resources.Ge" +
-      "nderView\022R\n\023geo_target_constant\030\027 \001(\01325." +
-      "google.ads.googleads.v26.resources.GeoTa" +
-      "rgetConstant\022K\n\017geographic_view\030} \001(\01322." +
-      "google.ads.googleads.v26.resources.Geogr" +
-      "aphicView\0227\n\004goal\030\355\001 \001(\0132(.google.ads.go" +
-      "ogleads.v26.resources.Goal\022{\n(group_cont" +
-      "ent_suitability_placement_view\030\357\001 \001(\0132H." +
-      "google.ads.googleads.v26.resources.Group" +
-      "ContentSuitabilityPlacementView\022T\n\024group" +
-      "_placement_view\030w \001(\01326.google.ads.googl" +
-      "eads.v26.resources.GroupPlacementView\022L\n" +
-      "\020hotel_group_view\0303 \001(\01322.google.ads.goo" +
-      "gleads.v26.resources.HotelGroupView\022X\n\026h" +
-      "otel_performance_view\030G \001(\01328.google.ads" +
-      ".googleads.v26.resources.HotelPerformanc" +
-      "eView\022V\n\024hotel_reconciliation\030\274\001 \001(\01327.g" +
-      "oogle.ads.googleads.v26.resources.HotelR" +
-      "econciliation\022O\n\021income_range_view\030\212\001 \001(" +
-      "\01323.google.ads.googleads.v26.resources.I" +
-      "ncomeRangeView\022E\n\014keyword_view\030\025 \001(\0132/.g" +
-      "oogle.ads.googleads.v26.resources.Keywor" +
-      "dView\022E\n\014keyword_plan\030  \001(\0132/.google.ads" +
-      ".googleads.v26.resources.KeywordPlan\022V\n\025" +
-      "keyword_plan_campaign\030! \001(\01327.google.ads" +
-      ".googleads.v26.resources.KeywordPlanCamp" +
-      "aign\022f\n\035keyword_plan_campaign_keyword\030\214\001" +
-      " \001(\0132>.google.ads.googleads.v26.resource" +
-      "s.KeywordPlanCampaignKeyword\022U\n\025keyword_" +
-      "plan_ad_group\030# \001(\01326.google.ads.googlea" +
-      "ds.v26.resources.KeywordPlanAdGroup\022e\n\035k" +
-      "eyword_plan_ad_group_keyword\030\215\001 \001(\0132=.go" +
-      "ogle.ads.googleads.v26.resources.Keyword" +
-      "PlanAdGroupKeyword\022Y\n\026keyword_theme_cons" +
-      "tant\030\243\001 \001(\01328.google.ads.googleads.v26.r" +
-      "esources.KeywordThemeConstant\0228\n\005label\0304" +
-      " \001(\0132).google.ads.googleads.v26.resource" +
-      "s.Label\022N\n\021landing_page_view\030~ \001(\01323.goo" +
-      "gle.ads.googleads.v26.resources.LandingP" +
-      "ageView\022O\n\021language_constant\0307 \001(\01324.goo" +
-      "gle.ads.googleads.v26.resources.Language" +
-      "Constant\022G\n\rlocation_view\030{ \001(\01320.google" +
-      ".ads.googleads.v26.resources.LocationVie" +
-      "w\022Y\n\026location_interest_view\030\361\001 \001(\01328.goo" +
-      "gle.ads.googleads.v26.resources.Location" +
-      "InterestView\022X\n\026managed_placement_view\0305" +
-      " \001(\01328.google.ads.googleads.v26.resource" +
-      "s.ManagedPlacementView\022h\n\036matched_locati" +
-      "on_interest_view\030\370\001 \001(\0132?.google.ads.goo" +
-      "gleads.v26.resources.MatchedLocationInte" +
-      "restView\022Y\n\026content_criterion_view\030\350\001 \001(" +
-      "\01328.google.ads.googleads.v26.resources.C" +
-      "ontentCriterionView\022A\n\nmedia_file\030Z \001(\0132" +
-      "-.google.ads.googleads.v26.resources.Med" +
-      "iaFile\022[\n\027local_services_employee\030\337\001 \001(\013" +
-      "29.google.ads.googleads.v26.resources.Lo" +
-      "calServicesEmployee\022t\n$local_services_ve" +
-      "rification_artifact\030\323\001 \001(\0132E.google.ads." +
-      "googleads.v26.resources.LocalServicesVer" +
-      "ificationArtifact\022c\n\034mobile_app_category" +
-      "_constant\030W \001(\0132=.google.ads.googleads.v" +
-      "26.resources.MobileAppCategoryConstant\022X" +
-      "\n\026mobile_device_constant\030b \001(\01328.google." +
-      "ads.googleads.v26.resources.MobileDevice" +
-      "Constant\022Z\n\027multi_party_auth_review\030\211\002 \001" +
-      "(\01328.google.ads.googleads.v26.resources." +
-      "MultiPartyAuthReview\022{\n(offline_conversi" +
-      "on_upload_client_summary\030\330\001 \001(\0132H.google" +
-      ".ads.googleads.v26.resources.OfflineConv" +
-      "ersionUploadClientSummary\022\220\001\n3offline_co" +
-      "nversion_upload_conversion_action_summar" +
-      "y\030\344\001 \001(\0132R.google.ads.googleads.v26.reso" +
-      "urces.OfflineConversionUploadConversionA" +
-      "ctionSummary\022V\n\025offline_user_data_job\030\211\001" +
-      " \001(\01326.google.ads.googleads.v26.resource" +
-      "s.OfflineUserDataJob\022m\n!operating_system" +
-      "_version_constant\030V \001(\0132B.google.ads.goo" +
-      "gleads.v26.resources.OperatingSystemVers" +
-      "ionConstant\022e\n\035paid_organic_search_term_" +
-      "view\030\201\001 \001(\0132=.google.ads.googleads.v26.r" +
-      "esources.PaidOrganicSearchTermView\022T\n\023qu" +
-      "alifying_question\030\312\001 \001(\01326.google.ads.go" +
-      "ogleads.v26.resources.QualifyingQuestion" +
-      "\022T\n\024parental_status_view\030- \001(\01326.google." +
-      "ads.googleads.v26.resources.ParentalStat" +
-      "usView\022I\n\016per_store_view\030\306\001 \001(\01320.google" +
-      ".ads.googleads.v26.resources.PerStoreVie" +
-      "w\022h\n\036performance_max_placement_view\030\351\001 \001" +
-      "(\0132?.google.ads.googleads.v26.resources." +
-      "PerformanceMaxPlacementView\022_\n\031product_c" +
-      "ategory_constant\030\320\001 \001(\0132;.google.ads.goo" +
-      "gleads.v26.resources.ProductCategoryCons" +
-      "tant\022P\n\022product_group_view\0306 \001(\01324.googl" +
-      "e.ads.googleads.v26.resources.ProductGro" +
-      "upView\022F\n\014product_link\030\302\001 \001(\0132/.google.a" +
-      "ds.googleads.v26.resources.ProductLink\022[" +
-      "\n\027product_link_invitation\030\321\001 \001(\01329.googl" +
-      "e.ads.googleads.v26.resources.ProductLin" +
-      "kInvitation\022J\n\016recommendation\030\026 \001(\01322.go" +
-      "ogle.ads.googleads.v26.resources.Recomme" +
-      "ndation\022d\n\033recommendation_subscription\030\334" +
-      "\001 \001(\0132>.google.ads.googleads.v26.resourc" +
-      "es.RecommendationSubscription\022L\n\020search_" +
-      "term_view\030D \001(\01322.google.ads.googleads.v" +
-      "26.resources.SearchTermView\022M\n\020shared_cr" +
-      "iterion\030\035 \001(\01323.google.ads.googleads.v26" +
-      ".resources.SharedCriterion\022A\n\nshared_set" +
-      "\030\033 \001(\0132-.google.ads.googleads.v26.resour" +
-      "ces.SharedSet\022Y\n\026smart_campaign_setting\030" +
-      "\247\001 \001(\01328.google.ads.googleads.v26.resour" +
-      "ces.SmartCampaignSetting\022^\n\031shopping_per" +
-      "formance_view\030u \001(\0132;.google.ads.googlea" +
-      "ds.v26.resources.ShoppingPerformanceView" +
-      "\022N\n\020shopping_product\030\342\001 \001(\01323.google.ads" +
-      ".googleads.v26.resources.ShoppingProduct" +
-      "\022i\n\037smart_campaign_search_term_view\030\252\001 \001" +
-      "(\0132?.google.ads.googleads.v26.resources." +
-      "SmartCampaignSearchTermView\022]\n\030targeting" +
-      "_expansion_view\030\364\001 \001(\0132:.google.ads.goog" +
-      "leads.v26.resources.TargetingExpansionVi" +
-      "ew\022g\n\036third_party_app_analytics_link\030\220\001 " +
+      "AdGroupAdAssetView\022M\n\021ad_group_ad_label\030" +
+      "x \001(\01322.google.ads.googleads.v26.resourc" +
+      "es.AdGroupAdLabel\022I\n\016ad_group_asset\030\232\001 \001" +
+      "(\01320.google.ads.googleads.v26.resources." +
+      "AdGroupAsset\022P\n\022ad_group_asset_set\030\304\001 \001(" +
+      "\01323.google.ads.googleads.v26.resources.A" +
+      "dGroupAssetSet\022W\n\026ad_group_audience_view" +
+      "\0309 \001(\01327.google.ads.googleads.v26.resour" +
+      "ces.AdGroupAudienceView\022U\n\025ad_group_bid_" +
+      "modifier\030\030 \001(\01326.google.ads.googleads.v2" +
+      "6.resources.AdGroupBidModifier\022P\n\022ad_gro" +
+      "up_criterion\030\021 \001(\01324.google.ads.googlead" +
+      "s.v26.resources.AdGroupCriterion\022f\n\035ad_g" +
+      "roup_criterion_customizer\030\273\001 \001(\0132>.googl" +
+      "e.ads.googleads.v26.resources.AdGroupCri" +
+      "terionCustomizer\022[\n\030ad_group_criterion_l" +
+      "abel\030y \001(\01329.google.ads.googleads.v26.re" +
+      "sources.AdGroupCriterionLabel\022e\n\035ad_grou" +
+      "p_criterion_simulation\030n \001(\0132>.google.ad" +
+      "s.googleads.v26.resources.AdGroupCriteri" +
+      "onSimulation\022S\n\023ad_group_customizer\030\271\001 \001" +
+      "(\01325.google.ads.googleads.v26.resources." +
+      "AdGroupCustomizer\022H\n\016ad_group_label\030s \001(" +
+      "\01320.google.ads.googleads.v26.resources.A" +
+      "dGroupLabel\022R\n\023ad_group_simulation\030k \001(\013" +
+      "25.google.ads.googleads.v26.resources.Ad" +
+      "GroupSimulation\022F\n\014ad_parameter\030\202\001 \001(\0132/" +
+      ".google.ads.googleads.v26.resources.AdPa" +
+      "rameter\022H\n\016age_range_view\0300 \001(\01320.google" +
+      ".ads.googleads.v26.resources.AgeRangeVie" +
+      "w\022L\n\020ad_schedule_view\030Y \001(\01322.google.ads" +
+      ".googleads.v26.resources.AdScheduleView\022" +
+      "u\n&ai_max_search_term_ad_combination_vie" +
+      "w\030\362\001 \001(\0132D.google.ads.googleads.v26.reso" +
+      "urces.AiMaxSearchTermAdCombinationView\022K" +
+      "\n\017domain_category\030[ \001(\01322.google.ads.goo" +
+      "gleads.v26.resources.DomainCategory\0228\n\005a" +
+      "sset\030i \001(\0132).google.ads.googleads.v26.re" +
+      "sources.Asset\022V\n\025asset_field_type_view\030\250" +
+      "\001 \001(\01326.google.ads.googleads.v26.resourc" +
+      "es.AssetFieldTypeView\022d\n\034channel_aggrega" +
+      "te_asset_view\030\336\001 \001(\0132=.google.ads.google" +
+      "ads.v26.resources.ChannelAggregateAssetV" +
+      "iew\022f\n\035campaign_aggregate_asset_view\030\340\001 " +
       "\001(\0132>.google.ads.googleads.v26.resources" +
-      ".ThirdPartyAppAnalyticsLink\022A\n\ntopic_vie" +
-      "w\030, \001(\0132-.google.ads.googleads.v26.resou" +
-      "rces.TopicView\022`\n\032travel_activity_group_" +
-      "view\030\311\001 \001(\0132;.google.ads.googleads.v26.r",
-      "esources.TravelActivityGroupView\022l\n trav" +
-      "el_activity_performance_view\030\310\001 \001(\0132A.go" +
-      "ogle.ads.googleads.v26.resources.TravelA" +
-      "ctivityPerformanceView\022C\n\nexperiment\030\205\001 " +
-      "\001(\0132..google.ads.googleads.v26.resources" +
-      ".Experiment\022J\n\016experiment_arm\030\267\001 \001(\01321.g" +
-      "oogle.ads.googleads.v26.resources.Experi" +
-      "mentArm\022G\n\ruser_interest\030; \001(\01320.google." +
-      "ads.googleads.v26.resources.UserInterest" +
-      "\022B\n\nlife_event\030\241\001 \001(\0132-.google.ads.googl" +
-      "eads.v26.resources.LifeEvent\022?\n\tuser_lis" +
-      "t\030& \001(\0132,.google.ads.googleads.v26.resou" +
-      "rces.UserList\022Z\n\027user_list_customer_type" +
-      "\030\341\001 \001(\01328.google.ads.googleads.v26.resou" +
-      "rces.UserListCustomerType\022Q\n\022user_locati" +
-      "on_view\030\207\001 \001(\01324.google.ads.googleads.v2" +
-      "6.resources.UserLocationView\022Q\n\022remarket" +
-      "ing_action\030< \001(\01325.google.ads.googleads." +
-      "v26.resources.RemarketingAction\022I\n\016topic" +
-      "_constant\030\037 \001(\01321.google.ads.googleads.v" +
-      "26.resources.TopicConstant\0228\n\005video\030\' \001(" +
-      "\0132).google.ads.googleads.v26.resources.V" +
-      "ideo\022P\n\021video_enhancement\030\372\001 \001(\01324.googl" +
-      "e.ads.googleads.v26.resources.VideoEnhan" +
-      "cement\022F\n\014webpage_view\030\242\001 \001(\0132/.google.a" +
-      "ds.googleads.v26.resources.WebpageView\022^" +
-      "\n\031lead_form_submission_data\030\300\001 \001(\0132:.goo" +
-      "gle.ads.googleads.v26.resources.LeadForm" +
-      "SubmissionData\022S\n\023local_services_lead\030\322\001" +
-      " \001(\01325.google.ads.googleads.v26.resource" +
-      "s.LocalServicesLead\022l\n local_services_le" +
-      "ad_conversation\030\326\001 \001(\0132A.google.ads.goog" +
-      "leads.v26.resources.LocalServicesLeadCon" +
-      "versation\022[\n\027lift_measurement_config\030\373\001 " +
-      "\001(\01329.google.ads.googleads.v26.resources" +
-      ".LiftMeasurementConfig\022`\n\032lift_measureme" +
-      "nt_age_range\030\204\002 \001(\0132;.google.ads.googlea" +
-      "ds.v26.resources.LiftMeasurementAgeRange" +
-      "\022[\n\027lift_measurement_gender\030\205\002 \001(\01329.goo" +
+      ".CampaignAggregateAssetView\022O\n\021asset_gro" +
+      "up_asset\030\255\001 \001(\01323.google.ads.googleads.v" +
+      "26.resources.AssetGroupAsset\022Q\n\022asset_gr" +
+      "oup_signal\030\277\001 \001(\01324.google.ads.googleads" +
+      ".v26.resources.AssetGroupSignal\022k\n asset" +
+      "_group_listing_group_filter\030\266\001 \001(\0132@.goo" +
+      "gle.ads.googleads.v26.resources.AssetGro" +
+      "upListingGroupFilter\022g\n\036asset_group_prod" +
+      "uct_group_view\030\275\001 \001(\0132>.google.ads.googl" +
+      "eads.v26.resources.AssetGroupProductGrou" +
+      "pView\022k\n asset_group_top_combination_vie" +
+      "w\030\307\001 \001(\0132@.google.ads.googleads.v26.reso" +
+      "urces.AssetGroupTopCombinationView\022D\n\013as" +
+      "set_group\030\254\001 \001(\0132..google.ads.googleads." +
+      "v26.resources.AssetGroup\022K\n\017asset_set_as" +
+      "set\030\264\001 \001(\01321.google.ads.googleads.v26.re" +
+      "sources.AssetSetAsset\022@\n\tasset_set\030\263\001 \001(" +
+      "\0132,.google.ads.googleads.v26.resources.A" +
+      "ssetSet\022R\n\023asset_set_type_view\030\305\001 \001(\01324." +
+      "google.ads.googleads.v26.resources.Asset" +
+      "SetTypeView\022@\n\tbatch_job\030\213\001 \001(\0132,.google" +
+      ".ads.googleads.v26.resources.BatchJob\022Y\n" +
+      "\026bidding_data_exclusion\030\237\001 \001(\01328.google." +
+      "ads.googleads.v26.resources.BiddingDataE" +
+      "xclusion\022i\n\036bidding_seasonality_adjustme" +
+      "nt\030\240\001 \001(\0132@.google.ads.googleads.v26.res" +
+      "ources.BiddingSeasonalityAdjustment\022M\n\020b" +
+      "idding_strategy\030\022 \001(\01323.google.ads.googl" +
+      "eads.v26.resources.BiddingStrategy\022c\n\033bi" +
+      "dding_strategy_simulation\030\236\001 \001(\0132=.googl" +
+      "e.ads.googleads.v26.resources.BiddingStr" +
+      "ategySimulation\022G\n\rbilling_setup\030) \001(\01320" +
+      ".google.ads.googleads.v26.resources.Bill" +
+      "ingSetup\022@\n\tcall_view\030\230\001 \001(\0132,.google.ad" +
+      "s.googleads.v26.resources.CallView\022K\n\017ca" +
+      "mpaign_budget\030\023 \001(\01322.google.ads.googlea" +
+      "ds.v26.resources.CampaignBudget\022>\n\010campa" +
+      "ign\030\002 \001(\0132,.google.ads.googleads.v26.res" +
+      "ources.Campaign\022J\n\016campaign_asset\030\216\001 \001(\013" +
+      "21.google.ads.googleads.v26.resources.Ca" +
+      "mpaignAsset\022Q\n\022campaign_asset_set\030\265\001 \001(\013" +
+      "24.google.ads.googleads.v26.resources.Ca" +
+      "mpaignAssetSet\022X\n\026campaign_audience_view" +
+      "\030E \001(\01328.google.ads.googleads.v26.resour" +
+      "ces.CampaignAudienceView\022V\n\025campaign_bid" +
+      "_modifier\030\032 \001(\01327.google.ads.googleads.v" +
+      "26.resources.CampaignBidModifier\022]\n\030camp" +
+      "aign_conversion_goal\030\257\001 \001(\0132:.google.ads" +
+      ".googleads.v26.resources.CampaignConvers" +
+      "ionGoal\022Q\n\022campaign_criterion\030\024 \001(\01325.go" +
+      "ogle.ads.googleads.v26.resources.Campaig" +
+      "nCriterion\022T\n\023campaign_customizer\030\272\001 \001(\013" +
+      "26.google.ads.googleads.v26.resources.Ca" +
+      "mpaignCustomizer\022I\n\016campaign_draft\0301 \001(\013" +
+      "21.google.ads.googleads.v26.resources.Ca" +
+      "mpaignDraft\022I\n\016campaign_group\030\031 \001(\01321.go" +
+      "ogle.ads.googleads.v26.resources.Campaig" +
+      "nGroup\022U\n\024campaign_goal_config\030\354\001 \001(\01326." +
+      "google.ads.googleads.v26.resources.Campa" +
+      "ignGoalConfig\022I\n\016campaign_label\030l \001(\01321." +
+      "google.ads.googleads.v26.resources.Campa" +
+      "ignLabel\022d\n\034campaign_search_term_insight" +
+      "\030\314\001 \001(\0132=.google.ads.googleads.v26.resou" +
+      "rces.CampaignSearchTermInsight\022^\n\031campai" +
+      "gn_search_term_view\030\363\001 \001(\0132:.google.ads." +
+      "googleads.v26.resources.CampaignSearchTe" +
+      "rmView\022R\n\023campaign_shared_set\030\036 \001(\01325.go" +
+      "ogle.ads.googleads.v26.resources.Campaig" +
+      "nSharedSet\022T\n\023campaign_simulation\030\235\001 \001(\013" +
+      "26.google.ads.googleads.v26.resources.Ca" +
+      "mpaignSimulation\022M\n\020carrier_constant\030B \001" +
+      "(\01323.google.ads.googleads.v26.resources." +
+      "CarrierConstant\022T\n\024cart_data_sales_view\030" +
+      "\335\001 \001(\01325.google.ads.googleads.v26.resour" +
+      "ces.CartDataSalesView\022F\n\014change_event\030\221\001" +
+      " \001(\0132/.google.ads.googleads.v26.resource" +
+      "s.ChangeEvent\022G\n\rchange_status\030% \001(\01320.g" +
+      "oogle.ads.googleads.v26.resources.Change" +
+      "Status\022P\n\021combined_audience\030\224\001 \001(\01324.goo" +
+      "gle.ads.googleads.v26.resources.Combined" +
+      "Audience\022?\n\010audience\030\276\001 \001(\0132,.google.ads" +
+      ".googleads.v26.resources.Audience\022O\n\021con" +
+      "version_action\030g \001(\01324.google.ads.google" +
+      "ads.v26.resources.ConversionAction\022a\n\032co" +
+      "nversion_custom_variable\030\231\001 \001(\0132<.google" +
+      ".ads.googleads.v26.resources.ConversionC" +
+      "ustomVariable\022j\n\037conversion_goal_campaig" +
+      "n_config\030\261\001 \001(\0132@.google.ads.googleads.v" +
+      "26.resources.ConversionGoalCampaignConfi" +
+      "g\022W\n\025conversion_value_rule\030\244\001 \001(\01327.goog" +
+      "le.ads.googleads.v26.resources.Conversio" +
+      "nValueRule\022^\n\031conversion_value_rule_set\030" +
+      "\245\001 \001(\0132:.google.ads.googleads.v26.resour" +
+      "ces.ConversionValueRuleSet\022A\n\nclick_view" +
+      "\030z \001(\0132-.google.ads.googleads.v26.resour" +
+      "ces.ClickView\022P\n\021currency_constant\030\206\001 \001(" +
+      "\01324.google.ads.googleads.v26.resources.C" +
+      "urrencyConstant\022L\n\017custom_audience\030\223\001 \001(" +
+      "\01322.google.ads.googleads.v26.resources.C" +
+      "ustomAudience\022Y\n\026custom_conversion_goal\030" +
+      "\260\001 \001(\01328.google.ads.googleads.v26.resour" +
+      "ces.CustomConversionGoal\022K\n\017custom_inter" +
+      "est\030h \001(\01322.google.ads.googleads.v26.res" +
+      "ources.CustomInterest\022>\n\010customer\030\001 \001(\0132" +
+      ",.google.ads.googleads.v26.resources.Cus" +
+      "tomer\022J\n\016customer_asset\030\233\001 \001(\01321.google." +
+      "ads.googleads.v26.resources.CustomerAsse" +
+      "t\022Q\n\022customer_asset_set\030\303\001 \001(\01324.google." +
+      "ads.googleads.v26.resources.CustomerAsse" +
+      "tSet\022j\n\037customer_budget_network_setting\030" +
+      "\214\002 \001(\0132@.google.ads.googleads.v26.resour" +
+      "ces.CustomerBudgetNetworkSetting\022c\n\033acce" +
+      "ssible_bidding_strategy\030\251\001 \001(\0132=.google." +
+      "ads.googleads.v26.resources.AccessibleBi" +
+      "ddingStrategy\022T\n\023customer_customizer\030\270\001 " +
+      "\001(\01326.google.ads.googleads.v26.resources" +
+      ".CustomerCustomizer\022V\n\025customer_manager_" +
+      "link\030= \001(\01327.google.ads.googleads.v26.re" +
+      "sources.CustomerManagerLink\022T\n\024customer_" +
+      "client_link\030> \001(\01326.google.ads.googleads" +
+      ".v26.resources.CustomerClientLink\022K\n\017cus" +
+      "tomer_client\030F \001(\01322.google.ads.googlead" +
+      "s.v26.resources.CustomerClient\022]\n\030custom" +
+      "er_conversion_goal\030\256\001 \001(\0132:.google.ads.g" +
+      "oogleads.v26.resources.CustomerConversio" +
+      "nGoal\022I\n\016customer_label\030| \001(\01321.google.a" +
+      "ds.googleads.v26.resources.CustomerLabel" +
+      "\022b\n\033customer_negative_criterion\030X \001(\0132=." +
+      "google.ads.googleads.v26.resources.Custo" +
+      "merNegativeCriterion\022d\n\034customer_search_" +
+      "term_insight\030\315\001 \001(\0132=.google.ads.googlea" +
+      "ds.v26.resources.CustomerSearchTermInsig" +
+      "ht\022U\n\024customer_user_access\030\222\001 \001(\01326.goog" +
+      "le.ads.googleads.v26.resources.CustomerU" +
+      "serAccess\022j\n\037customer_user_access_invita" +
+      "tion\030\226\001 \001(\0132@.google.ads.googleads.v26.r" +
+      "esources.CustomerUserAccessInvitation\022V\n" +
+      "\024customizer_attribute\030\262\001 \001(\01327.google.ad" +
+      "s.googleads.v26.resources.CustomizerAttr" +
+      "ibute\022@\n\tdata_link\030\346\001 \001(\0132,.google.ads.g" +
+      "oogleads.v26.resources.DataLink\022}\n)detai" +
+      "l_content_suitability_placement_view\030\356\001 " +
+      "\001(\0132I.google.ads.googleads.v26.resources" +
+      ".DetailContentSuitabilityPlacementView\022V" +
+      "\n\025detail_placement_view\030v \001(\01327.google.a" +
+      "ds.googleads.v26.resources.DetailPlaceme" +
+      "ntView\022V\n\024detailed_demographic\030\246\001 \001(\01327." +
+      "google.ads.googleads.v26.resources.Detai" +
+      "ledDemographic\022T\n\024display_keyword_view\030/" +
+      " \001(\01326.google.ads.googleads.v26.resource" +
+      "s.DisplayKeywordView\022H\n\rdistance_view\030\204\001" +
+      " \001(\01320.google.ads.googleads.v26.resource" +
+      "s.DistanceView\022o\n#dynamic_search_ads_sea" +
+      "rch_term_view\030j \001(\0132B.google.ads.googlea" +
+      "ds.v26.resources.DynamicSearchAdsSearchT" +
+      "ermView\022`\n\032expanded_landing_page_view\030\200\001" +
+      " \001(\0132;.google.ads.googleads.v26.resource" +
+      "s.ExpandedLandingPageView\022g\n\036final_url_e" +
+      "xpansion_asset_view\030\360\001 \001(\0132>.google.ads." +
+      "googleads.v26.resources.FinalUrlExpansio" +
+      "nAssetView\022C\n\013gender_view\030( \001(\0132..google" +
+      ".ads.googleads.v26.resources.GenderView\022" +
+      "R\n\023geo_target_constant\030\027 \001(\01325.google.ad" +
+      "s.googleads.v26.resources.GeoTargetConst" +
+      "ant\022K\n\017geographic_view\030} \001(\01322.google.ad" +
+      "s.googleads.v26.resources.GeographicView" +
+      "\0227\n\004goal\030\355\001 \001(\0132(.google.ads.googleads.v" +
+      "26.resources.Goal\022{\n(group_content_suita" +
+      "bility_placement_view\030\357\001 \001(\0132H.google.ad" +
+      "s.googleads.v26.resources.GroupContentSu" +
+      "itabilityPlacementView\022T\n\024group_placemen" +
+      "t_view\030w \001(\01326.google.ads.googleads.v26." +
+      "resources.GroupPlacementView\022L\n\020hotel_gr" +
+      "oup_view\0303 \001(\01322.google.ads.googleads.v2" +
+      "6.resources.HotelGroupView\022X\n\026hotel_perf" +
+      "ormance_view\030G \001(\01328.google.ads.googlead" +
+      "s.v26.resources.HotelPerformanceView\022V\n\024" +
+      "hotel_reconciliation\030\274\001 \001(\01327.google.ads" +
+      ".googleads.v26.resources.HotelReconcilia" +
+      "tion\022O\n\021income_range_view\030\212\001 \001(\01323.googl" +
+      "e.ads.googleads.v26.resources.IncomeRang" +
+      "eView\022E\n\014keyword_view\030\025 \001(\0132/.google.ads" +
+      ".googleads.v26.resources.KeywordView\022E\n\014" +
+      "keyword_plan\030  \001(\0132/.google.ads.googlead" +
+      "s.v26.resources.KeywordPlan\022V\n\025keyword_p" +
+      "lan_campaign\030! \001(\01327.google.ads.googlead" +
+      "s.v26.resources.KeywordPlanCampaign\022f\n\035k" +
+      "eyword_plan_campaign_keyword\030\214\001 \001(\0132>.go" +
+      "ogle.ads.googleads.v26.resources.Keyword" +
+      "PlanCampaignKeyword\022U\n\025keyword_plan_ad_g" +
+      "roup\030# \001(\01326.google.ads.googleads.v26.re" +
+      "sources.KeywordPlanAdGroup\022e\n\035keyword_pl" +
+      "an_ad_group_keyword\030\215\001 \001(\0132=.google.ads." +
+      "googleads.v26.resources.KeywordPlanAdGro" +
+      "upKeyword\022Y\n\026keyword_theme_constant\030\243\001 \001" +
+      "(\01328.google.ads.googleads.v26.resources." +
+      "KeywordThemeConstant\0228\n\005label\0304 \001(\0132).go" +
+      "ogle.ads.googleads.v26.resources.Label\022N" +
+      "\n\021landing_page_view\030~ \001(\01323.google.ads.g" +
+      "oogleads.v26.resources.LandingPageView\022O" +
+      "\n\021language_constant\0307 \001(\01324.google.ads.g" +
+      "oogleads.v26.resources.LanguageConstant\022" +
+      "G\n\rlocation_view\030{ \001(\01320.google.ads.goog" +
+      "leads.v26.resources.LocationView\022Y\n\026loca" +
+      "tion_interest_view\030\361\001 \001(\01328.google.ads.g" +
+      "oogleads.v26.resources.LocationInterestV" +
+      "iew\022X\n\026managed_placement_view\0305 \001(\01328.go" +
+      "ogle.ads.googleads.v26.resources.Managed" +
+      "PlacementView\022h\n\036matched_location_intere" +
+      "st_view\030\370\001 \001(\0132?.google.ads.googleads.v2" +
+      "6.resources.MatchedLocationInterestView\022" +
+      "Y\n\026content_criterion_view\030\350\001 \001(\01328.googl" +
+      "e.ads.googleads.v26.resources.ContentCri" +
+      "terionView\022A\n\nmedia_file\030Z \001(\0132-.google." +
+      "ads.googleads.v26.resources.MediaFile\022[\n" +
+      "\027local_services_employee\030\337\001 \001(\01329.google" +
+      ".ads.googleads.v26.resources.LocalServic" +
+      "esEmployee\022t\n$local_services_verificatio" +
+      "n_artifact\030\323\001 \001(\0132E.google.ads.googleads" +
+      ".v26.resources.LocalServicesVerification" +
+      "Artifact\022c\n\034mobile_app_category_constant" +
+      "\030W \001(\0132=.google.ads.googleads.v26.resour" +
+      "ces.MobileAppCategoryConstant\022X\n\026mobile_" +
+      "device_constant\030b \001(\01328.google.ads.googl" +
+      "eads.v26.resources.MobileDeviceConstant\022" +
+      "Z\n\027multi_party_auth_review\030\211\002 \001(\01328.goog" +
+      "le.ads.googleads.v26.resources.MultiPart" +
+      "yAuthReview\022{\n(offline_conversion_upload" +
+      "_client_summary\030\330\001 \001(\0132H.google.ads.goog" +
+      "leads.v26.resources.OfflineConversionUpl" +
+      "oadClientSummary\022\220\001\n3offline_conversion_" +
+      "upload_conversion_action_summary\030\344\001 \001(\0132" +
+      "R.google.ads.googleads.v26.resources.Off" +
+      "lineConversionUploadConversionActionSumm" +
+      "ary\022V\n\025offline_user_data_job\030\211\001 \001(\01326.go" +
+      "ogle.ads.googleads.v26.resources.Offline" +
+      "UserDataJob\022m\n!operating_system_version_" +
+      "constant\030V \001(\0132B.google.ads.googleads.v2" +
+      "6.resources.OperatingSystemVersionConsta" +
+      "nt\022e\n\035paid_organic_search_term_view\030\201\001 \001" +
+      "(\0132=.google.ads.googleads.v26.resources." +
+      "PaidOrganicSearchTermView\022T\n\023qualifying_" +
+      "question\030\312\001 \001(\01326.google.ads.googleads.v" +
+      "26.resources.QualifyingQuestion\022T\n\024paren" +
+      "tal_status_view\030- \001(\01326.google.ads.googl" +
+      "eads.v26.resources.ParentalStatusView\022c\n" +
+      "\034partner_match_user_list_view\030\216\002 \001(\0132<.g" +
+      "oogle.ads.googleads.v26.resources.Partne" +
+      "rMatchUserListView\022I\n\016per_store_view\030\306\001 " +
+      "\001(\01320.google.ads.googleads.v26.resources" +
+      ".PerStoreView\022h\n\036performance_max_placeme" +
+      "nt_view\030\351\001 \001(\0132?.google.ads.googleads.v2" +
+      "6.resources.PerformanceMaxPlacementView\022" +
+      "_\n\031product_category_constant\030\320\001 \001(\0132;.go" +
+      "ogle.ads.googleads.v26.resources.Product" +
+      "CategoryConstant\022P\n\022product_group_view\0306" +
+      " \001(\01324.google.ads.googleads.v26.resource" +
+      "s.ProductGroupView\022F\n\014product_link\030\302\001 \001(" +
+      "\0132/.google.ads.googleads.v26.resources.P" +
+      "roductLink\022[\n\027product_link_invitation\030\321\001" +
+      " \001(\01329.google.ads.googleads.v26.resource" +
+      "s.ProductLinkInvitation\022J\n\016recommendatio" +
+      "n\030\026 \001(\01322.google.ads.googleads.v26.resou" +
+      "rces.Recommendation\022d\n\033recommendation_su" +
+      "bscription\030\334\001 \001(\0132>.google.ads.googleads" +
+      ".v26.resources.RecommendationSubscriptio" +
+      "n\022L\n\020search_term_view\030D \001(\01322.google.ads" +
+      ".googleads.v26.resources.SearchTermView\022" +
+      "M\n\020shared_criterion\030\035 \001(\01323.google.ads.g" +
+      "oogleads.v26.resources.SharedCriterion\022A" +
+      "\n\nshared_set\030\033 \001(\0132-.google.ads.googlead" +
+      "s.v26.resources.SharedSet\022Y\n\026smart_campa" +
+      "ign_setting\030\247\001 \001(\01328.google.ads.googlead" +
+      "s.v26.resources.SmartCampaignSetting\022^\n\031" +
+      "shopping_performance_view\030u \001(\0132;.google" +
+      ".ads.googleads.v26.resources.ShoppingPer" +
+      "formanceView\022N\n\020shopping_product\030\342\001 \001(\0132" +
+      "3.google.ads.googleads.v26.resources.Sho" +
+      "ppingProduct\022i\n\037smart_campaign_search_te" +
+      "rm_view\030\252\001 \001(\0132?.google.ads.googleads.v2" +
+      "6.resources.SmartCampaignSearchTermView\022" +
+      "]\n\030targeting_expansion_view\030\364\001 \001(\0132:.goo" +
+      "gle.ads.googleads.v26.resources.Targetin" +
+      "gExpansionView\022g\n\036third_party_app_analyt" +
+      "ics_link\030\220\001 \001(\0132>.google.ads.googleads.v",
+      "26.resources.ThirdPartyAppAnalyticsLink\022" +
+      "A\n\ntopic_view\030, \001(\0132-.google.ads.googlea" +
+      "ds.v26.resources.TopicView\022`\n\032travel_act" +
+      "ivity_group_view\030\311\001 \001(\0132;.google.ads.goo" +
+      "gleads.v26.resources.TravelActivityGroup" +
+      "View\022l\n travel_activity_performance_view" +
+      "\030\310\001 \001(\0132A.google.ads.googleads.v26.resou" +
+      "rces.TravelActivityPerformanceView\022C\n\nex" +
+      "periment\030\205\001 \001(\0132..google.ads.googleads.v" +
+      "26.resources.Experiment\022J\n\016experiment_ar" +
+      "m\030\267\001 \001(\01321.google.ads.googleads.v26.reso" +
+      "urces.ExperimentArm\022G\n\ruser_interest\030; \001" +
+      "(\01320.google.ads.googleads.v26.resources." +
+      "UserInterest\022B\n\nlife_event\030\241\001 \001(\0132-.goog" +
+      "le.ads.googleads.v26.resources.LifeEvent" +
+      "\022?\n\tuser_list\030& \001(\0132,.google.ads.googlea" +
+      "ds.v26.resources.UserList\022Z\n\027user_list_c" +
+      "ustomer_type\030\341\001 \001(\01328.google.ads.googlea" +
+      "ds.v26.resources.UserListCustomerType\022Q\n" +
+      "\022user_location_view\030\207\001 \001(\01324.google.ads." +
+      "googleads.v26.resources.UserLocationView" +
+      "\022Q\n\022remarketing_action\030< \001(\01325.google.ad" +
+      "s.googleads.v26.resources.RemarketingAct" +
+      "ion\022I\n\016topic_constant\030\037 \001(\01321.google.ads" +
+      ".googleads.v26.resources.TopicConstant\0228" +
+      "\n\005video\030\' \001(\0132).google.ads.googleads.v26" +
+      ".resources.Video\022P\n\021video_enhancement\030\372\001" +
+      " \001(\01324.google.ads.googleads.v26.resource" +
+      "s.VideoEnhancement\022F\n\014webpage_view\030\242\001 \001(" +
+      "\0132/.google.ads.googleads.v26.resources.W" +
+      "ebpageView\022^\n\031lead_form_submission_data\030" +
+      "\300\001 \001(\0132:.google.ads.googleads.v26.resour" +
+      "ces.LeadFormSubmissionData\022S\n\023local_serv" +
+      "ices_lead\030\322\001 \001(\01325.google.ads.googleads." +
+      "v26.resources.LocalServicesLead\022l\n local" +
+      "_services_lead_conversation\030\326\001 \001(\0132A.goo" +
+      "gle.ads.googleads.v26.resources.LocalSer" +
+      "vicesLeadConversation\022[\n\027lift_measuremen" +
+      "t_config\030\373\001 \001(\01329.google.ads.googleads.v" +
+      "26.resources.LiftMeasurementConfig\022`\n\032li" +
+      "ft_measurement_age_range\030\204\002 \001(\0132;.google" +
+      ".ads.googleads.v26.resources.LiftMeasure" +
+      "mentAgeRange\022[\n\027lift_measurement_gender\030" +
+      "\205\002 \001(\01329.google.ads.googleads.v26.resour" +
+      "ces.LiftMeasurementGender\022[\n\027lift_measur" +
+      "ement_device\030\206\002 \001(\01329.google.ads.googlea" +
+      "ds.v26.resources.LiftMeasurementDevice\022_" +
+      "\n\031lift_measurement_campaign\030\207\002 \001(\0132;.goo" +
       "gle.ads.googleads.v26.resources.LiftMeas" +
-      "urementGender\022[\n\027lift_measurement_device" +
-      "\030\206\002 \001(\01329.google.ads.googleads.v26.resou" +
-      "rces.LiftMeasurementDevice\022_\n\031lift_measu" +
-      "rement_campaign\030\207\002 \001(\0132;.google.ads.goog" +
-      "leads.v26.resources.LiftMeasurementCampa" +
-      "ign\022Y\n\026lift_measurement_video\030\210\002 \001(\01328.g" +
-      "oogle.ads.googleads.v26.resources.LiftMe" +
-      "asurementVideo\022[\n\027lift_measurement_fligh" +
-      "t\030\212\002 \001(\01329.google.ads.googleads.v26.reso" +
-      "urces.LiftMeasurementFlight\022`\n\032search_li" +
-      "ft_keyword_bundle\030\213\002 \001(\0132;.google.ads.go" +
-      "ogleads.v26.resources.SearchLiftKeywordB" +
-      "undle\022}\n*android_privacy_shared_key_goog" +
-      "le_ad_group\030\331\001 \001(\0132H.google.ads.googlead" +
-      "s.v26.resources.AndroidPrivacySharedKeyG" +
-      "oogleAdGroup\022~\n*android_privacy_shared_k" +
-      "ey_google_campaign\030\332\001 \001(\0132I.google.ads.g" +
-      "oogleads.v26.resources.AndroidPrivacySha" +
-      "redKeyGoogleCampaign\022\205\001\n.android_privacy" +
-      "_shared_key_google_network_type\030\333\001 \001(\0132L" +
-      ".google.ads.googleads.v26.resources.Andr" +
-      "oidPrivacySharedKeyGoogleNetworkType\022V\n\025" +
-      "you_tube_video_upload\030\365\001 \001(\01326.google.ad" +
-      "s.googleads.v26.resources.YouTubeVideoUp" +
-      "load\022P\n\021applied_incentive\030\366\001 \001(\01324.googl" +
-      "e.ads.googleads.v26.resources.AppliedInc" +
-      "entive\0229\n\007metrics\030\004 \001(\0132(.google.ads.goo" +
-      "gleads.v26.common.Metrics\022;\n\010segments\030f " +
-      "\001(\0132).google.ads.googleads.v26.common.Se" +
-      "gments\"\244\002\n\026MutateGoogleAdsRequest\022\031\n\013cus" +
-      "tomer_id\030\001 \001(\tB\004\342A\001\002\022S\n\021mutate_operation" +
-      "s\030\002 \003(\01322.google.ads.googleads.v26.servi" +
-      "ces.MutateOperationB\004\342A\001\002\022\027\n\017partial_fai" +
-      "lure\030\003 \001(\010\022\025\n\rvalidate_only\030\004 \001(\010\022j\n\025res" +
-      "ponse_content_type\030\005 \001(\0162K.google.ads.go" +
-      "ogleads.v26.enums.ResponseContentTypeEnu" +
-      "m.ResponseContentType\"\254\001\n\027MutateGoogleAd" +
-      "sResponse\0221\n\025partial_failure_error\030\003 \001(\013" +
-      "2\022.google.rpc.Status\022^\n\032mutate_operation" +
-      "_responses\030\001 \003(\0132:.google.ads.googleads." +
-      "v26.services.MutateOperationResponse\"\3433\n" +
-      "\017MutateOperation\022a\n\033ad_group_ad_label_op" +
-      "eration\030\021 \001(\0132:.google.ads.googleads.v26" +
-      ".services.AdGroupAdLabelOperationH\000\022V\n\025a" +
-      "d_group_ad_operation\030\001 \001(\01325.google.ads." +
-      "googleads.v26.services.AdGroupAdOperatio" +
-      "nH\000\022\\\n\030ad_group_asset_operation\0308 \001(\01328." +
-      "google.ads.googleads.v26.services.AdGrou" +
-      "pAssetOperationH\000\022i\n\037ad_group_bid_modifi" +
-      "er_operation\030\002 \001(\0132>.google.ads.googlead" +
-      "s.v26.services.AdGroupBidModifierOperati" +
-      "onH\000\022y\n\'ad_group_criterion_customizer_op" +
-      "eration\030M \001(\0132F.google.ads.googleads.v26" +
-      ".services.AdGroupCriterionCustomizerOper" +
-      "ationH\000\022o\n\"ad_group_criterion_label_oper" +
-      "ation\030\022 \001(\0132A.google.ads.googleads.v26.s" +
-      "ervices.AdGroupCriterionLabelOperationH\000" +
-      "\022d\n\034ad_group_criterion_operation\030\003 \001(\0132<" +
+      "urementCampaign\022Y\n\026lift_measurement_vide" +
+      "o\030\210\002 \001(\01328.google.ads.googleads.v26.reso" +
+      "urces.LiftMeasurementVideo\022[\n\027lift_measu" +
+      "rement_flight\030\212\002 \001(\01329.google.ads.google" +
+      "ads.v26.resources.LiftMeasurementFlight\022" +
+      "`\n\032search_lift_keyword_bundle\030\213\002 \001(\0132;.g" +
+      "oogle.ads.googleads.v26.resources.Search" +
+      "LiftKeywordBundle\022}\n*android_privacy_sha" +
+      "red_key_google_ad_group\030\331\001 \001(\0132H.google." +
+      "ads.googleads.v26.resources.AndroidPriva" +
+      "cySharedKeyGoogleAdGroup\022~\n*android_priv" +
+      "acy_shared_key_google_campaign\030\332\001 \001(\0132I." +
+      "google.ads.googleads.v26.resources.Andro" +
+      "idPrivacySharedKeyGoogleCampaign\022\205\001\n.and" +
+      "roid_privacy_shared_key_google_network_t" +
+      "ype\030\333\001 \001(\0132L.google.ads.googleads.v26.re" +
+      "sources.AndroidPrivacySharedKeyGoogleNet" +
+      "workType\022V\n\025you_tube_video_upload\030\365\001 \001(\013" +
+      "26.google.ads.googleads.v26.resources.Yo" +
+      "uTubeVideoUpload\022P\n\021applied_incentive\030\366\001" +
+      " \001(\01324.google.ads.googleads.v26.resource" +
+      "s.AppliedIncentive\0229\n\007metrics\030\004 \001(\0132(.go" +
+      "ogle.ads.googleads.v26.common.Metrics\022;\n" +
+      "\010segments\030f \001(\0132).google.ads.googleads.v" +
+      "26.common.Segments\"\244\002\n\026MutateGoogleAdsRe" +
+      "quest\022\031\n\013customer_id\030\001 \001(\tB\004\342A\001\002\022S\n\021muta" +
+      "te_operations\030\002 \003(\01322.google.ads.googlea" +
+      "ds.v26.services.MutateOperationB\004\342A\001\002\022\027\n" +
+      "\017partial_failure\030\003 \001(\010\022\025\n\rvalidate_only\030" +
+      "\004 \001(\010\022j\n\025response_content_type\030\005 \001(\0162K.g" +
+      "oogle.ads.googleads.v26.enums.ResponseCo" +
+      "ntentTypeEnum.ResponseContentType\"\254\001\n\027Mu" +
+      "tateGoogleAdsResponse\0221\n\025partial_failure" +
+      "_error\030\003 \001(\0132\022.google.rpc.Status\022^\n\032muta" +
+      "te_operation_responses\030\001 \003(\0132:.google.ad" +
+      "s.googleads.v26.services.MutateOperation" +
+      "Response\"\3433\n\017MutateOperation\022a\n\033ad_group" +
+      "_ad_label_operation\030\021 \001(\0132:.google.ads.g" +
+      "oogleads.v26.services.AdGroupAdLabelOper" +
+      "ationH\000\022V\n\025ad_group_ad_operation\030\001 \001(\01325" +
       ".google.ads.googleads.v26.services.AdGro" +
-      "upCriterionOperationH\000\022f\n\035ad_group_custo" +
-      "mizer_operation\030K \001(\0132=.google.ads.googl" +
-      "eads.v26.services.AdGroupCustomizerOpera" +
-      "tionH\000\022\\\n\030ad_group_label_operation\030\025 \001(\013" +
-      "28.google.ads.googleads.v26.services.AdG" +
-      "roupLabelOperationH\000\022Q\n\022ad_group_operati" +
-      "on\030\005 \001(\01323.google.ads.googleads.v26.serv" +
-      "ices.AdGroupOperationH\000\022F\n\014ad_operation\030" +
-      "1 \001(\0132..google.ads.googleads.v26.service" +
-      "s.AdOperationH\000\022Y\n\026ad_parameter_operatio" +
-      "n\030\026 \001(\01327.google.ads.googleads.v26.servi" +
-      "ces.AdParameterOperationH\000\022L\n\017asset_oper" +
-      "ation\030\027 \001(\01321.google.ads.googleads.v26.s" +
-      "ervices.AssetOperationH\000\022b\n\033asset_group_" +
-      "asset_operation\030A \001(\0132;.google.ads.googl" +
-      "eads.v26.services.AssetGroupAssetOperati" +
-      "onH\000\022~\n*asset_group_listing_group_filter" +
-      "_operation\030N \001(\0132H.google.ads.googleads." +
-      "v26.services.AssetGroupListingGroupFilte" +
-      "rOperationH\000\022d\n\034asset_group_signal_opera" +
-      "tion\030P \001(\0132<.google.ads.googleads.v26.se" +
-      "rvices.AssetGroupSignalOperationH\000\022W\n\025as" +
-      "set_group_operation\030> \001(\01326.google.ads.g" +
-      "oogleads.v26.services.AssetGroupOperatio" +
-      "nH\000\022^\n\031asset_set_asset_operation\030G \001(\01329" +
-      ".google.ads.googleads.v26.services.Asset" +
-      "SetAssetOperationH\000\022S\n\023asset_set_operati" +
-      "on\030H \001(\01324.google.ads.googleads.v26.serv" +
-      "ices.AssetSetOperationH\000\022R\n\022audience_ope" +
-      "ration\030Q \001(\01324.google.ads.googleads.v26." +
-      "services.AudienceOperationH\000\022l\n bidding_" +
-      "data_exclusion_operation\030: \001(\0132@.google." +
-      "ads.googleads.v26.services.BiddingDataEx" +
-      "clusionOperationH\000\022|\n(bidding_seasonalit" +
-      "y_adjustment_operation\030; \001(\0132H.google.ad" +
-      "s.googleads.v26.services.BiddingSeasonal" +
-      "ityAdjustmentOperationH\000\022a\n\032bidding_stra" +
-      "tegy_operation\030\006 \001(\0132;.google.ads.google" +
-      "ads.v26.services.BiddingStrategyOperatio" +
-      "nH\000\022\\\n\030book_campaigns_operation\030Y \001(\01328." +
-      "google.ads.googleads.v26.actions.BookCam" +
-      "paignsOperationH\000\022]\n\030campaign_asset_oper" +
-      "ation\0304 \001(\01329.google.ads.googleads.v26.s" +
-      "ervices.CampaignAssetOperationH\000\022d\n\034camp" +
-      "aign_asset_set_operation\030I \001(\0132<.google." +
-      "ads.googleads.v26.services.CampaignAsset" +
-      "SetOperationH\000\022j\n\037campaign_bid_modifier_" +
-      "operation\030\007 \001(\0132?.google.ads.googleads.v" +
-      "26.services.CampaignBidModifierOperation" +
-      "H\000\022_\n\031campaign_budget_operation\030\010 \001(\0132:." +
-      "google.ads.googleads.v26.services.Campai" +
-      "gnBudgetOperationH\000\022p\n\"campaign_conversi" +
-      "on_goal_operation\030C \001(\0132B.google.ads.goo" +
-      "gleads.v26.services.CampaignConversionGo" +
-      "alOperationH\000\022e\n\034campaign_criterion_oper" +
-      "ation\030\r \001(\0132=.google.ads.googleads.v26.s" +
-      "ervices.CampaignCriterionOperationH\000\022g\n\035" +
-      "campaign_customizer_operation\030L \001(\0132>.go" +
+      "upAdOperationH\000\022\\\n\030ad_group_asset_operat" +
+      "ion\0308 \001(\01328.google.ads.googleads.v26.ser" +
+      "vices.AdGroupAssetOperationH\000\022i\n\037ad_grou" +
+      "p_bid_modifier_operation\030\002 \001(\0132>.google." +
+      "ads.googleads.v26.services.AdGroupBidMod" +
+      "ifierOperationH\000\022y\n\'ad_group_criterion_c" +
+      "ustomizer_operation\030M \001(\0132F.google.ads.g" +
+      "oogleads.v26.services.AdGroupCriterionCu" +
+      "stomizerOperationH\000\022o\n\"ad_group_criterio" +
+      "n_label_operation\030\022 \001(\0132A.google.ads.goo" +
+      "gleads.v26.services.AdGroupCriterionLabe" +
+      "lOperationH\000\022d\n\034ad_group_criterion_opera" +
+      "tion\030\003 \001(\0132<.google.ads.googleads.v26.se" +
+      "rvices.AdGroupCriterionOperationH\000\022f\n\035ad" +
+      "_group_customizer_operation\030K \001(\0132=.goog" +
+      "le.ads.googleads.v26.services.AdGroupCus" +
+      "tomizerOperationH\000\022\\\n\030ad_group_label_ope" +
+      "ration\030\025 \001(\01328.google.ads.googleads.v26." +
+      "services.AdGroupLabelOperationH\000\022Q\n\022ad_g" +
+      "roup_operation\030\005 \001(\01323.google.ads.google" +
+      "ads.v26.services.AdGroupOperationH\000\022F\n\014a" +
+      "d_operation\0301 \001(\0132..google.ads.googleads" +
+      ".v26.services.AdOperationH\000\022Y\n\026ad_parame" +
+      "ter_operation\030\026 \001(\01327.google.ads.googlea" +
+      "ds.v26.services.AdParameterOperationH\000\022L" +
+      "\n\017asset_operation\030\027 \001(\01321.google.ads.goo" +
+      "gleads.v26.services.AssetOperationH\000\022b\n\033" +
+      "asset_group_asset_operation\030A \001(\0132;.goog" +
+      "le.ads.googleads.v26.services.AssetGroup" +
+      "AssetOperationH\000\022~\n*asset_group_listing_" +
+      "group_filter_operation\030N \001(\0132H.google.ad" +
+      "s.googleads.v26.services.AssetGroupListi" +
+      "ngGroupFilterOperationH\000\022d\n\034asset_group_" +
+      "signal_operation\030P \001(\0132<.google.ads.goog" +
+      "leads.v26.services.AssetGroupSignalOpera" +
+      "tionH\000\022W\n\025asset_group_operation\030> \001(\01326." +
+      "google.ads.googleads.v26.services.AssetG" +
+      "roupOperationH\000\022^\n\031asset_set_asset_opera" +
+      "tion\030G \001(\01329.google.ads.googleads.v26.se" +
+      "rvices.AssetSetAssetOperationH\000\022S\n\023asset" +
+      "_set_operation\030H \001(\01324.google.ads.google" +
+      "ads.v26.services.AssetSetOperationH\000\022R\n\022" +
+      "audience_operation\030Q \001(\01324.google.ads.go" +
+      "ogleads.v26.services.AudienceOperationH\000" +
+      "\022l\n bidding_data_exclusion_operation\030: \001" +
+      "(\0132@.google.ads.googleads.v26.services.B" +
+      "iddingDataExclusionOperationH\000\022|\n(biddin" +
+      "g_seasonality_adjustment_operation\030; \001(\013" +
+      "2H.google.ads.googleads.v26.services.Bid" +
+      "dingSeasonalityAdjustmentOperationH\000\022a\n\032" +
+      "bidding_strategy_operation\030\006 \001(\0132;.googl" +
+      "e.ads.googleads.v26.services.BiddingStra" +
+      "tegyOperationH\000\022\\\n\030book_campaigns_operat" +
+      "ion\030Y \001(\01328.google.ads.googleads.v26.act" +
+      "ions.BookCampaignsOperationH\000\022]\n\030campaig" +
+      "n_asset_operation\0304 \001(\01329.google.ads.goo" +
+      "gleads.v26.services.CampaignAssetOperati" +
+      "onH\000\022d\n\034campaign_asset_set_operation\030I \001" +
+      "(\0132<.google.ads.googleads.v26.services.C" +
+      "ampaignAssetSetOperationH\000\022j\n\037campaign_b" +
+      "id_modifier_operation\030\007 \001(\0132?.google.ads" +
+      ".googleads.v26.services.CampaignBidModif" +
+      "ierOperationH\000\022_\n\031campaign_budget_operat" +
+      "ion\030\010 \001(\0132:.google.ads.googleads.v26.ser" +
+      "vices.CampaignBudgetOperationH\000\022p\n\"campa" +
+      "ign_conversion_goal_operation\030C \001(\0132B.go" +
       "ogle.ads.googleads.v26.services.Campaign" +
-      "CustomizerOperationH\000\022]\n\030campaign_draft_" +
-      "operation\030\030 \001(\01329.google.ads.googleads.v" +
-      "26.services.CampaignDraftOperationH\000\022]\n\030" +
-      "campaign_group_operation\030\t \001(\01329.google." +
-      "ads.googleads.v26.services.CampaignGroup" +
-      "OperationH\000\022]\n\030campaign_label_operation\030" +
-      "\034 \001(\01329.google.ads.googleads.v26.service" +
-      "s.CampaignLabelOperationH\000\022R\n\022campaign_o" +
-      "peration\030\n \001(\01324.google.ads.googleads.v2" +
-      "6.services.CampaignOperationH\000\022f\n\035campai" +
-      "gn_shared_set_operation\030\013 \001(\0132=.google.a" +
-      "ds.googleads.v26.services.CampaignShared" +
-      "SetOperationH\000\022c\n\033conversion_action_oper" +
-      "ation\030\014 \001(\0132<.google.ads.googleads.v26.s" +
-      "ervices.ConversionActionOperationH\000\022t\n$c" +
-      "onversion_custom_variable_operation\0307 \001(" +
-      "\0132D.google.ads.googleads.v26.services.Co" +
-      "nversionCustomVariableOperationH\000\022}\n)con" +
-      "version_goal_campaign_config_operation\030E" +
-      " \001(\0132H.google.ads.googleads.v26.services" +
-      ".ConversionGoalCampaignConfigOperationH\000" +
-      "\022j\n\037conversion_value_rule_operation\030? \001(" +
-      "\0132?.google.ads.googleads.v26.services.Co" +
-      "nversionValueRuleOperationH\000\022q\n#conversi" +
-      "on_value_rule_set_operation\030@ \001(\0132B.goog" +
-      "le.ads.googleads.v26.services.Conversion" +
-      "ValueRuleSetOperationH\000\022l\n custom_conver" +
-      "sion_goal_operation\030D \001(\0132@.google.ads.g" +
-      "oogleads.v26.services.CustomConversionGo" +
-      "alOperationH\000\022]\n\030customer_asset_operatio" +
-      "n\0309 \001(\01329.google.ads.googleads.v26.servi" +
-      "ces.CustomerAssetOperationH\000\022}\n)customer" +
-      "_budget_network_setting_operation\030\\ \001(\0132" +
-      "H.google.ads.googleads.v26.services.Cust" +
-      "omerBudgetNetworkSettingOperationH\000\022p\n\"c" +
-      "ustomer_conversion_goal_operation\030B \001(\0132" +
-      "B.google.ads.googleads.v26.services.Cust" +
-      "omerConversionGoalOperationH\000\022g\n\035custome" +
-      "r_customizer_operation\030O \001(\0132>.google.ad" +
-      "s.googleads.v26.services.CustomerCustomi" +
-      "zerOperationH\000\022]\n\030customer_label_operati" +
-      "on\030  \001(\01329.google.ads.googleads.v26.serv" +
-      "ices.CustomerLabelOperationH\000\022v\n%custome" +
-      "r_negative_criterion_operation\030\" \001(\0132E.g" +
-      "oogle.ads.googleads.v26.services.Custome" +
-      "rNegativeCriterionOperationH\000\022R\n\022custome" +
-      "r_operation\030# \001(\01324.google.ads.googleads" +
-      ".v26.services.CustomerOperationH\000\022i\n\036cus" +
-      "tomizer_attribute_operation\030F \001(\0132?.goog" +
-      "le.ads.googleads.v26.services.Customizer" +
-      "AttributeOperationH\000\022V\n\024experiment_opera" +
-      "tion\030R \001(\01326.google.ads.googleads.v26.se" +
-      "rvices.ExperimentOperationH\000\022]\n\030experime" +
-      "nt_arm_operation\030S \001(\01329.google.ads.goog" +
-      "leads.v26.services.ExperimentArmOperatio" +
-      "nH\000\022i\n\037keyword_plan_ad_group_operation\030," +
-      " \001(\0132>.google.ads.googleads.v26.services" +
-      ".KeywordPlanAdGroupOperationH\000\022x\n\'keywor" +
-      "d_plan_ad_group_keyword_operation\0302 \001(\0132" +
-      "E.google.ads.googleads.v26.services.Keyw" +
-      "ordPlanAdGroupKeywordOperationH\000\022y\n\'keyw" +
-      "ord_plan_campaign_keyword_operation\0303 \001(" +
-      "\0132F.google.ads.googleads.v26.services.Ke" +
-      "ywordPlanCampaignKeywordOperationH\000\022j\n\037k" +
-      "eyword_plan_campaign_operation\030- \001(\0132?.g" +
-      "oogle.ads.googleads.v26.services.Keyword" +
-      "PlanCampaignOperationH\000\022Y\n\026keyword_plan_" +
-      "operation\0300 \001(\01327.google.ads.googleads.v" +
-      "26.services.KeywordPlanOperationH\000\022L\n\017la" +
-      "bel_operation\030) \001(\01321.google.ads.googlea" +
-      "ds.v26.services.LabelOperationH\000\022^\n\031quot" +
-      "e_campaigns_operation\030X \001(\01329.google.ads" +
-      ".googleads.v26.actions.QuoteCampaignsOpe" +
-      "rationH\000\022w\n%recommendation_subscription_" +
-      "operation\030V \001(\0132F.google.ads.googleads.v" +
-      "26.services.RecommendationSubscriptionOp" +
-      "erationH\000\022e\n\034remarketing_action_operatio" +
-      "n\030+ \001(\0132=.google.ads.googleads.v26.servi" +
-      "ces.RemarketingActionOperationH\000\022a\n\032shar" +
-      "ed_criterion_operation\030\016 \001(\0132;.google.ad" +
-      "s.googleads.v26.services.SharedCriterion" +
-      "OperationH\000\022U\n\024shared_set_operation\030\017 \001(" +
-      "\01325.google.ads.googleads.v26.services.Sh" +
-      "aredSetOperationH\000\022l\n smart_campaign_set" +
-      "ting_operation\030= \001(\0132@.google.ads.google" +
-      "ads.v26.services.SmartCampaignSettingOpe" +
-      "rationH\000\022S\n\023user_list_operation\030\020 \001(\01324." +
-      "google.ads.googleads.v26.services.UserLi" +
-      "stOperationH\000B\013\n\toperation\"\3403\n\027MutateOpe" +
-      "rationResponse\022a\n\030ad_group_ad_label_resu" +
-      "lt\030\021 \001(\0132=.google.ads.googleads.v26.serv" +
-      "ices.MutateAdGroupAdLabelResultH\000\022V\n\022ad_" +
-      "group_ad_result\030\001 \001(\01328.google.ads.googl" +
-      "eads.v26.services.MutateAdGroupAdResultH" +
-      "\000\022\\\n\025ad_group_asset_result\0308 \001(\0132;.googl" +
-      "e.ads.googleads.v26.services.MutateAdGro" +
-      "upAssetResultH\000\022i\n\034ad_group_bid_modifier" +
-      "_result\030\002 \001(\0132A.google.ads.googleads.v26" +
-      ".services.MutateAdGroupBidModifierResult" +
-      "H\000\022y\n$ad_group_criterion_customizer_resu" +
-      "lt\030M \001(\0132I.google.ads.googleads.v26.serv" +
-      "ices.MutateAdGroupCriterionCustomizerRes" +
-      "ultH\000\022o\n\037ad_group_criterion_label_result" +
-      "\030\022 \001(\0132D.google.ads.googleads.v26.servic" +
-      "es.MutateAdGroupCriterionLabelResultH\000\022d" +
-      "\n\031ad_group_criterion_result\030\003 \001(\0132?.goog" +
+      "ConversionGoalOperationH\000\022e\n\034campaign_cr" +
+      "iterion_operation\030\r \001(\0132=.google.ads.goo" +
+      "gleads.v26.services.CampaignCriterionOpe" +
+      "rationH\000\022g\n\035campaign_customizer_operatio" +
+      "n\030L \001(\0132>.google.ads.googleads.v26.servi" +
+      "ces.CampaignCustomizerOperationH\000\022]\n\030cam" +
+      "paign_draft_operation\030\030 \001(\01329.google.ads" +
+      ".googleads.v26.services.CampaignDraftOpe" +
+      "rationH\000\022]\n\030campaign_group_operation\030\t \001" +
+      "(\01329.google.ads.googleads.v26.services.C" +
+      "ampaignGroupOperationH\000\022]\n\030campaign_labe" +
+      "l_operation\030\034 \001(\01329.google.ads.googleads" +
+      ".v26.services.CampaignLabelOperationH\000\022R" +
+      "\n\022campaign_operation\030\n \001(\01324.google.ads." +
+      "googleads.v26.services.CampaignOperation" +
+      "H\000\022f\n\035campaign_shared_set_operation\030\013 \001(" +
+      "\0132=.google.ads.googleads.v26.services.Ca" +
+      "mpaignSharedSetOperationH\000\022c\n\033conversion" +
+      "_action_operation\030\014 \001(\0132<.google.ads.goo" +
+      "gleads.v26.services.ConversionActionOper" +
+      "ationH\000\022t\n$conversion_custom_variable_op" +
+      "eration\0307 \001(\0132D.google.ads.googleads.v26" +
+      ".services.ConversionCustomVariableOperat" +
+      "ionH\000\022}\n)conversion_goal_campaign_config" +
+      "_operation\030E \001(\0132H.google.ads.googleads." +
+      "v26.services.ConversionGoalCampaignConfi" +
+      "gOperationH\000\022j\n\037conversion_value_rule_op" +
+      "eration\030? \001(\0132?.google.ads.googleads.v26" +
+      ".services.ConversionValueRuleOperationH\000" +
+      "\022q\n#conversion_value_rule_set_operation\030" +
+      "@ \001(\0132B.google.ads.googleads.v26.service" +
+      "s.ConversionValueRuleSetOperationH\000\022l\n c" +
+      "ustom_conversion_goal_operation\030D \001(\0132@." +
+      "google.ads.googleads.v26.services.Custom" +
+      "ConversionGoalOperationH\000\022]\n\030customer_as" +
+      "set_operation\0309 \001(\01329.google.ads.googlea" +
+      "ds.v26.services.CustomerAssetOperationH\000" +
+      "\022}\n)customer_budget_network_setting_oper" +
+      "ation\030\\ \001(\0132H.google.ads.googleads.v26.s" +
+      "ervices.CustomerBudgetNetworkSettingOper" +
+      "ationH\000\022p\n\"customer_conversion_goal_oper" +
+      "ation\030B \001(\0132B.google.ads.googleads.v26.s" +
+      "ervices.CustomerConversionGoalOperationH" +
+      "\000\022g\n\035customer_customizer_operation\030O \001(\013" +
+      "2>.google.ads.googleads.v26.services.Cus" +
+      "tomerCustomizerOperationH\000\022]\n\030customer_l" +
+      "abel_operation\030  \001(\01329.google.ads.google" +
+      "ads.v26.services.CustomerLabelOperationH" +
+      "\000\022v\n%customer_negative_criterion_operati" +
+      "on\030\" \001(\0132E.google.ads.googleads.v26.serv" +
+      "ices.CustomerNegativeCriterionOperationH" +
+      "\000\022R\n\022customer_operation\030# \001(\01324.google.a" +
+      "ds.googleads.v26.services.CustomerOperat" +
+      "ionH\000\022i\n\036customizer_attribute_operation\030" +
+      "F \001(\0132?.google.ads.googleads.v26.service" +
+      "s.CustomizerAttributeOperationH\000\022V\n\024expe" +
+      "riment_operation\030R \001(\01326.google.ads.goog" +
+      "leads.v26.services.ExperimentOperationH\000" +
+      "\022]\n\030experiment_arm_operation\030S \001(\01329.goo" +
+      "gle.ads.googleads.v26.services.Experimen" +
+      "tArmOperationH\000\022i\n\037keyword_plan_ad_group" +
+      "_operation\030, \001(\0132>.google.ads.googleads." +
+      "v26.services.KeywordPlanAdGroupOperation" +
+      "H\000\022x\n\'keyword_plan_ad_group_keyword_oper" +
+      "ation\0302 \001(\0132E.google.ads.googleads.v26.s" +
+      "ervices.KeywordPlanAdGroupKeywordOperati" +
+      "onH\000\022y\n\'keyword_plan_campaign_keyword_op" +
+      "eration\0303 \001(\0132F.google.ads.googleads.v26" +
+      ".services.KeywordPlanCampaignKeywordOper" +
+      "ationH\000\022j\n\037keyword_plan_campaign_operati" +
+      "on\030- \001(\0132?.google.ads.googleads.v26.serv" +
+      "ices.KeywordPlanCampaignOperationH\000\022Y\n\026k" +
+      "eyword_plan_operation\0300 \001(\01327.google.ads" +
+      ".googleads.v26.services.KeywordPlanOpera" +
+      "tionH\000\022L\n\017label_operation\030) \001(\01321.google" +
+      ".ads.googleads.v26.services.LabelOperati" +
+      "onH\000\022^\n\031quote_campaigns_operation\030X \001(\0132" +
+      "9.google.ads.googleads.v26.actions.Quote" +
+      "CampaignsOperationH\000\022w\n%recommendation_s" +
+      "ubscription_operation\030V \001(\0132F.google.ads" +
+      ".googleads.v26.services.RecommendationSu" +
+      "bscriptionOperationH\000\022e\n\034remarketing_act" +
+      "ion_operation\030+ \001(\0132=.google.ads.googlea" +
+      "ds.v26.services.RemarketingActionOperati" +
+      "onH\000\022a\n\032shared_criterion_operation\030\016 \001(\013" +
+      "2;.google.ads.googleads.v26.services.Sha" +
+      "redCriterionOperationH\000\022U\n\024shared_set_op" +
+      "eration\030\017 \001(\01325.google.ads.googleads.v26" +
+      ".services.SharedSetOperationH\000\022l\n smart_" +
+      "campaign_setting_operation\030= \001(\0132@.googl" +
+      "e.ads.googleads.v26.services.SmartCampai" +
+      "gnSettingOperationH\000\022S\n\023user_list_operat" +
+      "ion\030\020 \001(\01324.google.ads.googleads.v26.ser" +
+      "vices.UserListOperationH\000B\013\n\toperation\"\340" +
+      "3\n\027MutateOperationResponse\022a\n\030ad_group_a" +
+      "d_label_result\030\021 \001(\0132=.google.ads.google" +
+      "ads.v26.services.MutateAdGroupAdLabelRes" +
+      "ultH\000\022V\n\022ad_group_ad_result\030\001 \001(\01328.goog" +
       "le.ads.googleads.v26.services.MutateAdGr" +
-      "oupCriterionResultH\000\022f\n\032ad_group_customi" +
-      "zer_result\030K \001(\0132@.google.ads.googleads." +
-      "v26.services.MutateAdGroupCustomizerResu" +
-      "ltH\000\022\\\n\025ad_group_label_result\030\025 \001(\0132;.go" +
-      "ogle.ads.googleads.v26.services.MutateAd" +
-      "GroupLabelResultH\000\022Q\n\017ad_group_result\030\005 " +
-      "\001(\01326.google.ads.googleads.v26.services." +
-      "MutateAdGroupResultH\000\022Y\n\023ad_parameter_re" +
-      "sult\030\026 \001(\0132:.google.ads.googleads.v26.se" +
-      "rvices.MutateAdParameterResultH\000\022F\n\tad_r" +
-      "esult\0301 \001(\01321.google.ads.googleads.v26.s" +
-      "ervices.MutateAdResultH\000\022L\n\014asset_result" +
-      "\030\027 \001(\01324.google.ads.googleads.v26.servic" +
-      "es.MutateAssetResultH\000\022b\n\030asset_group_as" +
-      "set_result\030A \001(\0132>.google.ads.googleads." +
-      "v26.services.MutateAssetGroupAssetResult" +
-      "H\000\022~\n\'asset_group_listing_group_filter_r" +
-      "esult\030N \001(\0132K.google.ads.googleads.v26.s" +
-      "ervices.MutateAssetGroupListingGroupFilt" +
-      "erResultH\000\022d\n\031asset_group_signal_result\030" +
-      "O \001(\0132?.google.ads.googleads.v26.service" +
-      "s.MutateAssetGroupSignalResultH\000\022W\n\022asse" +
-      "t_group_result\030> \001(\01329.google.ads.google" +
-      "ads.v26.services.MutateAssetGroupResultH" +
-      "\000\022^\n\026asset_set_asset_result\030G \001(\0132<.goog" +
-      "le.ads.googleads.v26.services.MutateAsse" +
-      "tSetAssetResultH\000\022S\n\020asset_set_result\030H " +
-      "\001(\01327.google.ads.googleads.v26.services." +
-      "MutateAssetSetResultH\000\022R\n\017audience_resul" +
-      "t\030P \001(\01327.google.ads.googleads.v26.servi" +
-      "ces.MutateAudienceResultH\000\022m\n\035bidding_da" +
-      "ta_exclusion_result\030: \001(\0132D.google.ads.g" +
-      "oogleads.v26.services.MutateBiddingDataE" +
-      "xclusionsResultH\000\022}\n%bidding_seasonality" +
-      "_adjustment_result\030; \001(\0132L.google.ads.go" +
-      "ogleads.v26.services.MutateBiddingSeason" +
-      "alityAdjustmentsResultH\000\022a\n\027bidding_stra" +
-      "tegy_result\030\006 \001(\0132>.google.ads.googleads" +
-      ".v26.services.MutateBiddingStrategyResul" +
-      "tH\000\022V\n\025book_campaigns_result\030Y \001(\01325.goo" +
-      "gle.ads.googleads.v26.actions.BookCampai" +
-      "gnsResultH\000\022]\n\025campaign_asset_result\0304 \001" +
-      "(\0132<.google.ads.googleads.v26.services.M" +
-      "utateCampaignAssetResultH\000\022d\n\031campaign_a" +
-      "sset_set_result\030I \001(\0132?.google.ads.googl" +
-      "eads.v26.services.MutateCampaignAssetSet" +
-      "ResultH\000\022j\n\034campaign_bid_modifier_result" +
-      "\030\007 \001(\0132B.google.ads.googleads.v26.servic" +
-      "es.MutateCampaignBidModifierResultH\000\022_\n\026" +
-      "campaign_budget_result\030\010 \001(\0132=.google.ad" +
-      "s.googleads.v26.services.MutateCampaignB" +
-      "udgetResultH\000\022p\n\037campaign_conversion_goa" +
-      "l_result\030C \001(\0132E.google.ads.googleads.v2" +
-      "6.services.MutateCampaignConversionGoalR" +
-      "esultH\000\022e\n\031campaign_criterion_result\030\r \001" +
-      "(\0132@.google.ads.googleads.v26.services.M" +
-      "utateCampaignCriterionResultH\000\022g\n\032campai" +
-      "gn_customizer_result\030L \001(\0132A.google.ads." +
-      "googleads.v26.services.MutateCampaignCus" +
-      "tomizerResultH\000\022]\n\025campaign_draft_result" +
-      "\030\030 \001(\0132<.google.ads.googleads.v26.servic" +
-      "es.MutateCampaignDraftResultH\000\022]\n\025campai" +
-      "gn_group_result\030\t \001(\0132<.google.ads.googl" +
-      "eads.v26.services.MutateCampaignGroupRes" +
-      "ultH\000\022]\n\025campaign_label_result\030\034 \001(\0132<.g" +
-      "oogle.ads.googleads.v26.services.MutateC" +
-      "ampaignLabelResultH\000\022R\n\017campaign_result\030" +
-      "\n \001(\01327.google.ads.googleads.v26.service" +
-      "s.MutateCampaignResultH\000\022f\n\032campaign_sha" +
-      "red_set_result\030\013 \001(\0132@.google.ads.google" +
-      "ads.v26.services.MutateCampaignSharedSet" +
-      "ResultH\000\022c\n\030conversion_action_result\030\014 \001" +
-      "(\0132?.google.ads.googleads.v26.services.M" +
-      "utateConversionActionResultH\000\022t\n!convers" +
-      "ion_custom_variable_result\0307 \001(\0132G.googl" +
-      "e.ads.googleads.v26.services.MutateConve" +
-      "rsionCustomVariableResultH\000\022}\n&conversio" +
-      "n_goal_campaign_config_result\030E \001(\0132K.go" +
-      "ogle.ads.googleads.v26.services.MutateCo" +
-      "nversionGoalCampaignConfigResultH\000\022j\n\034co" +
-      "nversion_value_rule_result\030? \001(\0132B.googl" +
-      "e.ads.googleads.v26.services.MutateConve" +
-      "rsionValueRuleResultH\000\022q\n conversion_val" +
-      "ue_rule_set_result\030@ \001(\0132E.google.ads.go" +
-      "ogleads.v26.services.MutateConversionVal" +
-      "ueRuleSetResultH\000\022l\n\035custom_conversion_g" +
-      "oal_result\030D \001(\0132C.google.ads.googleads." +
-      "v26.services.MutateCustomConversionGoalR" +
-      "esultH\000\022]\n\025customer_asset_result\0309 \001(\0132<" +
+      "oupAdResultH\000\022\\\n\025ad_group_asset_result\0308" +
+      " \001(\0132;.google.ads.googleads.v26.services" +
+      ".MutateAdGroupAssetResultH\000\022i\n\034ad_group_" +
+      "bid_modifier_result\030\002 \001(\0132A.google.ads.g" +
+      "oogleads.v26.services.MutateAdGroupBidMo" +
+      "difierResultH\000\022y\n$ad_group_criterion_cus" +
+      "tomizer_result\030M \001(\0132I.google.ads.google" +
+      "ads.v26.services.MutateAdGroupCriterionC" +
+      "ustomizerResultH\000\022o\n\037ad_group_criterion_" +
+      "label_result\030\022 \001(\0132D.google.ads.googlead" +
+      "s.v26.services.MutateAdGroupCriterionLab" +
+      "elResultH\000\022d\n\031ad_group_criterion_result\030" +
+      "\003 \001(\0132?.google.ads.googleads.v26.service" +
+      "s.MutateAdGroupCriterionResultH\000\022f\n\032ad_g" +
+      "roup_customizer_result\030K \001(\0132@.google.ad" +
+      "s.googleads.v26.services.MutateAdGroupCu" +
+      "stomizerResultH\000\022\\\n\025ad_group_label_resul" +
+      "t\030\025 \001(\0132;.google.ads.googleads.v26.servi" +
+      "ces.MutateAdGroupLabelResultH\000\022Q\n\017ad_gro" +
+      "up_result\030\005 \001(\01326.google.ads.googleads.v" +
+      "26.services.MutateAdGroupResultH\000\022Y\n\023ad_" +
+      "parameter_result\030\026 \001(\0132:.google.ads.goog" +
+      "leads.v26.services.MutateAdParameterResu" +
+      "ltH\000\022F\n\tad_result\0301 \001(\01321.google.ads.goo" +
+      "gleads.v26.services.MutateAdResultH\000\022L\n\014" +
+      "asset_result\030\027 \001(\01324.google.ads.googlead" +
+      "s.v26.services.MutateAssetResultH\000\022b\n\030as" +
+      "set_group_asset_result\030A \001(\0132>.google.ad" +
+      "s.googleads.v26.services.MutateAssetGrou" +
+      "pAssetResultH\000\022~\n\'asset_group_listing_gr" +
+      "oup_filter_result\030N \001(\0132K.google.ads.goo" +
+      "gleads.v26.services.MutateAssetGroupList" +
+      "ingGroupFilterResultH\000\022d\n\031asset_group_si" +
+      "gnal_result\030O \001(\0132?.google.ads.googleads" +
+      ".v26.services.MutateAssetGroupSignalResu" +
+      "ltH\000\022W\n\022asset_group_result\030> \001(\01329.googl" +
+      "e.ads.googleads.v26.services.MutateAsset" +
+      "GroupResultH\000\022^\n\026asset_set_asset_result\030" +
+      "G \001(\0132<.google.ads.googleads.v26.service" +
+      "s.MutateAssetSetAssetResultH\000\022S\n\020asset_s" +
+      "et_result\030H \001(\01327.google.ads.googleads.v" +
+      "26.services.MutateAssetSetResultH\000\022R\n\017au" +
+      "dience_result\030P \001(\01327.google.ads.googlea" +
+      "ds.v26.services.MutateAudienceResultH\000\022m" +
+      "\n\035bidding_data_exclusion_result\030: \001(\0132D." +
+      "google.ads.googleads.v26.services.Mutate" +
+      "BiddingDataExclusionsResultH\000\022}\n%bidding" +
+      "_seasonality_adjustment_result\030; \001(\0132L.g" +
+      "oogle.ads.googleads.v26.services.MutateB" +
+      "iddingSeasonalityAdjustmentsResultH\000\022a\n\027" +
+      "bidding_strategy_result\030\006 \001(\0132>.google.a" +
+      "ds.googleads.v26.services.MutateBiddingS" +
+      "trategyResultH\000\022V\n\025book_campaigns_result" +
+      "\030Y \001(\01325.google.ads.googleads.v26.action" +
+      "s.BookCampaignsResultH\000\022]\n\025campaign_asse" +
+      "t_result\0304 \001(\0132<.google.ads.googleads.v2" +
+      "6.services.MutateCampaignAssetResultH\000\022d" +
+      "\n\031campaign_asset_set_result\030I \001(\0132?.goog" +
+      "le.ads.googleads.v26.services.MutateCamp" +
+      "aignAssetSetResultH\000\022j\n\034campaign_bid_mod" +
+      "ifier_result\030\007 \001(\0132B.google.ads.googlead" +
+      "s.v26.services.MutateCampaignBidModifier" +
+      "ResultH\000\022_\n\026campaign_budget_result\030\010 \001(\013" +
+      "2=.google.ads.googleads.v26.services.Mut" +
+      "ateCampaignBudgetResultH\000\022p\n\037campaign_co" +
+      "nversion_goal_result\030C \001(\0132E.google.ads." +
+      "googleads.v26.services.MutateCampaignCon" +
+      "versionGoalResultH\000\022e\n\031campaign_criterio" +
+      "n_result\030\r \001(\0132@.google.ads.googleads.v2" +
+      "6.services.MutateCampaignCriterionResult" +
+      "H\000\022g\n\032campaign_customizer_result\030L \001(\0132A" +
       ".google.ads.googleads.v26.services.Mutat" +
-      "eCustomerAssetResultH\000\022}\n&customer_budge" +
-      "t_network_setting_result\030\\ \001(\0132K.google." +
-      "ads.googleads.v26.services.MutateCustome" +
-      "rBudgetNetworkSettingResultH\000\022p\n\037custome" +
-      "r_conversion_goal_result\030B \001(\0132E.google." +
-      "ads.googleads.v26.services.MutateCustome" +
-      "rConversionGoalResultH\000\022g\n\032customer_cust" +
-      "omizer_result\030J \001(\0132A.google.ads.googlea" +
-      "ds.v26.services.MutateCustomerCustomizer" +
-      "ResultH\000\022]\n\025customer_label_result\030  \001(\0132" +
-      "<.google.ads.googleads.v26.services.Muta" +
-      "teCustomerLabelResultH\000\022u\n\"customer_nega" +
-      "tive_criterion_result\030\" \001(\0132G.google.ads" +
-      ".googleads.v26.services.MutateCustomerNe" +
-      "gativeCriteriaResultH\000\022R\n\017customer_resul" +
-      "t\030# \001(\01327.google.ads.googleads.v26.servi" +
-      "ces.MutateCustomerResultH\000\022i\n\033customizer" +
-      "_attribute_result\030F \001(\0132B.google.ads.goo" +
-      "gleads.v26.services.MutateCustomizerAttr" +
-      "ibuteResultH\000\022V\n\021experiment_result\030Q \001(\013" +
-      "29.google.ads.googleads.v26.services.Mut" +
-      "ateExperimentResultH\000\022]\n\025experiment_arm_" +
-      "result\030R \001(\0132<.google.ads.googleads.v26." +
-      "services.MutateExperimentArmResultH\000\022i\n\034" +
-      "keyword_plan_ad_group_result\030, \001(\0132A.goo" +
-      "gle.ads.googleads.v26.services.MutateKey" +
-      "wordPlanAdGroupResultH\000\022j\n\034keyword_plan_" +
-      "campaign_result\030- \001(\0132B.google.ads.googl" +
-      "eads.v26.services.MutateKeywordPlanCampa" +
-      "ignResultH\000\022x\n$keyword_plan_ad_group_key" +
-      "word_result\0302 \001(\0132H.google.ads.googleads" +
-      ".v26.services.MutateKeywordPlanAdGroupKe" +
-      "ywordResultH\000\022y\n$keyword_plan_campaign_k" +
-      "eyword_result\0303 \001(\0132I.google.ads.googlea" +
-      "ds.v26.services.MutateKeywordPlanCampaig" +
-      "nKeywordResultH\000\022Z\n\023keyword_plan_result\030" +
-      "0 \001(\0132;.google.ads.googleads.v26.service" +
-      "s.MutateKeywordPlansResultH\000\022L\n\014label_re" +
-      "sult\030) \001(\01324.google.ads.googleads.v26.se" +
-      "rvices.MutateLabelResultH\000\022X\n\026quote_camp" +
-      "aigns_result\030X \001(\01326.google.ads.googlead" +
-      "s.v26.actions.QuoteCampaignsResultH\000\022w\n\"" +
-      "recommendation_subscription_result\030U \001(\013" +
-      "2I.google.ads.googleads.v26.services.Mut" +
-      "ateRecommendationSubscriptionResultH\000\022e\n",
-      "\031remarketing_action_result\030+ \001(\0132@.googl" +
-      "e.ads.googleads.v26.services.MutateRemar" +
-      "ketingActionResultH\000\022a\n\027shared_criterion" +
-      "_result\030\016 \001(\0132>.google.ads.googleads.v26" +
-      ".services.MutateSharedCriterionResultH\000\022" +
-      "U\n\021shared_set_result\030\017 \001(\01328.google.ads." +
-      "googleads.v26.services.MutateSharedSetRe" +
-      "sultH\000\022l\n\035smart_campaign_setting_result\030" +
-      "= \001(\0132C.google.ads.googleads.v26.service" +
-      "s.MutateSmartCampaignSettingResultH\000\022S\n\020" +
-      "user_list_result\030\020 \001(\01327.google.ads.goog" +
-      "leads.v26.services.MutateUserListResultH" +
-      "\000B\n\n\010response\"f\n\016SearchSettings\022\024\n\014omit_" +
-      "results\030\001 \001(\010\022\032\n\022return_summary_row\030\002 \001(" +
-      "\010\022\"\n\032return_total_results_count\030\003 \001(\010\"\234\001" +
-      "\n\020MetricAttributes\022\014\n\004name\030\001 \001(\t\022Q\n\nattr" +
-      "ibutes\030\002 \003(\0132=.google.ads.googleads.v26." +
-      "services.MetricAttributes.Attribute\032\'\n\tA" +
-      "ttribute\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t2\365\005\n" +
-      "\020GoogleAdsService\022\317\001\n\006Search\0229.google.ad" +
-      "s.googleads.v26.services.SearchGoogleAds" +
-      "Request\032:.google.ads.googleads.v26.servi" +
-      "ces.SearchGoogleAdsResponse\"N\332A\021customer" +
-      "_id,query\202\323\344\223\0024\"//v26/customers/{custome" +
-      "r_id=*}/googleAds:search:\001*\022\351\001\n\014SearchSt" +
-      "ream\022?.google.ads.googleads.v26.services" +
-      ".SearchGoogleAdsStreamRequest\032@.google.a" +
-      "ds.googleads.v26.services.SearchGoogleAd" +
-      "sStreamResponse\"T\332A\021customer_id,query\202\323\344" +
-      "\223\002:\"5/v26/customers/{customer_id=*}/goog" +
-      "leAds:searchStream:\001*0\001\022\333\001\n\006Mutate\0229.goo" +
-      "gle.ads.googleads.v26.services.MutateGoo" +
-      "gleAdsRequest\032:.google.ads.googleads.v26" +
-      ".services.MutateGoogleAdsResponse\"Z\332A\035cu" +
-      "stomer_id,mutate_operations\202\323\344\223\0024\"//v26/" +
-      "customers/{customer_id=*}/googleAds:muta" +
-      "te:\001*\032E\312A\030googleads.googleapis.com\322A\'htt" +
-      "ps://www.googleapis.com/auth/adwordsB\201\002\n" +
-      "%com.google.ads.googleads.v26.servicesB\025" +
-      "GoogleAdsServiceProtoP\001ZIgoogle.golang.o" +
-      "rg/genproto/googleapis/ads/googleads/v26" +
-      "/services;services\242\002\003GAA\252\002!Google.Ads.Go" +
-      "ogleAds.V26.Services\312\002!Google\\Ads\\Google" +
-      "Ads\\V26\\Services\352\002%Google::Ads::GoogleAd" +
-      "s::V26::Servicesb\006proto3"
+      "eCampaignCustomizerResultH\000\022]\n\025campaign_" +
+      "draft_result\030\030 \001(\0132<.google.ads.googlead" +
+      "s.v26.services.MutateCampaignDraftResult" +
+      "H\000\022]\n\025campaign_group_result\030\t \001(\0132<.goog" +
+      "le.ads.googleads.v26.services.MutateCamp" +
+      "aignGroupResultH\000\022]\n\025campaign_label_resu" +
+      "lt\030\034 \001(\0132<.google.ads.googleads.v26.serv" +
+      "ices.MutateCampaignLabelResultH\000\022R\n\017camp" +
+      "aign_result\030\n \001(\01327.google.ads.googleads" +
+      ".v26.services.MutateCampaignResultH\000\022f\n\032" +
+      "campaign_shared_set_result\030\013 \001(\0132@.googl" +
+      "e.ads.googleads.v26.services.MutateCampa" +
+      "ignSharedSetResultH\000\022c\n\030conversion_actio" +
+      "n_result\030\014 \001(\0132?.google.ads.googleads.v2" +
+      "6.services.MutateConversionActionResultH" +
+      "\000\022t\n!conversion_custom_variable_result\0307" +
+      " \001(\0132G.google.ads.googleads.v26.services" +
+      ".MutateConversionCustomVariableResultH\000\022" +
+      "}\n&conversion_goal_campaign_config_resul" +
+      "t\030E \001(\0132K.google.ads.googleads.v26.servi" +
+      "ces.MutateConversionGoalCampaignConfigRe" +
+      "sultH\000\022j\n\034conversion_value_rule_result\030?" +
+      " \001(\0132B.google.ads.googleads.v26.services" +
+      ".MutateConversionValueRuleResultH\000\022q\n co" +
+      "nversion_value_rule_set_result\030@ \001(\0132E.g" +
+      "oogle.ads.googleads.v26.services.MutateC" +
+      "onversionValueRuleSetResultH\000\022l\n\035custom_" +
+      "conversion_goal_result\030D \001(\0132C.google.ad" +
+      "s.googleads.v26.services.MutateCustomCon" +
+      "versionGoalResultH\000\022]\n\025customer_asset_re" +
+      "sult\0309 \001(\0132<.google.ads.googleads.v26.se" +
+      "rvices.MutateCustomerAssetResultH\000\022}\n&cu" +
+      "stomer_budget_network_setting_result\030\\ \001" +
+      "(\0132K.google.ads.googleads.v26.services.M" +
+      "utateCustomerBudgetNetworkSettingResultH" +
+      "\000\022p\n\037customer_conversion_goal_result\030B \001" +
+      "(\0132E.google.ads.googleads.v26.services.M" +
+      "utateCustomerConversionGoalResultH\000\022g\n\032c" +
+      "ustomer_customizer_result\030J \001(\0132A.google" +
+      ".ads.googleads.v26.services.MutateCustom" +
+      "erCustomizerResultH\000\022]\n\025customer_label_r" +
+      "esult\030  \001(\0132<.google.ads.googleads.v26.s" +
+      "ervices.MutateCustomerLabelResultH\000\022u\n\"c" +
+      "ustomer_negative_criterion_result\030\" \001(\0132" +
+      "G.google.ads.googleads.v26.services.Muta" +
+      "teCustomerNegativeCriteriaResultH\000\022R\n\017cu" +
+      "stomer_result\030# \001(\01327.google.ads.googlea" +
+      "ds.v26.services.MutateCustomerResultH\000\022i" +
+      "\n\033customizer_attribute_result\030F \001(\0132B.go" +
+      "ogle.ads.googleads.v26.services.MutateCu" +
+      "stomizerAttributeResultH\000\022V\n\021experiment_" +
+      "result\030Q \001(\01329.google.ads.googleads.v26." +
+      "services.MutateExperimentResultH\000\022]\n\025exp" +
+      "eriment_arm_result\030R \001(\0132<.google.ads.go" +
+      "ogleads.v26.services.MutateExperimentArm" +
+      "ResultH\000\022i\n\034keyword_plan_ad_group_result" +
+      "\030, \001(\0132A.google.ads.googleads.v26.servic" +
+      "es.MutateKeywordPlanAdGroupResultH\000\022j\n\034k" +
+      "eyword_plan_campaign_result\030- \001(\0132B.goog" +
+      "le.ads.googleads.v26.services.MutateKeyw" +
+      "ordPlanCampaignResultH\000\022x\n$keyword_plan_" +
+      "ad_group_keyword_result\0302 \001(\0132H.google.a" +
+      "ds.googleads.v26.services.MutateKeywordP" +
+      "lanAdGroupKeywordResultH\000\022y\n$keyword_pla" +
+      "n_campaign_keyword_result\0303 \001(\0132I.google" +
+      ".ads.googleads.v26.services.MutateKeywor" +
+      "dPlanCampaignKeywordResultH\000\022Z\n\023keyword_" +
+      "plan_result\0300 \001(\0132;.google.ads.googleads" +
+      ".v26.services.MutateKeywordPlansResultH\000" +
+      "\022L\n\014label_result\030) \001(\01324.google.ads.goog" +
+      "leads.v26.services.MutateLabelResultH\000\022X" +
+      "\n\026quote_campaigns_result\030X \001(\01326.google.",
+      "ads.googleads.v26.actions.QuoteCampaigns" +
+      "ResultH\000\022w\n\"recommendation_subscription_" +
+      "result\030U \001(\0132I.google.ads.googleads.v26." +
+      "services.MutateRecommendationSubscriptio" +
+      "nResultH\000\022e\n\031remarketing_action_result\030+" +
+      " \001(\0132@.google.ads.googleads.v26.services" +
+      ".MutateRemarketingActionResultH\000\022a\n\027shar" +
+      "ed_criterion_result\030\016 \001(\0132>.google.ads.g" +
+      "oogleads.v26.services.MutateSharedCriter" +
+      "ionResultH\000\022U\n\021shared_set_result\030\017 \001(\01328" +
+      ".google.ads.googleads.v26.services.Mutat" +
+      "eSharedSetResultH\000\022l\n\035smart_campaign_set" +
+      "ting_result\030= \001(\0132C.google.ads.googleads" +
+      ".v26.services.MutateSmartCampaignSetting" +
+      "ResultH\000\022S\n\020user_list_result\030\020 \001(\01327.goo" +
+      "gle.ads.googleads.v26.services.MutateUse" +
+      "rListResultH\000B\n\n\010response\"f\n\016SearchSetti" +
+      "ngs\022\024\n\014omit_results\030\001 \001(\010\022\032\n\022return_summ" +
+      "ary_row\030\002 \001(\010\022\"\n\032return_total_results_co" +
+      "unt\030\003 \001(\010\"\234\001\n\020MetricAttributes\022\014\n\004name\030\001" +
+      " \001(\t\022Q\n\nattributes\030\002 \003(\0132=.google.ads.go" +
+      "ogleads.v26.services.MetricAttributes.At" +
+      "tribute\032\'\n\tAttribute\022\013\n\003key\030\001 \001(\t\022\r\n\005val" +
+      "ue\030\002 \001(\t2\365\005\n\020GoogleAdsService\022\317\001\n\006Search" +
+      "\0229.google.ads.googleads.v26.services.Sea" +
+      "rchGoogleAdsRequest\032:.google.ads.googlea" +
+      "ds.v26.services.SearchGoogleAdsResponse\"" +
+      "N\332A\021customer_id,query\202\323\344\223\0024\"//v26/custom" +
+      "ers/{customer_id=*}/googleAds:search:\001*\022" +
+      "\351\001\n\014SearchStream\022?.google.ads.googleads." +
+      "v26.services.SearchGoogleAdsStreamReques" +
+      "t\032@.google.ads.googleads.v26.services.Se" +
+      "archGoogleAdsStreamResponse\"T\332A\021customer" +
+      "_id,query\202\323\344\223\002:\"5/v26/customers/{custome" +
+      "r_id=*}/googleAds:searchStream:\001*0\001\022\333\001\n\006" +
+      "Mutate\0229.google.ads.googleads.v26.servic" +
+      "es.MutateGoogleAdsRequest\032:.google.ads.g" +
+      "oogleads.v26.services.MutateGoogleAdsRes" +
+      "ponse\"Z\332A\035customer_id,mutate_operations\202" +
+      "\323\344\223\0024\"//v26/customers/{customer_id=*}/go" +
+      "ogleAds:mutate:\001*\032E\312A\030googleads.googleap" +
+      "is.com\322A\'https://www.googleapis.com/auth" +
+      "/adwordsB\201\002\n%com.google.ads.googleads.v2" +
+      "6.servicesB\025GoogleAdsServiceProtoP\001ZIgoo" +
+      "gle.golang.org/genproto/googleapis/ads/g" +
+      "oogleads/v26/services;services\242\002\003GAA\252\002!G" +
+      "oogle.Ads.GoogleAds.V26.Services\312\002!Googl" +
+      "e\\Ads\\GoogleAds\\V26\\Services\352\002%Google::A" +
+      "ds::GoogleAds::V26::Servicesb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1508,6 +1512,7 @@ public final class GoogleAdsServiceProto extends com.google.protobuf.GeneratedFi
           com.google.ads.googleads.v26.resources.OperatingSystemVersionConstantProto.getDescriptor(),
           com.google.ads.googleads.v26.resources.PaidOrganicSearchTermViewProto.getDescriptor(),
           com.google.ads.googleads.v26.resources.ParentalStatusViewProto.getDescriptor(),
+          com.google.ads.googleads.v26.resources.PartnerMatchUserListViewProto.getDescriptor(),
           com.google.ads.googleads.v26.resources.PerStoreViewProto.getDescriptor(),
           com.google.ads.googleads.v26.resources.PerformanceMaxPlacementViewProto.getDescriptor(),
           com.google.ads.googleads.v26.resources.ProductCategoryConstantProto.getDescriptor(),
@@ -1638,7 +1643,7 @@ public final class GoogleAdsServiceProto extends com.google.protobuf.GeneratedFi
     internal_static_google_ads_googleads_v26_services_GoogleAdsRow_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_google_ads_googleads_v26_services_GoogleAdsRow_descriptor,
-        new java.lang.String[] { "AccountBudget", "AccountBudgetProposal", "AccountLink", "Ad", "AdGroup", "AdGroupAd", "AdGroupAdAssetCombinationView", "AppTopCombinationView", "AdGroupAdAssetView", "AdGroupAdLabel", "AdGroupAsset", "AdGroupAssetSet", "AdGroupAudienceView", "AdGroupBidModifier", "AdGroupCriterion", "AdGroupCriterionCustomizer", "AdGroupCriterionLabel", "AdGroupCriterionSimulation", "AdGroupCustomizer", "AdGroupLabel", "AdGroupSimulation", "AdParameter", "AgeRangeView", "AdScheduleView", "AiMaxSearchTermAdCombinationView", "DomainCategory", "Asset", "AssetFieldTypeView", "ChannelAggregateAssetView", "CampaignAggregateAssetView", "AssetGroupAsset", "AssetGroupSignal", "AssetGroupListingGroupFilter", "AssetGroupProductGroupView", "AssetGroupTopCombinationView", "AssetGroup", "AssetSetAsset", "AssetSet", "AssetSetTypeView", "BatchJob", "BiddingDataExclusion", "BiddingSeasonalityAdjustment", "BiddingStrategy", "BiddingStrategySimulation", "BillingSetup", "CallView", "CampaignBudget", "Campaign", "CampaignAsset", "CampaignAssetSet", "CampaignAudienceView", "CampaignBidModifier", "CampaignConversionGoal", "CampaignCriterion", "CampaignCustomizer", "CampaignDraft", "CampaignGroup", "CampaignGoalConfig", "CampaignLabel", "CampaignSearchTermInsight", "CampaignSearchTermView", "CampaignSharedSet", "CampaignSimulation", "CarrierConstant", "CartDataSalesView", "ChangeEvent", "ChangeStatus", "CombinedAudience", "Audience", "ConversionAction", "ConversionCustomVariable", "ConversionGoalCampaignConfig", "ConversionValueRule", "ConversionValueRuleSet", "ClickView", "CurrencyConstant", "CustomAudience", "CustomConversionGoal", "CustomInterest", "Customer", "CustomerAsset", "CustomerAssetSet", "CustomerBudgetNetworkSetting", "AccessibleBiddingStrategy", "CustomerCustomizer", "CustomerManagerLink", "CustomerClientLink", "CustomerClient", "CustomerConversionGoal", "CustomerLabel", "CustomerNegativeCriterion", "CustomerSearchTermInsight", "CustomerUserAccess", "CustomerUserAccessInvitation", "CustomizerAttribute", "DataLink", "DetailContentSuitabilityPlacementView", "DetailPlacementView", "DetailedDemographic", "DisplayKeywordView", "DistanceView", "DynamicSearchAdsSearchTermView", "ExpandedLandingPageView", "FinalUrlExpansionAssetView", "GenderView", "GeoTargetConstant", "GeographicView", "Goal", "GroupContentSuitabilityPlacementView", "GroupPlacementView", "HotelGroupView", "HotelPerformanceView", "HotelReconciliation", "IncomeRangeView", "KeywordView", "KeywordPlan", "KeywordPlanCampaign", "KeywordPlanCampaignKeyword", "KeywordPlanAdGroup", "KeywordPlanAdGroupKeyword", "KeywordThemeConstant", "Label", "LandingPageView", "LanguageConstant", "LocationView", "LocationInterestView", "ManagedPlacementView", "MatchedLocationInterestView", "ContentCriterionView", "MediaFile", "LocalServicesEmployee", "LocalServicesVerificationArtifact", "MobileAppCategoryConstant", "MobileDeviceConstant", "MultiPartyAuthReview", "OfflineConversionUploadClientSummary", "OfflineConversionUploadConversionActionSummary", "OfflineUserDataJob", "OperatingSystemVersionConstant", "PaidOrganicSearchTermView", "QualifyingQuestion", "ParentalStatusView", "PerStoreView", "PerformanceMaxPlacementView", "ProductCategoryConstant", "ProductGroupView", "ProductLink", "ProductLinkInvitation", "Recommendation", "RecommendationSubscription", "SearchTermView", "SharedCriterion", "SharedSet", "SmartCampaignSetting", "ShoppingPerformanceView", "ShoppingProduct", "SmartCampaignSearchTermView", "TargetingExpansionView", "ThirdPartyAppAnalyticsLink", "TopicView", "TravelActivityGroupView", "TravelActivityPerformanceView", "Experiment", "ExperimentArm", "UserInterest", "LifeEvent", "UserList", "UserListCustomerType", "UserLocationView", "RemarketingAction", "TopicConstant", "Video", "VideoEnhancement", "WebpageView", "LeadFormSubmissionData", "LocalServicesLead", "LocalServicesLeadConversation", "LiftMeasurementConfig", "LiftMeasurementAgeRange", "LiftMeasurementGender", "LiftMeasurementDevice", "LiftMeasurementCampaign", "LiftMeasurementVideo", "LiftMeasurementFlight", "SearchLiftKeywordBundle", "AndroidPrivacySharedKeyGoogleAdGroup", "AndroidPrivacySharedKeyGoogleCampaign", "AndroidPrivacySharedKeyGoogleNetworkType", "YouTubeVideoUpload", "AppliedIncentive", "Metrics", "Segments", });
+        new java.lang.String[] { "AccountBudget", "AccountBudgetProposal", "AccountLink", "Ad", "AdGroup", "AdGroupAd", "AdGroupAdAssetCombinationView", "AppTopCombinationView", "AdGroupAdAssetView", "AdGroupAdLabel", "AdGroupAsset", "AdGroupAssetSet", "AdGroupAudienceView", "AdGroupBidModifier", "AdGroupCriterion", "AdGroupCriterionCustomizer", "AdGroupCriterionLabel", "AdGroupCriterionSimulation", "AdGroupCustomizer", "AdGroupLabel", "AdGroupSimulation", "AdParameter", "AgeRangeView", "AdScheduleView", "AiMaxSearchTermAdCombinationView", "DomainCategory", "Asset", "AssetFieldTypeView", "ChannelAggregateAssetView", "CampaignAggregateAssetView", "AssetGroupAsset", "AssetGroupSignal", "AssetGroupListingGroupFilter", "AssetGroupProductGroupView", "AssetGroupTopCombinationView", "AssetGroup", "AssetSetAsset", "AssetSet", "AssetSetTypeView", "BatchJob", "BiddingDataExclusion", "BiddingSeasonalityAdjustment", "BiddingStrategy", "BiddingStrategySimulation", "BillingSetup", "CallView", "CampaignBudget", "Campaign", "CampaignAsset", "CampaignAssetSet", "CampaignAudienceView", "CampaignBidModifier", "CampaignConversionGoal", "CampaignCriterion", "CampaignCustomizer", "CampaignDraft", "CampaignGroup", "CampaignGoalConfig", "CampaignLabel", "CampaignSearchTermInsight", "CampaignSearchTermView", "CampaignSharedSet", "CampaignSimulation", "CarrierConstant", "CartDataSalesView", "ChangeEvent", "ChangeStatus", "CombinedAudience", "Audience", "ConversionAction", "ConversionCustomVariable", "ConversionGoalCampaignConfig", "ConversionValueRule", "ConversionValueRuleSet", "ClickView", "CurrencyConstant", "CustomAudience", "CustomConversionGoal", "CustomInterest", "Customer", "CustomerAsset", "CustomerAssetSet", "CustomerBudgetNetworkSetting", "AccessibleBiddingStrategy", "CustomerCustomizer", "CustomerManagerLink", "CustomerClientLink", "CustomerClient", "CustomerConversionGoal", "CustomerLabel", "CustomerNegativeCriterion", "CustomerSearchTermInsight", "CustomerUserAccess", "CustomerUserAccessInvitation", "CustomizerAttribute", "DataLink", "DetailContentSuitabilityPlacementView", "DetailPlacementView", "DetailedDemographic", "DisplayKeywordView", "DistanceView", "DynamicSearchAdsSearchTermView", "ExpandedLandingPageView", "FinalUrlExpansionAssetView", "GenderView", "GeoTargetConstant", "GeographicView", "Goal", "GroupContentSuitabilityPlacementView", "GroupPlacementView", "HotelGroupView", "HotelPerformanceView", "HotelReconciliation", "IncomeRangeView", "KeywordView", "KeywordPlan", "KeywordPlanCampaign", "KeywordPlanCampaignKeyword", "KeywordPlanAdGroup", "KeywordPlanAdGroupKeyword", "KeywordThemeConstant", "Label", "LandingPageView", "LanguageConstant", "LocationView", "LocationInterestView", "ManagedPlacementView", "MatchedLocationInterestView", "ContentCriterionView", "MediaFile", "LocalServicesEmployee", "LocalServicesVerificationArtifact", "MobileAppCategoryConstant", "MobileDeviceConstant", "MultiPartyAuthReview", "OfflineConversionUploadClientSummary", "OfflineConversionUploadConversionActionSummary", "OfflineUserDataJob", "OperatingSystemVersionConstant", "PaidOrganicSearchTermView", "QualifyingQuestion", "ParentalStatusView", "PartnerMatchUserListView", "PerStoreView", "PerformanceMaxPlacementView", "ProductCategoryConstant", "ProductGroupView", "ProductLink", "ProductLinkInvitation", "Recommendation", "RecommendationSubscription", "SearchTermView", "SharedCriterion", "SharedSet", "SmartCampaignSetting", "ShoppingPerformanceView", "ShoppingProduct", "SmartCampaignSearchTermView", "TargetingExpansionView", "ThirdPartyAppAnalyticsLink", "TopicView", "TravelActivityGroupView", "TravelActivityPerformanceView", "Experiment", "ExperimentArm", "UserInterest", "LifeEvent", "UserList", "UserListCustomerType", "UserLocationView", "RemarketingAction", "TopicConstant", "Video", "VideoEnhancement", "WebpageView", "LeadFormSubmissionData", "LocalServicesLead", "LocalServicesLeadConversation", "LiftMeasurementConfig", "LiftMeasurementAgeRange", "LiftMeasurementGender", "LiftMeasurementDevice", "LiftMeasurementCampaign", "LiftMeasurementVideo", "LiftMeasurementFlight", "SearchLiftKeywordBundle", "AndroidPrivacySharedKeyGoogleAdGroup", "AndroidPrivacySharedKeyGoogleCampaign", "AndroidPrivacySharedKeyGoogleNetworkType", "YouTubeVideoUpload", "AppliedIncentive", "Metrics", "Segments", });
     internal_static_google_ads_googleads_v26_services_MutateGoogleAdsRequest_descriptor =
       getDescriptor().getMessageType(5);
     internal_static_google_ads_googleads_v26_services_MutateGoogleAdsRequest_fieldAccessorTable = new
@@ -1846,6 +1851,7 @@ public final class GoogleAdsServiceProto extends com.google.protobuf.GeneratedFi
     com.google.ads.googleads.v26.resources.OperatingSystemVersionConstantProto.getDescriptor();
     com.google.ads.googleads.v26.resources.PaidOrganicSearchTermViewProto.getDescriptor();
     com.google.ads.googleads.v26.resources.ParentalStatusViewProto.getDescriptor();
+    com.google.ads.googleads.v26.resources.PartnerMatchUserListViewProto.getDescriptor();
     com.google.ads.googleads.v26.resources.PerStoreViewProto.getDescriptor();
     com.google.ads.googleads.v26.resources.PerformanceMaxPlacementViewProto.getDescriptor();
     com.google.ads.googleads.v26.resources.ProductCategoryConstantProto.getDescriptor();
