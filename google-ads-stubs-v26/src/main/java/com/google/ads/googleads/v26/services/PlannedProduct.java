@@ -55,7 +55,8 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Required. Selected product for planning.
-   * The code associated with the ad product (for example: Trueview, Bumper).
+   * The code associated with the ad product (for example:
+   * VIDEO_REACH_CAMPAIGN, VIDEO_VIEW_CAMPAIGN).
    * To list the available plannable product codes use
    * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
    * </pre>
@@ -70,7 +71,8 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Required. Selected product for planning.
-   * The code associated with the ad product (for example: Trueview, Bumper).
+   * The code associated with the ad product (for example:
+   * VIDEO_REACH_CAMPAIGN, VIDEO_VIEW_CAMPAIGN).
    * To list the available plannable product codes use
    * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
    * </pre>
@@ -94,7 +96,8 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Required. Selected product for planning.
-   * The code associated with the ad product (for example: Trueview, Bumper).
+   * The code associated with the ad product (for example:
+   * VIDEO_REACH_CAMPAIGN, VIDEO_VIEW_CAMPAIGN).
    * To list the available plannable product codes use
    * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
    * </pre>
@@ -155,8 +158,9 @@ private static final long serialVersionUID = 0L;
    * Conversion rate as a decimal between 0 and 1, exclusive.
    * For example: if 2% of ad interactions are expected to lead to conversions,
    * conversion_rate should be 0.02.
-   * This field is required for DEMAND_GEN plannable products. It is not
-   * supported for other plannable products.
+   * This field is required for the DEMAND_GEN_MAX_CONVERSIONS plannable
+   * product and optional for the DEMAND_GEN_MAX_CLICKS plannable product. It
+   * is not supported for other plannable products.
    * </pre>
    *
    * <code>optional double conversion_rate = 6;</code>
@@ -171,8 +175,9 @@ private static final long serialVersionUID = 0L;
    * Conversion rate as a decimal between 0 and 1, exclusive.
    * For example: if 2% of ad interactions are expected to lead to conversions,
    * conversion_rate should be 0.02.
-   * This field is required for DEMAND_GEN plannable products. It is not
-   * supported for other plannable products.
+   * This field is required for the DEMAND_GEN_MAX_CONVERSIONS plannable
+   * product and optional for the DEMAND_GEN_MAX_CLICKS plannable product. It
+   * is not supported for other plannable products.
    * </pre>
    *
    * <code>optional double conversion_rate = 6;</code>
@@ -641,7 +646,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Required. Selected product for planning.
-     * The code associated with the ad product (for example: Trueview, Bumper).
+     * The code associated with the ad product (for example:
+     * VIDEO_REACH_CAMPAIGN, VIDEO_VIEW_CAMPAIGN).
      * To list the available plannable product codes use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>
@@ -655,7 +661,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Required. Selected product for planning.
-     * The code associated with the ad product (for example: Trueview, Bumper).
+     * The code associated with the ad product (for example:
+     * VIDEO_REACH_CAMPAIGN, VIDEO_VIEW_CAMPAIGN).
      * To list the available plannable product codes use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>
@@ -678,7 +685,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Required. Selected product for planning.
-     * The code associated with the ad product (for example: Trueview, Bumper).
+     * The code associated with the ad product (for example:
+     * VIDEO_REACH_CAMPAIGN, VIDEO_VIEW_CAMPAIGN).
      * To list the available plannable product codes use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>
@@ -702,7 +710,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Required. Selected product for planning.
-     * The code associated with the ad product (for example: Trueview, Bumper).
+     * The code associated with the ad product (for example:
+     * VIDEO_REACH_CAMPAIGN, VIDEO_VIEW_CAMPAIGN).
      * To list the available plannable product codes use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>
@@ -722,7 +731,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Required. Selected product for planning.
-     * The code associated with the ad product (for example: Trueview, Bumper).
+     * The code associated with the ad product (for example:
+     * VIDEO_REACH_CAMPAIGN, VIDEO_VIEW_CAMPAIGN).
      * To list the available plannable product codes use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>
@@ -739,7 +749,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Required. Selected product for planning.
-     * The code associated with the ad product (for example: Trueview, Bumper).
+     * The code associated with the ad product (for example:
+     * VIDEO_REACH_CAMPAIGN, VIDEO_VIEW_CAMPAIGN).
      * To list the available plannable product codes use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>
@@ -828,8 +839,9 @@ private static final long serialVersionUID = 0L;
      * Conversion rate as a decimal between 0 and 1, exclusive.
      * For example: if 2% of ad interactions are expected to lead to conversions,
      * conversion_rate should be 0.02.
-     * This field is required for DEMAND_GEN plannable products. It is not
-     * supported for other plannable products.
+     * This field is required for the DEMAND_GEN_MAX_CONVERSIONS plannable
+     * product and optional for the DEMAND_GEN_MAX_CLICKS plannable product. It
+     * is not supported for other plannable products.
      * </pre>
      *
      * <code>optional double conversion_rate = 6;</code>
@@ -844,8 +856,9 @@ private static final long serialVersionUID = 0L;
      * Conversion rate as a decimal between 0 and 1, exclusive.
      * For example: if 2% of ad interactions are expected to lead to conversions,
      * conversion_rate should be 0.02.
-     * This field is required for DEMAND_GEN plannable products. It is not
-     * supported for other plannable products.
+     * This field is required for the DEMAND_GEN_MAX_CONVERSIONS plannable
+     * product and optional for the DEMAND_GEN_MAX_CLICKS plannable product. It
+     * is not supported for other plannable products.
      * </pre>
      *
      * <code>optional double conversion_rate = 6;</code>
@@ -860,8 +873,9 @@ private static final long serialVersionUID = 0L;
      * Conversion rate as a decimal between 0 and 1, exclusive.
      * For example: if 2% of ad interactions are expected to lead to conversions,
      * conversion_rate should be 0.02.
-     * This field is required for DEMAND_GEN plannable products. It is not
-     * supported for other plannable products.
+     * This field is required for the DEMAND_GEN_MAX_CONVERSIONS plannable
+     * product and optional for the DEMAND_GEN_MAX_CLICKS plannable product. It
+     * is not supported for other plannable products.
      * </pre>
      *
      * <code>optional double conversion_rate = 6;</code>
@@ -880,8 +894,9 @@ private static final long serialVersionUID = 0L;
      * Conversion rate as a decimal between 0 and 1, exclusive.
      * For example: if 2% of ad interactions are expected to lead to conversions,
      * conversion_rate should be 0.02.
-     * This field is required for DEMAND_GEN plannable products. It is not
-     * supported for other plannable products.
+     * This field is required for the DEMAND_GEN_MAX_CONVERSIONS plannable
+     * product and optional for the DEMAND_GEN_MAX_CLICKS plannable product. It
+     * is not supported for other plannable products.
      * </pre>
      *
      * <code>optional double conversion_rate = 6;</code>
