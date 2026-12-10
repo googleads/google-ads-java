@@ -11,19 +11,57 @@ This project hosts the Java client library for the Google Ads API.
 ## Requirements
 
   * Java 1.8+
-  * Maven 3.0+
+  * Maven 3.0+ or Gradle 5.0+
+
+## Bill of Materials (BOM)
+
+Use the [Google Ads API Bill of Materials (BOM)](https://developers.google.com/google-ads/api/docs/client-libs/java/bill-of-materials) to manage dependency versions and avoid conflicts with shared transitive dependencies such as Guava, Protobuf, GAX, and gRPC.
+
+Maven (`pom.xml`):
+
+```xml
+<dependencyManagement>
+  <dependencies>
+    <dependency>
+      <groupId>com.google.api-ads</groupId>
+      <artifactId>google-ads-bom</artifactId>
+      <version>48.3.0</version>
+      <type>pom</type>
+      <scope>import</scope>
+    </dependency>
+  </dependencies>
+</dependencyManagement>
+
+<dependencies>
+  <dependency>
+    <groupId>com.google.api-ads</groupId>
+    <artifactId>google-ads</artifactId>
+  </dependency>
+</dependencies>
+```
+
+Gradle (`build.gradle`):
+
+```groovy
+implementation platform('com.google.api-ads:google-ads-bom:48.3.0')
+implementation 'com.google.api-ads:google-ads'
+```
 
 ## Maven artifacts
 
-    <dependency>
-      <groupId>com.google.api-ads</groupId>
-      <artifactId>google-ads</artifactId>
-      <version>48.3.0</version>
-    </dependency>
+```xml
+<dependency>
+  <groupId>com.google.api-ads</groupId>
+  <artifactId>google-ads</artifactId>
+  <version>48.3.0</version>
+</dependency>
+```
 
 ## Gradle dependency
 
-    implementation 'com.google.api-ads:google-ads:48.3.0'
+```groovy
+implementation 'com.google.api-ads:google-ads:48.3.0'
+```
 
 ## Documentation
 
