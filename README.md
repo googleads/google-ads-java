@@ -18,12 +18,12 @@ This project hosts the Java client library for the Google Ads API.
     <dependency>
       <groupId>com.google.api-ads</groupId>
       <artifactId>google-ads</artifactId>
-      <version>48.2.1</version>
+      <version>48.3.0</version>
     </dependency>
 
 ## Gradle dependency
 
-    implementation 'com.google.api-ads:google-ads:48.2.1'
+    implementation 'com.google.api-ads:google-ads:48.3.0'
 
 ## Documentation
 

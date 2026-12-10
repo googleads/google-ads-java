@@ -3343,7 +3343,7 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * The list of mappings used to substitute custom parameter tags in a
-   * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+   * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -3355,7 +3355,7 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * The list of mappings used to substitute custom parameter tags in a
-   * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+   * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -3368,7 +3368,7 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * The list of mappings used to substitute custom parameter tags in a
-   * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+   * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -3380,7 +3380,7 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * The list of mappings used to substitute custom parameter tags in a
-   * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+   * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -3392,7 +3392,7 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * The list of mappings used to substitute custom parameter tags in a
-   * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+   * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -9985,7 +9985,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10000,7 +10000,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10015,7 +10015,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10030,7 +10030,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10052,7 +10052,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10071,7 +10071,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10092,7 +10092,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10114,7 +10114,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10133,7 +10133,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10152,7 +10152,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10172,7 +10172,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10190,7 +10190,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10208,7 +10208,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10220,7 +10220,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10235,7 +10235,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10251,7 +10251,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10263,7 +10263,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>
@@ -10276,7 +10276,7 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The list of mappings used to substitute custom parameter tags in a
-     * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+     * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.common.CustomParameter url_custom_parameters = 14;</code>

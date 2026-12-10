@@ -8,6 +8,12 @@ package com.google.ads.googleads.v26.resources;
 /**
  * <pre>
  * A search lift keyword bundle.
+ *
+ * Note: Queries against this resource return an empty stream (`results: []`)
+ * if the customer account is not allowlisted for Lift measurement or has no
+ * Search Lift keyword bundles configured. See
+ * https://developers.google.com/google-ads/api/docs/experiments/lift-reporting
+ * for reporting and diagnostic guidance.
  * </pre>
  *
  * Protobuf type {@code google.ads.googleads.v26.resources.SearchLiftKeywordBundle}
@@ -1049,6 +1055,12 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * A search lift keyword bundle.
+   *
+   * Note: Queries against this resource return an empty stream (`results: []`)
+   * if the customer account is not allowlisted for Lift measurement or has no
+   * Search Lift keyword bundles configured. See
+   * https://developers.google.com/google-ads/api/docs/experiments/lift-reporting
+   * for reporting and diagnostic guidance.
    * </pre>
    *
    * Protobuf type {@code google.ads.googleads.v26.resources.SearchLiftKeywordBundle}

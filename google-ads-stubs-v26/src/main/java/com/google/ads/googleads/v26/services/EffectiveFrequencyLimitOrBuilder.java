@@ -13,8 +13,9 @@ public interface EffectiveFrequencyLimitOrBuilder extends
   /**
    * <pre>
    * The highest effective frequency value to include in
-   * Forecast.effective_frequency_breakdowns.
-   * This field supports frequencies 1-10, inclusive.
+   * Forecast.effective_frequency_breakdowns. This field supports frequencies
+   * 1-10, inclusive, and is also used as the minimum effective frequency for
+   * the reported reach metrics in Forecast.
    * </pre>
    *
    * <code>int32 effective_frequency_breakdown_limit = 1;</code>

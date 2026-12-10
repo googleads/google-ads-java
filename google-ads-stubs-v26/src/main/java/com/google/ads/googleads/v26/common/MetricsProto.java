@@ -53,838 +53,850 @@ public final class MetricsProto extends com.google.protobuf.GeneratedFile {
       "\n-google/ads/googleads/v26/common/metric" +
       "s.proto\022\037google.ads.googleads.v26.common" +
       "\032;google/ads/googleads/v26/enums/interac" +
-      "tion_event_type.proto\0329google/ads/google" +
-      "ads/v26/enums/quality_score_bucket.proto" +
-      "\0327google/ads/googleads/v26/enums/reach_m" +
-      "etric_state.proto\"\316\375\001\n\007Metrics\0220\n\"absolu" +
-      "te_top_impression_percentage\030\267\001 \001(\001H\000\210\001\001" +
-      "\022\035\n\017active_view_cpm\030\270\001 \001(\001H\001\210\001\001\022\035\n\017activ" +
-      "e_view_ctr\030\271\001 \001(\001H\002\210\001\001\022%\n\027active_view_im" +
-      "pressions\030\272\001 \001(\003H\003\210\001\001\022\'\n\031active_view_mea" +
-      "surability\030\273\001 \001(\001H\004\210\001\001\0220\n\"active_view_me" +
-      "asurable_cost_micros\030\274\001 \001(\003H\005\210\001\001\0220\n\"acti" +
-      "ve_view_measurable_impressions\030\275\001 \001(\003H\006\210" +
-      "\001\001\022%\n\027active_view_viewability\030\276\001 \001(\001H\007\210\001" +
-      "\001\0224\n&all_conversions_from_interactions_r" +
-      "ate\030\277\001 \001(\001H\010\210\001\001\022#\n\025all_conversions_value" +
-      "\030\300\001 \001(\001H\t\210\001\001\0226\n(all_conversions_value_by" +
-      "_conversion_date\030\360\001 \001(\001H\n\210\001\001\022-\n\037all_new_" +
-      "customer_lifetime_value\030\246\002 \001(\001H\013\210\001\001\022\035\n\017a" +
-      "ll_conversions\030\301\001 \001(\001H\014\210\001\001\0220\n\"all_conver" +
-      "sions_by_conversion_date\030\361\001 \001(\001H\r\210\001\001\022,\n\036" +
-      "all_conversions_value_per_cost\030\302\001 \001(\001H\016\210" +
-      "\001\001\0220\n\"all_conversions_from_click_to_call" +
-      "\030\303\001 \001(\001H\017\210\001\001\022-\n\037all_conversions_from_dir" +
-      "ections\030\304\001 \001(\001H\020\210\001\001\022E\n7all_conversions_f" +
-      "rom_interactions_value_per_interaction\030\305" +
-      "\001 \001(\001H\021\210\001\001\022\'\n\031all_conversions_from_menu\030" +
-      "\306\001 \001(\001H\022\210\001\001\022(\n\032all_conversions_from_orde" +
-      "r\030\307\001 \001(\001H\023\210\001\001\0223\n%all_conversions_from_ot" +
-      "her_engagement\030\310\001 \001(\001H\024\210\001\001\022.\n all_conver" +
-      "sions_from_store_visit\030\311\001 \001(\001H\025\210\001\001\0220\n\"al" +
-      "l_conversions_from_store_website\030\312\001 \001(\001H" +
-      "\026\210\001\001\022G\n9auction_insight_search_absolute_" +
-      "top_impression_percentage\030\202\002 \001(\001H\027\210\001\001\0225\n" +
-      "\'auction_insight_search_impression_share" +
-      "\030\203\002 \001(\001H\030\210\001\001\0225\n\'auction_insight_search_o" +
-      "utranking_share\030\204\002 \001(\001H\031\210\001\001\0221\n#auction_i" +
-      "nsight_search_overlap_rate\030\205\002 \001(\001H\032\210\001\001\0228" +
-      "\n*auction_insight_search_position_above_" +
-      "rate\030\206\002 \001(\001H\033\210\001\001\022>\n0auction_insight_sear" +
-      "ch_top_impression_percentage\030\207\002 \001(\001H\034\210\001\001" +
-      "\022\032\n\014average_cost\030\313\001 \001(\001H\035\210\001\001\022\031\n\013average_" +
-      "cpc\030\314\001 \001(\001H\036\210\001\001\022\031\n\013average_cpe\030\315\001 \001(\001H\037\210" +
-      "\001\001\022\031\n\013average_cpm\030\316\001 \001(\001H \210\001\001\022\"\n\024truevie" +
-      "w_average_cpv\030\225\003 \001(\001H!\210\001\001\022 \n\022average_pag" +
-      "e_views\030\320\001 \001(\001H\"\210\001\001\022\"\n\024average_time_on_s" +
-      "ite\030\321\001 \001(\001H#\210\001\001\022\'\n\031benchmark_average_max" +
-      "_cpc\030\322\001 \001(\001H$\210\001\001\022.\n biddable_app_install" +
-      "_conversions\030\376\001 \001(\001H%\210\001\001\0223\n%biddable_app" +
-      "_post_install_conversions\030\377\001 \001(\001H&\210\001\001\022:\n" +
-      ",biddable_cohort_app_post_install_conver" +
-      "sions\030\372\002 \001(\001H\'\210\001\001\022\033\n\rbenchmark_ctr\030\323\001 \001(" +
-      "\001H(\210\001\001\022\031\n\013bounce_rate\030\324\001 \001(\001H)\210\001\001\022\024\n\006cli" +
-      "cks\030\203\001 \001(\003H*\210\001\001\022\034\n\016control_clicks\030\273\003 \001(\003" +
-      "H+\210\001\001\022\035\n\017combined_clicks\030\234\001 \001(\003H,\210\001\001\022\'\n\031" +
-      "combined_clicks_per_query\030\235\001 \001(\001H-\210\001\001\022\036\n" +
-      "\020combined_queries\030\236\001 \001(\003H.\210\001\001\0222\n$content" +
-      "_budget_lost_impression_share\030\237\001 \001(\001H/\210\001" +
-      "\001\022&\n\030content_impression_share\030\240\001 \001(\001H0\210\001" +
-      "\001\0228\n*conversion_last_received_request_da" +
-      "te_time\030\241\001 \001(\tH1\210\001\001\022-\n\037conversion_last_c" +
-      "onversion_date\030\242\001 \001(\tH2\210\001\001\0220\n\"content_ra" +
-      "nk_lost_impression_share\030\243\001 \001(\001H3\210\001\001\0220\n\"" +
-      "conversions_from_interactions_rate\030\244\001 \001(" +
-      "\001H4\210\001\001\022\037\n\021conversions_value\030\245\001 \001(\001H5\210\001\001\022" +
-      "2\n$conversions_value_by_conversion_date\030" +
-      "\362\001 \001(\001H6\210\001\001\022)\n\033new_customer_lifetime_val" +
-      "ue\030\245\002 \001(\001H7\210\001\001\022(\n\032conversions_value_per_" +
-      "cost\030\246\001 \001(\001H8\210\001\001\022A\n3conversions_from_int" +
-      "eractions_value_per_interaction\030\247\001 \001(\001H9" +
-      "\210\001\001\022\031\n\013conversions\030\250\001 \001(\001H:\210\001\001\022,\n\036conver" +
-      "sions_by_conversion_date\030\363\001 \001(\001H;\210\001\001\022\031\n\013" +
-      "cost_micros\030\251\001 \001(\003H<\210\001\001\022&\n\030cost_per_all_" +
-      "conversions\030\252\001 \001(\001H=\210\001\001\022!\n\023cost_per_conv" +
-      "ersion\030\253\001 \001(\001H>\210\001\001\022:\n,cost_per_current_m" +
-      "odel_attributed_conversion\030\254\001 \001(\001H?\210\001\001\022&" +
-      "\n\030cross_device_conversions\030\255\001 \001(\001H@\210\001\001\0229" +
-      "\n+cross_device_conversions_by_conversion" +
-      "_date\030\364\002 \001(\001HA\210\001\001\022,\n\036cross_device_conver" +
-      "sions_value\030\375\001 \001(\001HB\210\001\001\0223\n%cross_device_" +
-      "conversions_value_micros\030\270\002 \001(\003HC\210\001\001\022?\n1" +
-      "cross_device_conversions_value_by_conver" +
-      "sion_date\030\365\002 \001(\001HD\210\001\001\022\021\n\003ctr\030\256\001 \001(\001HE\210\001\001" +
-      "\0222\n$current_model_attributed_conversions" +
-      "\030\257\001 \001(\001HF\210\001\001\022I\n;current_model_attributed" +
-      "_conversions_from_interactions_rate\030\260\001 \001" +
-      "(\001HG\210\001\001\022Z\nLcurrent_model_attributed_conv" +
-      "ersions_from_interactions_value_per_inte" +
-      "raction\030\261\001 \001(\001HH\210\001\001\0228\n*current_model_att" +
-      "ributed_conversions_value\030\262\001 \001(\001HI\210\001\001\022A\n" +
-      "3current_model_attributed_conversions_va" +
-      "lue_per_cost\030\263\001 \001(\001HJ\210\001\001\022\035\n\017engagement_r" +
-      "ate\030\264\001 \001(\001HK\210\001\001\022\031\n\013engagements\030\265\001 \001(\003HL\210" +
-      "\001\001\022-\n\037hotel_average_lead_value_micros\030\325\001" +
-      " \001(\001HM\210\001\001\022*\n\034hotel_commission_rate_micro" +
-      "s\030\200\002 \001(\003HN\210\001\001\022,\n\036hotel_expected_commissi" +
-      "on_cost\030\201\002 \001(\001HO\210\001\001\022/\n!hotel_price_diffe" +
-      "rence_percentage\030\326\001 \001(\001HP\210\001\001\022(\n\032hotel_el" +
-      "igible_impressions\030\327\001 \001(\003HQ\210\001\001\022t\n!histor" +
-      "ical_creative_quality_score\030P \001(\0162I.goog" +
-      "le.ads.googleads.v26.enums.QualityScoreB" +
-      "ucketEnum.QualityScoreBucket\022x\n%historic" +
-      "al_landing_page_quality_score\030Q \001(\0162I.go" +
-      "ogle.ads.googleads.v26.enums.QualityScor" +
-      "eBucketEnum.QualityScoreBucket\022&\n\030histor" +
-      "ical_quality_score\030\330\001 \001(\003HR\210\001\001\022r\n\037histor" +
-      "ical_search_predicted_ctr\030S \001(\0162I.google" +
-      ".ads.googleads.v26.enums.QualityScoreBuc" +
-      "ketEnum.QualityScoreBucket\022\034\n\016gmail_forw" +
-      "ards\030\331\001 \001(\003HS\210\001\001\022\031\n\013gmail_saves\030\332\001 \001(\003HT" +
-      "\210\001\001\022$\n\026gmail_secondary_clicks\030\333\001 \001(\003HU\210\001" +
-      "\001\022*\n\034impressions_from_store_reach\030\334\001 \001(\003" +
-      "HV\210\001\001\022\031\n\013impressions\030\335\001 \001(\003HW\210\001\001\022\036\n\020inte" +
-      "raction_rate\030\336\001 \001(\001HX\210\001\001\022\032\n\014interactions" +
-      "\030\337\001 \001(\003HY\210\001\001\022n\n\027interaction_event_types\030" +
-      "d \003(\0162M.google.ads.googleads.v26.enums.I" +
-      "nteractionEventTypeEnum.InteractionEvent" +
-      "Type\022 \n\022invalid_click_rate\030\340\001 \001(\001HZ\210\001\001\022\034" +
-      "\n\016invalid_clicks\030\341\001 \001(\003H[\210\001\001\022(\n\032general_" +
-      "invalid_click_rate\030\362\002 \001(\001H\\\210\001\001\022$\n\026genera" +
-      "l_invalid_clicks\030\363\002 \001(\003H]\210\001\001\022\033\n\rmessage_" +
-      "chats\030\342\001 \001(\003H^\210\001\001\022!\n\023message_impressions" +
-      "\030\343\001 \001(\003H_\210\001\001\022\037\n\021message_chat_rate\030\344\001 \001(\001" +
-      "H`\210\001\001\022/\n!mobile_friendly_clicks_percenta" +
-      "ge\030\345\001 \001(\001Ha\210\001\001\022\'\n\031optimization_score_upl" +
-      "ift\030\367\001 \001(\001Hb\210\001\001\022$\n\026optimization_score_ur" +
-      "l\030\370\001 \001(\tHc\210\001\001\022\034\n\016organic_clicks\030\346\001 \001(\003Hd" +
-      "\210\001\001\022&\n\030organic_clicks_per_query\030\347\001 \001(\001He" +
-      "\210\001\001\022!\n\023organic_impressions\030\350\001 \001(\003Hf\210\001\001\022+" +
-      "\n\035organic_impressions_per_query\030\351\001 \001(\001Hg" +
-      "\210\001\001\022\035\n\017organic_queries\030\352\001 \001(\003Hh\210\001\001\022\"\n\024pe" +
-      "rcent_new_visitors\030\353\001 \001(\001Hi\210\001\001\022\031\n\013phone_" +
-      "calls\030\354\001 \001(\003Hj\210\001\001\022\037\n\021phone_impressions\030\355" +
-      "\001 \001(\003Hk\210\001\001\022 \n\022phone_through_rate\030\356\001 \001(\001H" +
-      "l\210\001\001\022\032\n\014relative_ctr\030\357\001 \001(\001Hm\210\001\001\0222\n$sear" +
-      "ch_absolute_top_impression_share\030\210\001 \001(\001H" +
-      "n\210\001\001\022>\n0search_budget_lost_absolute_top_" +
-      "impression_share\030\211\001 \001(\001Ho\210\001\001\0221\n#search_b" +
-      "udget_lost_impression_share\030\212\001 \001(\001Hp\210\001\001\022" +
-      "5\n\'search_budget_lost_top_impression_sha" +
-      "re\030\213\001 \001(\001Hq\210\001\001\022 \n\022search_click_share\030\214\001 " +
-      "\001(\001Hr\210\001\001\0221\n#search_exact_match_impressio" +
-      "n_share\030\215\001 \001(\001Hs\210\001\001\022%\n\027search_impression" +
-      "_share\030\216\001 \001(\001Ht\210\001\001\022<\n.search_rank_lost_a" +
-      "bsolute_top_impression_share\030\217\001 \001(\001Hu\210\001\001" +
-      "\022/\n!search_rank_lost_impression_share\030\220\001" +
-      " \001(\001Hv\210\001\001\0223\n%search_rank_lost_top_impres" +
-      "sion_share\030\221\001 \001(\001Hw\210\001\001\022)\n\033search_top_imp" +
-      "ression_share\030\222\001 \001(\001Hx\210\001\001\022O\n\rsearch_volu" +
-      "me\030\247\002 \001(\01322.google.ads.googleads.v26.com" +
-      "mon.SearchVolumeRangeHy\210\001\001\022\031\n\013speed_scor" +
-      "e\030\223\001 \001(\003Hz\210\001\001\022\'\n\031average_target_cpa_micr" +
-      "os\030\242\002 \001(\003H{\210\001\001\022!\n\023average_target_roas\030\372\001" +
-      " \001(\001H|\210\001\001\022\'\n\031top_impression_percentage\030\224" +
-      "\001 \001(\001H}\210\001\001\022>\n0valid_accelerated_mobile_p" +
-      "ages_clicks_percentage\030\225\001 \001(\001H~\210\001\001\022\'\n\031va" +
-      "lue_per_all_conversions\030\226\001 \001(\001H\177\210\001\001\022;\n,v" +
-      "alue_per_all_conversions_by_conversion_d" +
-      "ate\030\364\001 \001(\001H\200\001\210\001\001\022#\n\024value_per_conversion" +
-      "\030\227\001 \001(\001H\201\001\210\001\001\0227\n(value_per_conversions_b" +
-      "y_conversion_date\030\365\001 \001(\001H\202\001\210\001\001\022<\n-value_" +
-      "per_current_model_attributed_conversion\030" +
-      "\230\001 \001(\001H\203\001\210\001\001\022\'\n\030video_quartile_p100_rate" +
-      "\030\204\001 \001(\001H\204\001\210\001\001\022&\n\027video_quartile_p25_rate" +
-      "\030\205\001 \001(\001H\205\001\210\001\001\022&\n\027video_quartile_p50_rate" +
-      "\030\206\001 \001(\001H\206\001\210\001\001\022&\n\027video_quartile_p75_rate" +
-      "\030\207\001 \001(\001H\207\001\210\001\001\022\'\n\030video_trueview_view_rat" +
-      "e\030\226\003 \001(\001H\210\001\210\001\001\022#\n\024video_trueview_views\030\227" +
-      "\003 \001(\003H\211\001\210\001\001\022\'\n\030view_through_conversions\030" +
-      "\233\001 \001(\003H\212\001\210\001\001\022\037\n\026sk_ad_network_installs\030\366" +
-      "\001 \001(\003\022(\n\037sk_ad_network_total_conversions" +
-      "\030\244\002 \001(\003\022#\n\032publisher_purchased_clicks\030\210\002" +
-      " \001(\003\022!\n\030publisher_organic_clicks\030\211\002 \001(\003\022" +
-      "!\n\030publisher_unknown_clicks\030\212\002 \001(\003\022@\n1al" +
-      "l_conversions_from_location_asset_click_" +
-      "to_call\030\213\002 \001(\001H\213\001\210\001\001\022=\n.all_conversions_" +
-      "from_location_asset_directions\030\214\002 \001(\001H\214\001" +
-      "\210\001\001\0227\n(all_conversions_from_location_ass" +
-      "et_menu\030\215\002 \001(\001H\215\001\210\001\001\0228\n)all_conversions_" +
-      "from_location_asset_order\030\216\002 \001(\001H\216\001\210\001\001\022C" +
-      "\n4all_conversions_from_location_asset_ot" +
-      "her_engagement\030\217\002 \001(\001H\217\001\210\001\001\022?\n0all_conve" +
-      "rsions_from_location_asset_store_visits\030" +
-      "\220\002 \001(\001H\220\001\210\001\001\022:\n+all_conversions_from_loc" +
-      "ation_asset_website\030\221\002 \001(\001H\221\001\210\001\001\022C\n4elig" +
-      "ible_impressions_from_location_asset_sto" +
-      "re_reach\030\222\002 \001(\003H\222\001\210\001\001\022I\n:view_through_co" +
-      "nversions_from_location_asset_click_to_c" +
-      "all\030\223\002 \001(\001H\223\001\210\001\001\022F\n7view_through_convers" +
-      "ions_from_location_asset_directions\030\224\002 \001" +
-      "(\001H\224\001\210\001\001\022@\n1view_through_conversions_fro" +
-      "m_location_asset_menu\030\225\002 \001(\001H\225\001\210\001\001\022A\n2vi" +
-      "ew_through_conversions_from_location_ass" +
-      "et_order\030\226\002 \001(\001H\226\001\210\001\001\022L\n=view_through_co" +
-      "nversions_from_location_asset_other_enga" +
-      "gement\030\227\002 \001(\001H\227\001\210\001\001\022H\n9view_through_conv" +
-      "ersions_from_location_asset_store_visits" +
-      "\030\230\002 \001(\001H\230\001\210\001\001\022C\n4view_through_conversion" +
-      "s_from_location_asset_website\030\231\002 \001(\001H\231\001\210" +
-      "\001\001\022\025\n\006orders\030\250\002 \001(\001H\232\001\210\001\001\022)\n\032average_ord" +
-      "er_value_micros\030\251\002 \001(\003H\233\001\210\001\001\022 \n\021average_" +
-      "cart_size\030\252\002 \001(\001H\234\001\210\001\001\022(\n\031cost_of_goods_" +
-      "sold_micros\030\253\002 \001(\003H\235\001\210\001\001\022\"\n\023gross_profit" +
-      "_micros\030\254\002 \001(\003H\236\001\210\001\001\022\"\n\023gross_profit_mar" +
-      "gin\030\255\002 \001(\001H\237\001\210\001\001\022\035\n\016revenue_micros\030\256\002 \001(" +
-      "\003H\240\001\210\001\001\022\031\n\nunits_sold\030\257\002 \001(\001H\241\001\210\001\001\0223\n$cr" +
-      "oss_sell_cost_of_goods_sold_micros\030\260\002 \001(" +
-      "\003H\242\001\210\001\001\022-\n\036cross_sell_gross_profit_micro" +
-      "s\030\261\002 \001(\003H\243\001\210\001\001\022(\n\031cross_sell_revenue_mic" +
-      "ros\030\262\002 \001(\003H\244\001\210\001\001\022$\n\025cross_sell_units_sol" +
-      "d\030\263\002 \001(\001H\245\001\210\001\001\022-\n\036lead_cost_of_goods_sol" +
-      "d_micros\030\264\002 \001(\003H\246\001\210\001\001\022\'\n\030lead_gross_prof" +
-      "it_micros\030\265\002 \001(\003H\247\001\210\001\001\022\"\n\023lead_revenue_m" +
-      "icros\030\266\002 \001(\003H\250\001\210\001\001\022\036\n\017lead_units_sold\030\267\002" +
-      " \001(\001H\251\001\210\001\001\022\033\n\014unique_users\030\277\002 \001(\003H\252\001\210\001\001\022" +
-      "4\n%average_impression_frequency_per_user" +
-      "\030\300\002 \001(\001H\253\001\210\001\001\022$\n\025linked_entities_count\030\325" +
-      "\002 \001(\003H\254\001\210\001\001\022\037\n\026linked_sample_entities\030\326\002" +
-      " \003(\t\022\'\n\030asset_pinned_total_count\030\334\002 \001(\003H" +
-      "\255\001\210\001\001\022:\n+asset_pinned_as_headline_positi" +
-      "on_one_count\030\335\002 \001(\003H\256\001\210\001\001\022:\n+asset_pinne" +
-      "d_as_headline_position_two_count\030\336\002 \001(\003H" +
-      "\257\001\210\001\001\022<\n-asset_pinned_as_headline_positi" +
-      "on_three_count\030\337\002 \001(\003H\260\001\210\001\001\022=\n.asset_pin" +
-      "ned_as_description_position_one_count\030\340\002" +
-      " \001(\003H\261\001\210\001\001\022=\n.asset_pinned_as_descriptio" +
-      "n_position_two_count\030\341\002 \001(\003H\262\001\210\001\001\022C\n4sto" +
-      "re_visits_last_click_model_attributed_co" +
-      "nversions\030\355\002 \001(\001H\263\001\210\001\001\022+\n\034results_conver" +
-      "sions_purchase\030\356\002 \001(\001H\264\001\210\001\001\022/\n video_tru" +
-      "eview_view_rate_in_feed\030\230\003 \001(\001H\265\001\210\001\001\0221\n\"" +
-      "video_trueview_view_rate_in_stream\030\231\003 \001(" +
-      "\001H\266\001\210\001\001\022.\n\037video_trueview_view_rate_shor" +
-      "ts\030\232\003 \001(\001H\267\001\210\001\001\022#\n\024coviewed_impressions\030" +
-      "\374\002 \001(\003H\270\001\210\001\001\022\"\n\023primary_impressions\030\375\002 \001" +
-      "(\003H\271\001\210\001\001\022E\n6platform_comparable_conversi" +
-      "ons_from_interactions_rate\030\376\002 \001(\001H\272\001\210\001\001\022" +
-      ".\n\037platform_comparable_conversions\030\377\002 \001(" +
-      "\001H\273\001\210\001\001\0224\n%platform_comparable_conversio" +
-      "ns_value\030\200\003 \001(\001H\274\001\210\001\001\022=\n.platform_compar" +
-      "able_conversions_value_per_cost\030\201\003 \001(\001H\275" +
-      "\001\210\001\001\022A\n2platform_comparable_conversions_" +
-      "by_conversion_date\030\202\003 \001(\001H\276\001\210\001\001\022G\n8platf" +
-      "orm_comparable_conversions_value_by_conv" +
-      "ersion_date\030\203\003 \001(\001H\277\001\210\001\001\022V\nGplatform_com" +
-      "parable_conversions_from_interactions_va" +
-      "lue_per_interaction\030\204\003 \001(\001H\300\001\210\001\001\0226\n\'cost" +
-      "_per_platform_comparable_conversion\030\205\003 \001" +
-      "(\001H\301\001\210\001\001\0227\n(value_per_platform_comparabl" +
-      "e_conversion\030\206\003 \001(\001H\302\001\210\001\001\022K\n<value_per_p" +
-      "latform_comparable_conversions_by_conver" +
-      "sion_date\030\207\003 \001(\001H\303\001\210\001\001\022I\n:cost_converted" +
-      "_currency_per_platform_comparable_conver" +
-      "sion\030\210\003 \001(\001H\304\001\210\001\001\022$\n\025unique_users_two_pl" +
-      "us\030\211\003 \001(\003H\305\001\210\001\001\022&\n\027unique_users_three_pl" +
-      "us\030\212\003 \001(\003H\306\001\210\001\001\022%\n\026unique_users_four_plu" +
-      "s\030\213\003 \001(\003H\307\001\210\001\001\022%\n\026unique_users_five_plus" +
-      "\030\214\003 \001(\003H\310\001\210\001\001\022$\n\025unique_users_six_plus\030\254" +
-      "\004 \001(\003H\311\001\210\001\001\022&\n\027unique_users_seven_plus\030\255" +
-      "\004 \001(\003H\312\001\210\001\001\022&\n\027unique_users_eight_plus\030\256" +
-      "\004 \001(\003H\313\001\210\001\001\022%\n\026unique_users_nine_plus\030\257\004" +
-      " \001(\003H\314\001\210\001\001\022$\n\025unique_users_ten_plus\030\215\003 \001" +
-      "(\003H\315\001\210\001\001\022\037\n\020value_adjustment\030\216\003 \001(\001H\316\001\210\001" +
-      "\001\022#\n\024all_value_adjustment\030\217\003 \001(\001H\317\001\210\001\001\022+" +
-      "\n\034clicks_unique_query_clusters\030\220\003 \001(\003H\320\001" +
-      "\210\001\001\0220\n!conversions_unique_query_clusters" +
-      "\030\221\003 \001(\003H\321\001\210\001\001\0220\n!impressions_unique_quer" +
-      "y_clusters\030\222\003 \001(\003H\322\001\210\001\001\022/\n video_watch_t" +
-      "ime_duration_millis\030\223\003 \001(\003H\323\001\210\001\001\0227\n(aver" +
-      "age_video_watch_time_duration_millis\030\224\003 " +
-      "\001(\003H\324\001\210\001\001\022\022\n\003svr\030\233\003 \001(\003H\325\001\210\001\001\022<\n-active_" +
-      "view_audibility_measurable_impressions\030\234" +
-      "\003 \001(\003H\326\001\210\001\001\022A\n2active_view_audibility_me" +
-      "asurable_impressions_rate\030\235\003 \001(\001H\327\001\210\001\001\022I" +
-      "\n:active_view_audibility_invalid_measura" +
-      "ble_impressions_rate\030\236\003 \001(\001H\330\001\210\001\001\022N\n?act" +
-      "ive_view_audibility_invalid_givt_measura" +
-      "ble_impressions_rate\030\237\003 \001(\001H\331\001\210\001\001\022.\n\037act" +
-      "ive_view_audible_impressions\030\240\003 \001(\003H\332\001\210\001" +
-      "\001\0223\n$active_view_audible_impressions_rat" +
-      "e\030\241\003 \001(\001H\333\001\210\001\001\022:\n+active_view_audible_tw" +
-      "o_seconds_impressions\030\242\003 \001(\003H\334\001\210\001\001\022?\n0ac" +
-      "tive_view_audible_two_seconds_impression" +
-      "s_rate\030\243\003 \001(\001H\335\001\210\001\001\022=\n.active_view_audib" +
-      "le_thirty_seconds_impressions\030\244\003 \001(\003H\336\001\210" +
-      "\001\001\022B\n3active_view_audible_thirty_seconds" +
-      "_impressions_rate\030\245\003 \001(\001H\337\001\210\001\001\0224\n%active" +
-      "_view_audible_quartile_p25_rate\030\246\003 \001(\001H\340" +
-      "\001\210\001\001\0224\n%active_view_audible_quartile_p50" +
-      "_rate\030\247\003 \001(\001H\341\001\210\001\001\0224\n%active_view_audibl" +
-      "e_quartile_p75_rate\030\250\003 \001(\001H\342\001\210\001\001\0225\n&acti" +
-      "ve_view_audible_quartile_p100_rate\030\251\003 \001(" +
-      "\001H\343\001\210\001\001\022G\n8biddable_indirect_install_fir" +
-      "st_in_app_conversion_micros\030\252\003 \001(\003H\344\001\210\001\001" +
-      "\022$\n\025all_average_cart_size\030\253\003 \001(\001H\345\001\210\001\001\022-" +
-      "\n\036all_average_order_value_micros\030\254\003 \001(\003H" +
-      "\346\001\210\001\001\022,\n\035all_cost_of_goods_sold_micros\030\255" +
-      "\003 \001(\003H\347\001\210\001\001\0227\n(all_cross_sell_cost_of_go" +
-      "ods_sold_micros\030\256\003 \001(\003H\350\001\210\001\001\0221\n\"all_cros" +
-      "s_sell_gross_profit_micros\030\257\003 \001(\003H\351\001\210\001\001\022" +
-      ",\n\035all_cross_sell_revenue_micros\030\260\003 \001(\003H" +
-      "\352\001\210\001\001\022(\n\031all_cross_sell_units_sold\030\261\003 \001(" +
-      "\001H\353\001\210\001\001\022&\n\027all_gross_profit_margin\030\262\003 \001(" +
-      "\001H\354\001\210\001\001\022&\n\027all_gross_profit_micros\030\263\003 \001(" +
-      "\003H\355\001\210\001\001\0221\n\"all_lead_cost_of_goods_sold_m" +
-      "icros\030\264\003 \001(\003H\356\001\210\001\001\022+\n\034all_lead_gross_pro" +
-      "fit_micros\030\265\003 \001(\003H\357\001\210\001\001\022&\n\027all_lead_reve" +
-      "nue_micros\030\266\003 \001(\003H\360\001\210\001\001\022\"\n\023all_lead_unit" +
-      "s_sold\030\267\003 \001(\001H\361\001\210\001\001\022\031\n\nall_orders\030\270\003 \001(\001" +
-      "H\362\001\210\001\001\022!\n\022all_revenue_micros\030\271\003 \001(\003H\363\001\210\001" +
-      "\001\022\035\n\016all_units_sold\030\272\003 \001(\001H\364\001\210\001\001\022*\n\033cont" +
-      "rol_cost_per_conversion\030\276\003 \001(\001H\365\001\210\001\001\0222\n#" +
-      "cost_per_conversion_margin_of_error\030\277\003 \001" +
-      "(\001H\366\001\210\001\001\022*\n\033cost_per_conversion_p_value\030" +
-      "\300\003 \001(\001H\367\001\210\001\001\0228\n)cost_per_conversion_chan" +
-      "ge_point_estimate\030\301\003 \001(\001H\370\001\210\001\001\022\"\n\023contro" +
-      "l_conversions\030\302\003 \001(\001H\371\001\210\001\001\022:\n+conversion" +
-      "s_absolute_change_margin_of_error\030\303\003 \001(\001" +
-      "H\372\001\210\001\001\0222\n#conversions_absolute_change_p_" +
-      "value\030\304\003 \001(\001H\373\001\210\001\001\0229\n*conversions_absolu" +
-      "te_change_point_estimate\030\305\003 \001(\001H\374\001\210\001\001\0220\n" +
-      "!control_conversion_value_per_cost\030\306\003 \001(" +
-      "\001H\375\001\210\001\001\0228\n)conversion_value_per_cost_mar" +
-      "gin_of_error\030\307\003 \001(\001H\376\001\210\001\001\0220\n!conversion_" +
-      "value_per_cost_p_value\030\310\003 \001(\001H\377\001\210\001\001\022>\n/c" +
-      "onversion_value_per_cost_change_point_es" +
-      "timate\030\311\003 \001(\001H\200\002\210\001\001\022\"\n\023control_cost_micr" +
-      "os\030\312\003 \001(\003H\201\002\210\001\001\022*\n\033cost_micros_margin_of" +
-      "_error\030\313\003 \001(\001H\202\002\210\001\001\022\"\n\023cost_micros_p_val" +
-      "ue\030\314\003 \001(\001H\203\002\210\001\001\0220\n!cost_micros_change_po" +
-      "int_estimate\030\315\003 \001(\001H\204\002\210\001\001\022\"\n\023control_imp" +
-      "ressions\030\316\003 \001(\003H\205\002\210\001\001\022*\n\033impressions_mar" +
-      "gin_of_error\030\317\003 \001(\001H\206\002\210\001\001\022\"\n\023impressions" +
-      "_p_value\030\320\003 \001(\001H\207\002\210\001\001\022)\n\032impressions_poi" +
-      "nt_estimate\030\321\003 \001(\001H\210\002\210\001\001\022%\n\026clicks_margi" +
-      "n_of_error\030\322\003 \001(\001H\211\002\210\001\001\022\035\n\016clicks_p_valu" +
-      "e\030\323\003 \001(\001H\212\002\210\001\001\022$\n\025clicks_point_estimate\030" +
-      "\324\003 \001(\001H\213\002\210\001\001\022\'\n\030control_conversion_value" +
-      "\030\325\003 \001(\001H\214\002\210\001\001\022/\n conversion_value_margin" +
-      "_of_error\030\326\003 \001(\001H\215\002\210\001\001\022\'\n\030conversion_val" +
-      "ue_p_value\030\327\003 \001(\001H\216\002\210\001\001\0225\n&conversion_va" +
-      "lue_change_point_estimate\030\330\003 \001(\001H\217\002\210\001\001\022&" +
-      "\n\027incremental_conversions\030\331\003 \001(\001H\220\002\210\001\001\0223" +
-      "\n$incremental_conversions_winner_score\030\331" +
-      "\004 \001(\001H\221\002\210\001\001\022+\n\034incremental_conversion_va" +
-      "lue\030\332\003 \001(\001H\222\002\210\001\001\0228\n)incremental_conversi" +
-      "on_value_winner_score\030\332\004 \001(\001H\223\002\210\001\001\0223\n$co" +
-      "nversion_lift_baseline_conversions\030\333\003 \001(" +
-      "\001H\224\002\210\001\001\0228\n)conversion_lift_baseline_conv" +
-      "ersion_value\030\334\003 \001(\001H\225\002\210\001\001\0222\n#conversion_" +
-      "lift_exposed_conversions\030\335\003 \001(\001H\226\002\210\001\001\0227\n" +
-      "(conversion_lift_exposed_conversion_valu" +
-      "e\030\336\003 \001(\001H\227\002\210\001\001\022.\n\037cost_per_incremental_c" +
-      "onversion\030\337\003 \001(\001H\230\002\210\001\001\022;\n,cost_per_incre" +
-      "mental_conversion_winner_score\030\333\004 \001(\001H\231\002" +
-      "\210\001\001\022>\n/cost_per_incremental_conversion_p" +
-      "90_lower_bound\030\340\003 \001(\001H\232\002\210\001\001\022>\n/cost_per_" +
-      "incremental_conversion_p90_upper_bound\030\341" +
-      "\003 \001(\001H\233\002\210\001\001\0226\n\'incremental_conversions_p" +
-      "90_lower_bound\030\342\003 \001(\001H\234\002\210\001\001\0226\n\'increment" +
-      "al_conversions_p90_upper_bound\030\343\003 \001(\001H\235\002" +
-      "\210\001\001\022.\n\037incremental_conversions_p_value\030\344" +
-      "\003 \001(\001H\236\002\210\001\001\022;\n,incremental_conversion_va" +
-      "lue_p90_lower_bound\030\345\003 \001(\001H\237\002\210\001\001\022;\n,incr" +
-      "emental_conversion_value_p90_upper_bound" +
-      "\030\346\003 \001(\001H\240\002\210\001\001\0223\n$incremental_conversion_" +
-      "value_p_value\030\347\003 \001(\001H\241\002\210\001\001\0224\n%incrementa" +
-      "l_conversion_value_per_cost\030\350\003 \001(\001H\242\002\210\001\001" +
-      "\022A\n2incremental_conversion_value_per_cos" +
-      "t_winner_score\030\334\004 \001(\001H\243\002\210\001\001\022D\n5increment" +
-      "al_conversion_value_per_cost_p90_lower_b" +
-      "ound\030\351\003 \001(\001H\244\002\210\001\001\022D\n5incremental_convers" +
-      "ion_value_per_cost_p90_upper_bound\030\352\003 \001(" +
-      "\001H\245\002\210\001\001\022\'\n\030relative_conversion_lift\030\353\003 \001" +
-      "(\001H\246\002\210\001\001\0227\n(relative_conversion_lift_p90" +
-      "_lower_bound\030\354\003 \001(\001H\247\002\210\001\001\0227\n(relative_co" +
-      "nversion_lift_p90_upper_bound\030\355\003 \001(\001H\250\002\210" +
-      "\001\001\022-\n\036relative_conversion_value_lift\030\356\003 " +
-      "\001(\001H\251\002\210\001\001\022=\n.relative_conversion_value_l" +
-      "ift_p90_lower_bound\030\357\003 \001(\001H\252\002\210\001\001\022=\n.rela" +
-      "tive_conversion_value_lift_p90_upper_bou" +
-      "nd\030\360\003 \001(\001H\253\002\210\001\001\022\"\n\023absolute_brand_lift\030\361" +
-      "\003 \001(\001H\254\002\210\001\001\0222\n#absolute_brand_lift_p90_l" +
-      "ower_bound\030\362\003 \001(\001H\255\002\210\001\001\0222\n#absolute_bran" +
-      "d_lift_p90_upper_bound\030\363\003 \001(\001H\256\002\210\001\001\022*\n\033a" +
-      "bsolute_brand_lift_p_value\030\364\003 \001(\001H\257\002\210\001\001\022" +
-      "9\n*brand_lift_baseline_positive_response" +
-      "_rate\030\365\003 \001(\001H\260\002\210\001\001\022I\n:brand_lift_baselin" +
-      "e_positive_response_rate_p90_lower_bound" +
-      "\030\366\003 \001(\001H\261\002\210\001\001\022I\n:brand_lift_baseline_pos" +
-      "itive_response_rate_p90_upper_bound\030\367\003 \001" +
-      "(\001H\262\002\210\001\001\022G\n8brand_lift_exposed_positive_" +
-      "responder_fractional_cookies\030\370\003 \001(\001H\263\002\210\001" +
-      "\001\022W\nHbrand_lift_exposed_positive_respond" +
-      "er_fractional_cookies_p90_lower_bound\030\371\003" +
-      " \001(\001H\264\002\210\001\001\022W\nHbrand_lift_exposed_positiv" +
-      "e_responder_fractional_cookies_p90_upper" +
-      "_bound\030\372\003 \001(\001H\265\002\210\001\001\0228\n)brand_lift_expose" +
-      "d_positive_response_rate\030\373\003 \001(\001H\266\002\210\001\001\022H\n",
-      "9brand_lift_exposed_positive_response_ra" +
-      "te_p90_lower_bound\030\374\003 \001(\001H\267\002\210\001\001\022H\n9brand" +
-      "_lift_exposed_positive_response_rate_p90" +
-      "_upper_bound\030\375\003 \001(\001H\270\002\210\001\001\022+\n\034brand_lift_" +
-      "responses_exposed\030\376\003 \001(\001H\271\002\210\001\001\022.\n\037brand_" +
-      "lift_responses_suppressed\030\377\003 \001(\001H\272\002\210\001\001\022J" +
-      "\n;brand_lift_suppressed_positive_respond" +
-      "er_fractional_cookies\030\200\004 \001(\001H\273\002\210\001\001\022Z\nKbr" +
-      "and_lift_suppressed_positive_responder_f" +
-      "ractional_cookies_p90_lower_bound\030\201\004 \001(\001" +
-      "H\274\002\210\001\001\022Z\nKbrand_lift_suppressed_positive" +
-      "_responder_fractional_cookies_p90_upper_" +
-      "bound\030\202\004 \001(\001H\275\002\210\001\001\022)\n\032brand_lift_total_r" +
-      "esponses\030\203\004 \001(\001H\276\002\210\001\001\022%\n\026cost_per_lifted" +
-      "_cookie\030\204\004 \001(\001H\277\002\210\001\001\0225\n&cost_per_lifted_" +
-      "cookie_p90_lower_bound\030\205\004 \001(\001H\300\002\210\001\001\0225\n&c" +
-      "ost_per_lifted_cookie_p90_upper_bound\030\206\004" +
-      " \001(\001H\301\002\210\001\001\022(\n\031fractional_lifted_cookies\030" +
-      "\207\004 \001(\001H\302\002\210\001\001\0228\n)fractional_lifted_cookie" +
-      "s_p90_lower_bound\030\210\004 \001(\001H\303\002\210\001\001\0228\n)fracti" +
-      "onal_lifted_cookies_p90_upper_bound\030\211\004 \001" +
-      "(\001H\304\002\210\001\001\022\"\n\023headroom_brand_lift\030\212\004 \001(\001H\305" +
-      "\002\210\001\001\0222\n#headroom_brand_lift_p90_lower_bo" +
-      "und\030\213\004 \001(\001H\306\002\210\001\001\0222\n#headroom_brand_lift_" +
-      "p90_upper_bound\030\214\004 \001(\001H\307\002\210\001\001\022\"\n\023relative" +
-      "_brand_lift\030\215\004 \001(\001H\310\002\210\001\001\0222\n#relative_bra" +
-      "nd_lift_p90_lower_bound\030\216\004 \001(\001H\311\002\210\001\001\0222\n#" +
-      "relative_brand_lift_p90_upper_bound\030\217\004 \001" +
-      "(\001H\312\002\210\001\001\022\037\n\020youtube_comments\030\220\004 \001(\003H\313\002\210\001" +
-      "\001\022\034\n\ryoutube_likes\030\221\004 \001(\003H\314\002\210\001\001\022\035\n\016youtu" +
-      "be_shares\030\222\004 \001(\003H\315\002\210\001\001\022(\n\031original_conve" +
-      "rsion_value\030\223\004 \001(\001H\316\002\210\001\001\0221\n\"vertical_ads" +
-      "_potential_impressions\030\224\004 \001(\003H\317\002\210\001\001\0228\n)v" +
-      "ertical_ads_average_booking_value_micros" +
-      "\030\225\004 \001(\003H\320\002\210\001\001\0227\n(vertical_ads_price_diff" +
-      "erence_percentage\030\226\004 \001(\001H\321\002\210\001\001\022#\n\024relati" +
-      "ve_search_lift\030\227\004 \001(\001H\322\002\210\001\001\0223\n$relative_" +
-      "search_lift_p90_lower_bound\030\230\004 \001(\001H\323\002\210\001\001" +
-      "\0223\n$relative_search_lift_p90_upper_bound" +
-      "\030\231\004 \001(\001H\324\002\210\001\001\022+\n\034incremental_searches_p_" +
-      "value\030\232\004 \001(\001H\325\002\210\001\001\022&\n\027search_lift_cost_m" +
-      "icros\030\233\004 \001(\003H\326\002\210\001\001\022&\n\027search_lift_impres" +
-      "sions\030\234\004 \001(\003H\327\002\210\001\001\022.\n\037normalized_increme" +
-      "ntal_searches\030\235\004 \001(\001H\330\002\210\001\001\022>\n/normalized" +
-      "_incremental_searches_p90_lower_bound\030\236\004" +
-      " \001(\001H\331\002\210\001\001\022>\n/normalized_incremental_sea" +
-      "rches_p90_upper_bound\030\237\004 \001(\001H\332\002\210\001\001\0227\n(no" +
-      "rmalized_incremental_searches_per_cost\030\240" +
-      "\004 \001(\001H\333\002\210\001\001\022G\n8normalized_incremental_se" +
-      "arches_per_cost_p90_lower_bound\030\241\004 \001(\001H\334" +
-      "\002\210\001\001\022G\n8normalized_incremental_searches_" +
-      "per_cost_p90_upper_bound\030\242\004 \001(\001H\335\002\210\001\001\022=\n" +
-      ".normalized_incremental_searches_per_imp" +
-      "ression\030\243\004 \001(\001H\336\002\210\001\001\022M\n>normalized_incre" +
-      "mental_searches_per_impression_p90_lower" +
-      "_bound\030\244\004 \001(\001H\337\002\210\001\001\022M\n>normalized_increm" +
-      "ental_searches_per_impression_p90_upper_" +
-      "bound\030\245\004 \001(\001H\340\002\210\001\001\022R\n\021unique_users_info\030" +
-      "\246\004 \001(\01320.google.ads.googleads.v26.common" +
-      ".ReachMetricInfoH\341\002\210\001\001\022[\n\032unique_users_t" +
-      "wo_plus_info\030\247\004 \001(\01320.google.ads.googlea" +
-      "ds.v26.common.ReachMetricInfoH\342\002\210\001\001\022]\n\034u" +
-      "nique_users_three_plus_info\030\250\004 \001(\01320.goo" +
-      "gle.ads.googleads.v26.common.ReachMetric" +
-      "InfoH\343\002\210\001\001\022\\\n\033unique_users_four_plus_inf" +
-      "o\030\251\004 \001(\01320.google.ads.googleads.v26.comm" +
-      "on.ReachMetricInfoH\344\002\210\001\001\022\\\n\033unique_users" +
-      "_five_plus_info\030\252\004 \001(\01320.google.ads.goog" +
-      "leads.v26.common.ReachMetricInfoH\345\002\210\001\001\022[" +
-      "\n\032unique_users_six_plus_info\030\260\004 \001(\01320.go" +
-      "ogle.ads.googleads.v26.common.ReachMetri" +
-      "cInfoH\346\002\210\001\001\022]\n\034unique_users_seven_plus_i" +
-      "nfo\030\261\004 \001(\01320.google.ads.googleads.v26.co" +
-      "mmon.ReachMetricInfoH\347\002\210\001\001\022]\n\034unique_use" +
-      "rs_eight_plus_info\030\262\004 \001(\01320.google.ads.g" +
-      "oogleads.v26.common.ReachMetricInfoH\350\002\210\001" +
-      "\001\022\\\n\033unique_users_nine_plus_info\030\263\004 \001(\0132" +
-      "0.google.ads.googleads.v26.common.ReachM" +
-      "etricInfoH\351\002\210\001\001\022[\n\032unique_users_ten_plus" +
-      "_info\030\253\004 \001(\01320.google.ads.googleads.v26." +
-      "common.ReachMetricInfoH\352\002\210\001\001B%\n#_absolut" +
-      "e_top_impression_percentageB\022\n\020_active_v" +
-      "iew_cpmB\022\n\020_active_view_ctrB\032\n\030_active_v" +
-      "iew_impressionsB\034\n\032_active_view_measurab" +
-      "ilityB%\n#_active_view_measurable_cost_mi" +
-      "crosB%\n#_active_view_measurable_impressi" +
-      "onsB\032\n\030_active_view_viewabilityB)\n\'_all_" +
-      "conversions_from_interactions_rateB\030\n\026_a" +
-      "ll_conversions_valueB+\n)_all_conversions" +
-      "_value_by_conversion_dateB\"\n _all_new_cu" +
-      "stomer_lifetime_valueB\022\n\020_all_conversion" +
-      "sB%\n#_all_conversions_by_conversion_date" +
-      "B!\n\037_all_conversions_value_per_costB%\n#_" +
-      "all_conversions_from_click_to_callB\"\n _a" +
-      "ll_conversions_from_directionsB:\n8_all_c" +
-      "onversions_from_interactions_value_per_i" +
-      "nteractionB\034\n\032_all_conversions_from_menu" +
-      "B\035\n\033_all_conversions_from_orderB(\n&_all_" +
-      "conversions_from_other_engagementB#\n!_al" +
-      "l_conversions_from_store_visitB%\n#_all_c" +
-      "onversions_from_store_websiteB<\n:_auctio" +
-      "n_insight_search_absolute_top_impression" +
-      "_percentageB*\n(_auction_insight_search_i" +
-      "mpression_shareB*\n(_auction_insight_sear" +
-      "ch_outranking_shareB&\n$_auction_insight_" +
-      "search_overlap_rateB-\n+_auction_insight_" +
-      "search_position_above_rateB3\n1_auction_i" +
-      "nsight_search_top_impression_percentageB" +
-      "\017\n\r_average_costB\016\n\014_average_cpcB\016\n\014_ave" +
-      "rage_cpeB\016\n\014_average_cpmB\027\n\025_trueview_av" +
-      "erage_cpvB\025\n\023_average_page_viewsB\027\n\025_ave" +
-      "rage_time_on_siteB\034\n\032_benchmark_average_" +
-      "max_cpcB#\n!_biddable_app_install_convers" +
-      "ionsB(\n&_biddable_app_post_install_conve" +
-      "rsionsB/\n-_biddable_cohort_app_post_inst" +
-      "all_conversionsB\020\n\016_benchmark_ctrB\016\n\014_bo" +
-      "unce_rateB\t\n\007_clicksB\021\n\017_control_clicksB" +
-      "\022\n\020_combined_clicksB\034\n\032_combined_clicks_" +
-      "per_queryB\023\n\021_combined_queriesB\'\n%_conte" +
-      "nt_budget_lost_impression_shareB\033\n\031_cont" +
-      "ent_impression_shareB-\n+_conversion_last" +
-      "_received_request_date_timeB\"\n _conversi" +
-      "on_last_conversion_dateB%\n#_content_rank" +
-      "_lost_impression_shareB%\n#_conversions_f" +
-      "rom_interactions_rateB\024\n\022_conversions_va" +
-      "lueB\'\n%_conversions_value_by_conversion_" +
-      "dateB\036\n\034_new_customer_lifetime_valueB\035\n\033" +
-      "_conversions_value_per_costB6\n4_conversi" +
-      "ons_from_interactions_value_per_interact" +
-      "ionB\016\n\014_conversionsB!\n\037_conversions_by_c" +
-      "onversion_dateB\016\n\014_cost_microsB\033\n\031_cost_" +
-      "per_all_conversionsB\026\n\024_cost_per_convers" +
-      "ionB/\n-_cost_per_current_model_attribute" +
-      "d_conversionB\033\n\031_cross_device_conversion" +
-      "sB.\n,_cross_device_conversions_by_conver" +
-      "sion_dateB!\n\037_cross_device_conversions_v" +
-      "alueB(\n&_cross_device_conversions_value_" +
-      "microsB4\n2_cross_device_conversions_valu" +
-      "e_by_conversion_dateB\006\n\004_ctrB\'\n%_current" +
-      "_model_attributed_conversionsB>\n<_curren" +
-      "t_model_attributed_conversions_from_inte" +
-      "ractions_rateBO\nM_current_model_attribut" +
-      "ed_conversions_from_interactions_value_p" +
-      "er_interactionB-\n+_current_model_attribu" +
-      "ted_conversions_valueB6\n4_current_model_" +
-      "attributed_conversions_value_per_costB\022\n" +
-      "\020_engagement_rateB\016\n\014_engagementsB\"\n _ho" +
-      "tel_average_lead_value_microsB\037\n\035_hotel_" +
-      "commission_rate_microsB!\n\037_hotel_expecte" +
-      "d_commission_costB$\n\"_hotel_price_differ" +
-      "ence_percentageB\035\n\033_hotel_eligible_impre" +
-      "ssionsB\033\n\031_historical_quality_scoreB\021\n\017_" +
-      "gmail_forwardsB\016\n\014_gmail_savesB\031\n\027_gmail" +
-      "_secondary_clicksB\037\n\035_impressions_from_s" +
-      "tore_reachB\016\n\014_impressionsB\023\n\021_interacti" +
-      "on_rateB\017\n\r_interactionsB\025\n\023_invalid_cli" +
-      "ck_rateB\021\n\017_invalid_clicksB\035\n\033_general_i" +
-      "nvalid_click_rateB\031\n\027_general_invalid_cl" +
-      "icksB\020\n\016_message_chatsB\026\n\024_message_impre" +
-      "ssionsB\024\n\022_message_chat_rateB$\n\"_mobile_" +
-      "friendly_clicks_percentageB\034\n\032_optimizat" +
-      "ion_score_upliftB\031\n\027_optimization_score_" +
-      "urlB\021\n\017_organic_clicksB\033\n\031_organic_click" +
-      "s_per_queryB\026\n\024_organic_impressionsB \n\036_" +
-      "organic_impressions_per_queryB\022\n\020_organi" +
-      "c_queriesB\027\n\025_percent_new_visitorsB\016\n\014_p" +
-      "hone_callsB\024\n\022_phone_impressionsB\025\n\023_pho" +
-      "ne_through_rateB\017\n\r_relative_ctrB\'\n%_sea" +
-      "rch_absolute_top_impression_shareB3\n1_se" +
-      "arch_budget_lost_absolute_top_impression" +
-      "_shareB&\n$_search_budget_lost_impression" +
-      "_shareB*\n(_search_budget_lost_top_impres" +
-      "sion_shareB\025\n\023_search_click_shareB&\n$_se" +
-      "arch_exact_match_impression_shareB\032\n\030_se" +
-      "arch_impression_shareB1\n/_search_rank_lo" +
-      "st_absolute_top_impression_shareB$\n\"_sea" +
-      "rch_rank_lost_impression_shareB(\n&_searc" +
-      "h_rank_lost_top_impression_shareB\036\n\034_sea" +
-      "rch_top_impression_shareB\020\n\016_search_volu" +
-      "meB\016\n\014_speed_scoreB\034\n\032_average_target_cp" +
-      "a_microsB\026\n\024_average_target_roasB\034\n\032_top" +
-      "_impression_percentageB3\n1_valid_acceler" +
-      "ated_mobile_pages_clicks_percentageB\034\n\032_" +
-      "value_per_all_conversionsB/\n-_value_per_" +
-      "all_conversions_by_conversion_dateB\027\n\025_v" +
-      "alue_per_conversionB+\n)_value_per_conver" +
-      "sions_by_conversion_dateB0\n._value_per_c" +
-      "urrent_model_attributed_conversionB\033\n\031_v" +
-      "ideo_quartile_p100_rateB\032\n\030_video_quarti" +
-      "le_p25_rateB\032\n\030_video_quartile_p50_rateB" +
-      "\032\n\030_video_quartile_p75_rateB\033\n\031_video_tr" +
-      "ueview_view_rateB\027\n\025_video_trueview_view" +
-      "sB\033\n\031_view_through_conversionsB4\n2_all_c" +
-      "onversions_from_location_asset_click_to_" +
-      "callB1\n/_all_conversions_from_location_a" +
-      "sset_directionsB+\n)_all_conversions_from" +
-      "_location_asset_menuB,\n*_all_conversions" +
-      "_from_location_asset_orderB7\n5_all_conve" +
-      "rsions_from_location_asset_other_engagem" +
-      "entB3\n1_all_conversions_from_location_as" +
-      "set_store_visitsB.\n,_all_conversions_fro" +
-      "m_location_asset_websiteB7\n5_eligible_im" +
-      "pressions_from_location_asset_store_reac" +
-      "hB=\n;_view_through_conversions_from_loca" +
-      "tion_asset_click_to_callB:\n8_view_throug" +
-      "h_conversions_from_location_asset_direct" +
-      "ionsB4\n2_view_through_conversions_from_l" +
-      "ocation_asset_menuB5\n3_view_through_conv" +
-      "ersions_from_location_asset_orderB@\n>_vi" +
-      "ew_through_conversions_from_location_ass" +
-      "et_other_engagementB<\n:_view_through_con" +
-      "versions_from_location_asset_store_visit" +
-      "sB7\n5_view_through_conversions_from_loca" +
-      "tion_asset_websiteB\t\n\007_ordersB\035\n\033_averag" +
-      "e_order_value_microsB\024\n\022_average_cart_si" +
-      "zeB\034\n\032_cost_of_goods_sold_microsB\026\n\024_gro" +
-      "ss_profit_microsB\026\n\024_gross_profit_margin" +
-      "B\021\n\017_revenue_microsB\r\n\013_units_soldB\'\n%_c" +
-      "ross_sell_cost_of_goods_sold_microsB!\n\037_" +
-      "cross_sell_gross_profit_microsB\034\n\032_cross" +
-      "_sell_revenue_microsB\030\n\026_cross_sell_unit" +
-      "s_soldB!\n\037_lead_cost_of_goods_sold_micro" +
-      "sB\033\n\031_lead_gross_profit_microsB\026\n\024_lead_" +
-      "revenue_microsB\022\n\020_lead_units_soldB\017\n\r_u" +
-      "nique_usersB(\n&_average_impression_frequ" +
-      "ency_per_userB\030\n\026_linked_entities_countB" +
-      "\033\n\031_asset_pinned_total_countB.\n,_asset_p" +
-      "inned_as_headline_position_one_countB.\n," +
-      "_asset_pinned_as_headline_position_two_c" +
-      "ountB0\n._asset_pinned_as_headline_positi" +
-      "on_three_countB1\n/_asset_pinned_as_descr" +
-      "iption_position_one_countB1\n/_asset_pinn" +
-      "ed_as_description_position_two_countB7\n5" +
-      "_store_visits_last_click_model_attribute" +
-      "d_conversionsB\037\n\035_results_conversions_pu" +
-      "rchaseB#\n!_video_trueview_view_rate_in_f" +
-      "eedB%\n#_video_trueview_view_rate_in_stre" +
-      "amB\"\n _video_trueview_view_rate_shortsB\027" +
-      "\n\025_coviewed_impressionsB\026\n\024_primary_impr" +
-      "essionsB9\n7_platform_comparable_conversi" +
-      "ons_from_interactions_rateB\"\n _platform_" +
-      "comparable_conversionsB(\n&_platform_comp" +
-      "arable_conversions_valueB1\n/_platform_co" +
-      "mparable_conversions_value_per_costB5\n3_" +
-      "platform_comparable_conversions_by_conve" +
-      "rsion_dateB;\n9_platform_comparable_conve" +
-      "rsions_value_by_conversion_dateBJ\nH_plat" +
-      "form_comparable_conversions_from_interac" +
-      "tions_value_per_interactionB*\n(_cost_per" +
-      "_platform_comparable_conversionB+\n)_valu" +
-      "e_per_platform_comparable_conversionB?\n=" +
-      "_value_per_platform_comparable_conversio" +
-      "ns_by_conversion_dateB=\n;_cost_converted" +
-      "_currency_per_platform_comparable_conver" +
-      "sionB\030\n\026_unique_users_two_plusB\032\n\030_uniqu" +
-      "e_users_three_plusB\031\n\027_unique_users_four" +
-      "_plusB\031\n\027_unique_users_five_plusB\030\n\026_uni" +
-      "que_users_six_plusB\032\n\030_unique_users_seve" +
-      "n_plusB\032\n\030_unique_users_eight_plusB\031\n\027_u" +
-      "nique_users_nine_plusB\030\n\026_unique_users_t" +
-      "en_plusB\023\n\021_value_adjustmentB\027\n\025_all_val" +
-      "ue_adjustmentB\037\n\035_clicks_unique_query_cl" +
-      "ustersB$\n\"_conversions_unique_query_clus" +
-      "tersB$\n\"_impressions_unique_query_cluste" +
-      "rsB#\n!_video_watch_time_duration_millisB" +
-      "+\n)_average_video_watch_time_duration_mi" +
-      "llisB\006\n\004_svrB0\n._active_view_audibility_" +
-      "measurable_impressionsB5\n3_active_view_a" +
-      "udibility_measurable_impressions_rateB=\n" +
-      ";_active_view_audibility_invalid_measura" +
-      "ble_impressions_rateBB\n@_active_view_aud" +
-      "ibility_invalid_givt_measurable_impressi" +
-      "ons_rateB\"\n _active_view_audible_impress" +
-      "ionsB\'\n%_active_view_audible_impressions" +
-      "_rateB.\n,_active_view_audible_two_second" +
-      "s_impressionsB3\n1_active_view_audible_tw" +
-      "o_seconds_impressions_rateB1\n/_active_vi" +
-      "ew_audible_thirty_seconds_impressionsB6\n" +
-      "4_active_view_audible_thirty_seconds_imp" +
-      "ressions_rateB(\n&_active_view_audible_qu" +
-      "artile_p25_rateB(\n&_active_view_audible_" +
-      "quartile_p50_rateB(\n&_active_view_audibl" +
-      "e_quartile_p75_rateB)\n\'_active_view_audi" +
-      "ble_quartile_p100_rateB;\n9_biddable_indi" +
-      "rect_install_first_in_app_conversion_mic" +
-      "rosB\030\n\026_all_average_cart_sizeB!\n\037_all_av" +
-      "erage_order_value_microsB \n\036_all_cost_of" +
-      "_goods_sold_microsB+\n)_all_cross_sell_co" +
-      "st_of_goods_sold_microsB%\n#_all_cross_se" +
-      "ll_gross_profit_microsB \n\036_all_cross_sel" +
-      "l_revenue_microsB\034\n\032_all_cross_sell_unit" +
-      "s_soldB\032\n\030_all_gross_profit_marginB\032\n\030_a" +
-      "ll_gross_profit_microsB%\n#_all_lead_cost" +
-      "_of_goods_sold_microsB\037\n\035_all_lead_gross" +
-      "_profit_microsB\032\n\030_all_lead_revenue_micr" +
-      "osB\026\n\024_all_lead_units_soldB\r\n\013_all_order" +
-      "sB\025\n\023_all_revenue_microsB\021\n\017_all_units_s" +
-      "oldB\036\n\034_control_cost_per_conversionB&\n$_" +
-      "cost_per_conversion_margin_of_errorB\036\n\034_" +
-      "cost_per_conversion_p_valueB,\n*_cost_per" +
-      "_conversion_change_point_estimateB\026\n\024_co" +
-      "ntrol_conversionsB.\n,_conversions_absolu" +
-      "te_change_margin_of_errorB&\n$_conversion" +
-      "s_absolute_change_p_valueB-\n+_conversion" +
-      "s_absolute_change_point_estimateB$\n\"_con" +
-      "trol_conversion_value_per_costB,\n*_conve" +
-      "rsion_value_per_cost_margin_of_errorB$\n\"" +
-      "_conversion_value_per_cost_p_valueB2\n0_c" +
-      "onversion_value_per_cost_change_point_es" +
-      "timateB\026\n\024_control_cost_microsB\036\n\034_cost_" +
-      "micros_margin_of_errorB\026\n\024_cost_micros_p" +
-      "_valueB$\n\"_cost_micros_change_point_esti" +
-      "mateB\026\n\024_control_impressionsB\036\n\034_impress" +
-      "ions_margin_of_errorB\026\n\024_impressions_p_v" +
-      "alueB\035\n\033_impressions_point_estimateB\031\n\027_" +
-      "clicks_margin_of_errorB\021\n\017_clicks_p_valu" +
-      "eB\030\n\026_clicks_point_estimateB\033\n\031_control_" +
-      "conversion_valueB#\n!_conversion_value_ma" +
-      "rgin_of_errorB\033\n\031_conversion_value_p_val" +
-      "ueB)\n\'_conversion_value_change_point_est" +
-      "imateB\032\n\030_incremental_conversionsB\'\n%_in" +
-      "cremental_conversions_winner_scoreB\037\n\035_i" +
-      "ncremental_conversion_valueB,\n*_incremen" +
-      "tal_conversion_value_winner_scoreB\'\n%_co" +
-      "nversion_lift_baseline_conversionsB,\n*_c" +
-      "onversion_lift_baseline_conversion_value" +
-      "B&\n$_conversion_lift_exposed_conversions" +
-      "B+\n)_conversion_lift_exposed_conversion_" +
-      "valueB\"\n _cost_per_incremental_conversio" +
-      "nB/\n-_cost_per_incremental_conversion_wi" +
-      "nner_scoreB2\n0_cost_per_incremental_conv" +
-      "ersion_p90_lower_boundB2\n0_cost_per_incr" +
-      "emental_conversion_p90_upper_boundB*\n(_i" +
-      "ncremental_conversions_p90_lower_boundB*" +
-      "\n(_incremental_conversions_p90_upper_bou" +
-      "ndB\"\n _incremental_conversions_p_valueB/" +
-      "\n-_incremental_conversion_value_p90_lowe" +
-      "r_boundB/\n-_incremental_conversion_value" +
-      "_p90_upper_boundB\'\n%_incremental_convers" +
-      "ion_value_p_valueB(\n&_incremental_conver" +
-      "sion_value_per_costB5\n3_incremental_conv" +
-      "ersion_value_per_cost_winner_scoreB8\n6_i" +
-      "ncremental_conversion_value_per_cost_p90" +
-      "_lower_boundB8\n6_incremental_conversion_" +
-      "value_per_cost_p90_upper_boundB\033\n\031_relat" +
-      "ive_conversion_liftB+\n)_relative_convers" +
-      "ion_lift_p90_lower_boundB+\n)_relative_co" +
-      "nversion_lift_p90_upper_boundB!\n\037_relati" +
-      "ve_conversion_value_liftB1\n/_relative_co" +
-      "nversion_value_lift_p90_lower_boundB1\n/_" +
-      "relative_conversion_value_lift_p90_upper" +
-      "_boundB\026\n\024_absolute_brand_liftB&\n$_absol" +
-      "ute_brand_lift_p90_lower_boundB&\n$_absol" +
-      "ute_brand_lift_p90_upper_boundB\036\n\034_absol" +
-      "ute_brand_lift_p_valueB-\n+_brand_lift_ba" +
-      "seline_positive_response_rateB=\n;_brand_" +
-      "lift_baseline_positive_response_rate_p90" +
-      "_lower_boundB=\n;_brand_lift_baseline_pos" +
-      "itive_response_rate_p90_upper_boundB;\n9_" +
-      "brand_lift_exposed_positive_responder_fr" +
-      "actional_cookiesBK\nI_brand_lift_exposed_" +
-      "positive_responder_fractional_cookies_p9" +
-      "0_lower_boundBK\nI_brand_lift_exposed_pos" +
-      "itive_responder_fractional_cookies_p90_u" +
-      "pper_boundB,\n*_brand_lift_exposed_positi" +
-      "ve_response_rateB<\n:_brand_lift_exposed_" +
-      "positive_response_rate_p90_lower_boundB<" +
-      "\n:_brand_lift_exposed_positive_response_" +
-      "rate_p90_upper_boundB\037\n\035_brand_lift_resp" +
-      "onses_exposedB\"\n _brand_lift_responses_s" +
-      "uppressedB>\n<_brand_lift_suppressed_posi" +
-      "tive_responder_fractional_cookiesBN\nL_br" +
-      "and_lift_suppressed_positive_responder_f" +
-      "ractional_cookies_p90_lower_boundBN\nL_br" +
-      "and_lift_suppressed_positive_responder_f" +
-      "ractional_cookies_p90_upper_boundB\035\n\033_br" +
-      "and_lift_total_responsesB\031\n\027_cost_per_li" +
-      "fted_cookieB)\n\'_cost_per_lifted_cookie_p" +
-      "90_lower_boundB)\n\'_cost_per_lifted_cooki" +
-      "e_p90_upper_boundB\034\n\032_fractional_lifted_" +
-      "cookiesB,\n*_fractional_lifted_cookies_p9" +
-      "0_lower_boundB,\n*_fractional_lifted_cook" +
-      "ies_p90_upper_boundB\026\n\024_headroom_brand_l" +
-      "iftB&\n$_headroom_brand_lift_p90_lower_bo" +
-      "undB&\n$_headroom_brand_lift_p90_upper_bo" +
-      "undB\026\n\024_relative_brand_liftB&\n$_relative" +
-      "_brand_lift_p90_lower_boundB&\n$_relative" +
-      "_brand_lift_p90_upper_boundB\023\n\021_youtube_" +
-      "commentsB\020\n\016_youtube_likesB\021\n\017_youtube_s" +
-      "haresB\034\n\032_original_conversion_valueB%\n#_" +
-      "vertical_ads_potential_impressionsB,\n*_v" +
-      "ertical_ads_average_booking_value_micros" +
-      "B+\n)_vertical_ads_price_difference_perce" +
-      "ntageB\027\n\025_relative_search_liftB\'\n%_relat" +
-      "ive_search_lift_p90_lower_boundB\'\n%_rela" +
-      "tive_search_lift_p90_upper_boundB\037\n\035_inc" +
-      "remental_searches_p_valueB\032\n\030_search_lif" +
-      "t_cost_microsB\032\n\030_search_lift_impression" +
-      "sB\"\n _normalized_incremental_searchesB2\n" +
-      "0_normalized_incremental_searches_p90_lo",
-      "wer_boundB2\n0_normalized_incremental_sea" +
-      "rches_p90_upper_boundB+\n)_normalized_inc" +
-      "remental_searches_per_costB;\n9_normalize" +
-      "d_incremental_searches_per_cost_p90_lowe" +
-      "r_boundB;\n9_normalized_incremental_searc" +
-      "hes_per_cost_p90_upper_boundB1\n/_normali" +
-      "zed_incremental_searches_per_impressionB" +
-      "A\n?_normalized_incremental_searches_per_" +
-      "impression_p90_lower_boundBA\n?_normalize" +
-      "d_incremental_searches_per_impression_p9" +
-      "0_upper_boundB\024\n\022_unique_users_infoB\035\n\033_" +
-      "unique_users_two_plus_infoB\037\n\035_unique_us" +
-      "ers_three_plus_infoB\036\n\034_unique_users_fou" +
-      "r_plus_infoB\036\n\034_unique_users_five_plus_i" +
-      "nfoB\035\n\033_unique_users_six_plus_infoB\037\n\035_u" +
-      "nique_users_seven_plus_infoB\037\n\035_unique_u" +
-      "sers_eight_plus_infoB\036\n\034_unique_users_ni" +
-      "ne_plus_infoB\035\n\033_unique_users_ten_plus_i" +
-      "nfo\"G\n\021SearchVolumeRange\022\020\n\003min\030\001 \001(\003H\000\210" +
-      "\001\001\022\020\n\003max\030\002 \001(\003H\001\210\001\001B\006\n\004_minB\006\n\004_max\"u\n\017" +
-      "ReachMetricInfo\022b\n\023reach_metric_states\030\001" +
-      " \003(\0162E.google.ads.googleads.v26.enums.Re" +
-      "achMetricStateEnum.ReachMetricStateB\354\001\n#" +
-      "com.google.ads.googleads.v26.commonB\014Met" +
-      "ricsProtoP\001ZEgoogle.golang.org/genproto/" +
-      "googleapis/ads/googleads/v26/common;comm" +
-      "on\242\002\003GAA\252\002\037Google.Ads.GoogleAds.V26.Comm" +
-      "on\312\002\037Google\\Ads\\GoogleAds\\V26\\Common\352\002#G" +
-      "oogle::Ads::GoogleAds::V26::Commonb\006prot" +
-      "o3"
+      "tion_event_type.proto\0321google/ads/google" +
+      "ads/v26/enums/lift_outcome.proto\0329google" +
+      "/ads/googleads/v26/enums/quality_score_b" +
+      "ucket.proto\0327google/ads/googleads/v26/en" +
+      "ums/reach_metric_state.proto\"\362\200\002\n\007Metric" +
+      "s\0220\n\"absolute_top_impression_percentage\030" +
+      "\267\001 \001(\001H\000\210\001\001\022\035\n\017active_view_cpm\030\270\001 \001(\001H\001\210" +
+      "\001\001\022\035\n\017active_view_ctr\030\271\001 \001(\001H\002\210\001\001\022%\n\027act" +
+      "ive_view_impressions\030\272\001 \001(\003H\003\210\001\001\022\'\n\031acti" +
+      "ve_view_measurability\030\273\001 \001(\001H\004\210\001\001\0220\n\"act" +
+      "ive_view_measurable_cost_micros\030\274\001 \001(\003H\005" +
+      "\210\001\001\0220\n\"active_view_measurable_impression" +
+      "s\030\275\001 \001(\003H\006\210\001\001\022%\n\027active_view_viewability" +
+      "\030\276\001 \001(\001H\007\210\001\001\0224\n&all_conversions_from_int" +
+      "eractions_rate\030\277\001 \001(\001H\010\210\001\001\022#\n\025all_conver" +
+      "sions_value\030\300\001 \001(\001H\t\210\001\001\0226\n(all_conversio" +
+      "ns_value_by_conversion_date\030\360\001 \001(\001H\n\210\001\001\022" +
+      "-\n\037all_new_customer_lifetime_value\030\246\002 \001(" +
+      "\001H\013\210\001\001\022\035\n\017all_conversions\030\301\001 \001(\001H\014\210\001\001\0220\n" +
+      "\"all_conversions_by_conversion_date\030\361\001 \001" +
+      "(\001H\r\210\001\001\022,\n\036all_conversions_value_per_cos" +
+      "t\030\302\001 \001(\001H\016\210\001\001\0220\n\"all_conversions_from_cl" +
+      "ick_to_call\030\303\001 \001(\001H\017\210\001\001\022-\n\037all_conversio" +
+      "ns_from_directions\030\304\001 \001(\001H\020\210\001\001\022E\n7all_co" +
+      "nversions_from_interactions_value_per_in" +
+      "teraction\030\305\001 \001(\001H\021\210\001\001\022\'\n\031all_conversions" +
+      "_from_menu\030\306\001 \001(\001H\022\210\001\001\022(\n\032all_conversion" +
+      "s_from_order\030\307\001 \001(\001H\023\210\001\001\0223\n%all_conversi" +
+      "ons_from_other_engagement\030\310\001 \001(\001H\024\210\001\001\022.\n" +
+      " all_conversions_from_store_visit\030\311\001 \001(\001" +
+      "H\025\210\001\001\0220\n\"all_conversions_from_store_webs" +
+      "ite\030\312\001 \001(\001H\026\210\001\001\022G\n9auction_insight_searc" +
+      "h_absolute_top_impression_percentage\030\202\002 " +
+      "\001(\001H\027\210\001\001\0225\n\'auction_insight_search_impre" +
+      "ssion_share\030\203\002 \001(\001H\030\210\001\001\0225\n\'auction_insig" +
+      "ht_search_outranking_share\030\204\002 \001(\001H\031\210\001\001\0221" +
+      "\n#auction_insight_search_overlap_rate\030\205\002" +
+      " \001(\001H\032\210\001\001\0228\n*auction_insight_search_posi" +
+      "tion_above_rate\030\206\002 \001(\001H\033\210\001\001\022>\n0auction_i" +
+      "nsight_search_top_impression_percentage\030" +
+      "\207\002 \001(\001H\034\210\001\001\022\032\n\014average_cost\030\313\001 \001(\001H\035\210\001\001\022" +
+      "\031\n\013average_cpc\030\314\001 \001(\001H\036\210\001\001\022\031\n\013average_cp" +
+      "e\030\315\001 \001(\001H\037\210\001\001\022\031\n\013average_cpm\030\316\001 \001(\001H \210\001\001" +
+      "\022\"\n\024trueview_average_cpv\030\225\003 \001(\001H!\210\001\001\022 \n\022" +
+      "average_page_views\030\320\001 \001(\001H\"\210\001\001\022\"\n\024averag" +
+      "e_time_on_site\030\321\001 \001(\001H#\210\001\001\022\'\n\031benchmark_" +
+      "average_max_cpc\030\322\001 \001(\001H$\210\001\001\022.\n biddable_" +
+      "app_install_conversions\030\376\001 \001(\001H%\210\001\001\0223\n%b" +
+      "iddable_app_post_install_conversions\030\377\001 " +
+      "\001(\001H&\210\001\001\022:\n,biddable_cohort_app_post_ins" +
+      "tall_conversions\030\372\002 \001(\001H\'\210\001\001\022\033\n\rbenchmar" +
+      "k_ctr\030\323\001 \001(\001H(\210\001\001\022\031\n\013bounce_rate\030\324\001 \001(\001H" +
+      ")\210\001\001\022\024\n\006clicks\030\203\001 \001(\003H*\210\001\001\022\034\n\016control_cl" +
+      "icks\030\273\003 \001(\003H+\210\001\001\022\035\n\017combined_clicks\030\234\001 \001" +
+      "(\003H,\210\001\001\022\'\n\031combined_clicks_per_query\030\235\001 " +
+      "\001(\001H-\210\001\001\022\036\n\020combined_queries\030\236\001 \001(\003H.\210\001\001" +
+      "\0222\n$content_budget_lost_impression_share" +
+      "\030\237\001 \001(\001H/\210\001\001\022&\n\030content_impression_share" +
+      "\030\240\001 \001(\001H0\210\001\001\0228\n*conversion_last_received" +
+      "_request_date_time\030\241\001 \001(\tH1\210\001\001\022-\n\037conver" +
+      "sion_last_conversion_date\030\242\001 \001(\tH2\210\001\001\0220\n" +
+      "\"content_rank_lost_impression_share\030\243\001 \001" +
+      "(\001H3\210\001\001\0220\n\"conversions_from_interactions" +
+      "_rate\030\244\001 \001(\001H4\210\001\001\022\037\n\021conversions_value\030\245" +
+      "\001 \001(\001H5\210\001\001\0222\n$conversions_value_by_conve" +
+      "rsion_date\030\362\001 \001(\001H6\210\001\001\022)\n\033new_customer_l" +
+      "ifetime_value\030\245\002 \001(\001H7\210\001\001\022(\n\032conversions" +
+      "_value_per_cost\030\246\001 \001(\001H8\210\001\001\022A\n3conversio" +
+      "ns_from_interactions_value_per_interacti" +
+      "on\030\247\001 \001(\001H9\210\001\001\022\031\n\013conversions\030\250\001 \001(\001H:\210\001" +
+      "\001\022,\n\036conversions_by_conversion_date\030\363\001 \001" +
+      "(\001H;\210\001\001\022\031\n\013cost_micros\030\251\001 \001(\003H<\210\001\001\022&\n\030co" +
+      "st_per_all_conversions\030\252\001 \001(\001H=\210\001\001\022!\n\023co" +
+      "st_per_conversion\030\253\001 \001(\001H>\210\001\001\022:\n,cost_pe" +
+      "r_current_model_attributed_conversion\030\254\001" +
+      " \001(\001H?\210\001\001\022&\n\030cross_device_conversions\030\255\001" +
+      " \001(\001H@\210\001\001\0229\n+cross_device_conversions_by" +
+      "_conversion_date\030\364\002 \001(\001HA\210\001\001\022,\n\036cross_de" +
+      "vice_conversions_value\030\375\001 \001(\001HB\210\001\001\0223\n%cr" +
+      "oss_device_conversions_value_micros\030\270\002 \001" +
+      "(\003HC\210\001\001\022?\n1cross_device_conversions_valu" +
+      "e_by_conversion_date\030\365\002 \001(\001HD\210\001\001\022\021\n\003ctr\030" +
+      "\256\001 \001(\001HE\210\001\001\0222\n$current_model_attributed_" +
+      "conversions\030\257\001 \001(\001HF\210\001\001\022I\n;current_model" +
+      "_attributed_conversions_from_interaction" +
+      "s_rate\030\260\001 \001(\001HG\210\001\001\022Z\nLcurrent_model_attr" +
+      "ibuted_conversions_from_interactions_val" +
+      "ue_per_interaction\030\261\001 \001(\001HH\210\001\001\0228\n*curren" +
+      "t_model_attributed_conversions_value\030\262\001 " +
+      "\001(\001HI\210\001\001\022A\n3current_model_attributed_con" +
+      "versions_value_per_cost\030\263\001 \001(\001HJ\210\001\001\022\035\n\017e" +
+      "ngagement_rate\030\264\001 \001(\001HK\210\001\001\022\031\n\013engagement" +
+      "s\030\265\001 \001(\003HL\210\001\001\022-\n\037hotel_average_lead_valu" +
+      "e_micros\030\325\001 \001(\001HM\210\001\001\022*\n\034hotel_commission" +
+      "_rate_micros\030\200\002 \001(\003HN\210\001\001\022,\n\036hotel_expect" +
+      "ed_commission_cost\030\201\002 \001(\001HO\210\001\001\022/\n!hotel_" +
+      "price_difference_percentage\030\326\001 \001(\001HP\210\001\001\022" +
+      "(\n\032hotel_eligible_impressions\030\327\001 \001(\003HQ\210\001" +
+      "\001\022t\n!historical_creative_quality_score\030P" +
+      " \001(\0162I.google.ads.googleads.v26.enums.Qu" +
+      "alityScoreBucketEnum.QualityScoreBucket\022" +
+      "x\n%historical_landing_page_quality_score" +
+      "\030Q \001(\0162I.google.ads.googleads.v26.enums." +
+      "QualityScoreBucketEnum.QualityScoreBucke" +
+      "t\022&\n\030historical_quality_score\030\330\001 \001(\003HR\210\001" +
+      "\001\022r\n\037historical_search_predicted_ctr\030S \001" +
+      "(\0162I.google.ads.googleads.v26.enums.Qual" +
+      "ityScoreBucketEnum.QualityScoreBucket\022\034\n" +
+      "\016gmail_forwards\030\331\001 \001(\003HS\210\001\001\022\031\n\013gmail_sav" +
+      "es\030\332\001 \001(\003HT\210\001\001\022$\n\026gmail_secondary_clicks" +
+      "\030\333\001 \001(\003HU\210\001\001\022*\n\034impressions_from_store_r" +
+      "each\030\334\001 \001(\003HV\210\001\001\022\031\n\013impressions\030\335\001 \001(\003HW" +
+      "\210\001\001\022\036\n\020interaction_rate\030\336\001 \001(\001HX\210\001\001\022\032\n\014i" +
+      "nteractions\030\337\001 \001(\003HY\210\001\001\022n\n\027interaction_e" +
+      "vent_types\030d \003(\0162M.google.ads.googleads." +
+      "v26.enums.InteractionEventTypeEnum.Inter" +
+      "actionEventType\022 \n\022invalid_click_rate\030\340\001" +
+      " \001(\001HZ\210\001\001\022\034\n\016invalid_clicks\030\341\001 \001(\003H[\210\001\001\022" +
+      "(\n\032general_invalid_click_rate\030\362\002 \001(\001H\\\210\001" +
+      "\001\022$\n\026general_invalid_clicks\030\363\002 \001(\003H]\210\001\001\022" +
+      "\033\n\rmessage_chats\030\342\001 \001(\003H^\210\001\001\022!\n\023message_" +
+      "impressions\030\343\001 \001(\003H_\210\001\001\022\037\n\021message_chat_" +
+      "rate\030\344\001 \001(\001H`\210\001\001\022/\n!mobile_friendly_clic" +
+      "ks_percentage\030\345\001 \001(\001Ha\210\001\001\022\'\n\031optimizatio" +
+      "n_score_uplift\030\367\001 \001(\001Hb\210\001\001\022$\n\026optimizati" +
+      "on_score_url\030\370\001 \001(\tHc\210\001\001\022\034\n\016organic_clic" +
+      "ks\030\346\001 \001(\003Hd\210\001\001\022&\n\030organic_clicks_per_que" +
+      "ry\030\347\001 \001(\001He\210\001\001\022!\n\023organic_impressions\030\350\001" +
+      " \001(\003Hf\210\001\001\022+\n\035organic_impressions_per_que" +
+      "ry\030\351\001 \001(\001Hg\210\001\001\022\035\n\017organic_queries\030\352\001 \001(\003" +
+      "Hh\210\001\001\022\"\n\024percent_new_visitors\030\353\001 \001(\001Hi\210\001" +
+      "\001\022\031\n\013phone_calls\030\354\001 \001(\003Hj\210\001\001\022\037\n\021phone_im" +
+      "pressions\030\355\001 \001(\003Hk\210\001\001\022 \n\022phone_through_r" +
+      "ate\030\356\001 \001(\001Hl\210\001\001\022\032\n\014relative_ctr\030\357\001 \001(\001Hm" +
+      "\210\001\001\0222\n$search_absolute_top_impression_sh" +
+      "are\030\210\001 \001(\001Hn\210\001\001\022>\n0search_budget_lost_ab" +
+      "solute_top_impression_share\030\211\001 \001(\001Ho\210\001\001\022" +
+      "1\n#search_budget_lost_impression_share\030\212" +
+      "\001 \001(\001Hp\210\001\001\0225\n\'search_budget_lost_top_imp" +
+      "ression_share\030\213\001 \001(\001Hq\210\001\001\022 \n\022search_clic" +
+      "k_share\030\214\001 \001(\001Hr\210\001\001\0221\n#search_exact_matc" +
+      "h_impression_share\030\215\001 \001(\001Hs\210\001\001\022%\n\027search" +
+      "_impression_share\030\216\001 \001(\001Ht\210\001\001\022<\n.search_" +
+      "rank_lost_absolute_top_impression_share\030" +
+      "\217\001 \001(\001Hu\210\001\001\022/\n!search_rank_lost_impressi" +
+      "on_share\030\220\001 \001(\001Hv\210\001\001\0223\n%search_rank_lost" +
+      "_top_impression_share\030\221\001 \001(\001Hw\210\001\001\022)\n\033sea" +
+      "rch_top_impression_share\030\222\001 \001(\001Hx\210\001\001\022O\n\r" +
+      "search_volume\030\247\002 \001(\01322.google.ads.google" +
+      "ads.v26.common.SearchVolumeRangeHy\210\001\001\022\031\n" +
+      "\013speed_score\030\223\001 \001(\003Hz\210\001\001\022\'\n\031average_targ" +
+      "et_cpa_micros\030\242\002 \001(\003H{\210\001\001\022!\n\023average_tar" +
+      "get_roas\030\372\001 \001(\001H|\210\001\001\022\'\n\031top_impression_p" +
+      "ercentage\030\224\001 \001(\001H}\210\001\001\022>\n0valid_accelerat" +
+      "ed_mobile_pages_clicks_percentage\030\225\001 \001(\001" +
+      "H~\210\001\001\022\'\n\031value_per_all_conversions\030\226\001 \001(" +
+      "\001H\177\210\001\001\022;\n,value_per_all_conversions_by_c" +
+      "onversion_date\030\364\001 \001(\001H\200\001\210\001\001\022#\n\024value_per" +
+      "_conversion\030\227\001 \001(\001H\201\001\210\001\001\0227\n(value_per_co" +
+      "nversions_by_conversion_date\030\365\001 \001(\001H\202\001\210\001" +
+      "\001\022<\n-value_per_current_model_attributed_" +
+      "conversion\030\230\001 \001(\001H\203\001\210\001\001\022\'\n\030video_quartil" +
+      "e_p100_rate\030\204\001 \001(\001H\204\001\210\001\001\022&\n\027video_quarti" +
+      "le_p25_rate\030\205\001 \001(\001H\205\001\210\001\001\022&\n\027video_quarti" +
+      "le_p50_rate\030\206\001 \001(\001H\206\001\210\001\001\022&\n\027video_quarti" +
+      "le_p75_rate\030\207\001 \001(\001H\207\001\210\001\001\022\'\n\030video_truevi" +
+      "ew_view_rate\030\226\003 \001(\001H\210\001\210\001\001\022#\n\024video_truev" +
+      "iew_views\030\227\003 \001(\003H\211\001\210\001\001\022\'\n\030view_through_c" +
+      "onversions\030\233\001 \001(\003H\212\001\210\001\001\022\037\n\026sk_ad_network" +
+      "_installs\030\366\001 \001(\003\022(\n\037sk_ad_network_total_" +
+      "conversions\030\244\002 \001(\003\022#\n\032publisher_purchase" +
+      "d_clicks\030\210\002 \001(\003\022!\n\030publisher_organic_cli" +
+      "cks\030\211\002 \001(\003\022!\n\030publisher_unknown_clicks\030\212" +
+      "\002 \001(\003\022@\n1all_conversions_from_location_a" +
+      "sset_click_to_call\030\213\002 \001(\001H\213\001\210\001\001\022=\n.all_c" +
+      "onversions_from_location_asset_direction" +
+      "s\030\214\002 \001(\001H\214\001\210\001\001\0227\n(all_conversions_from_l" +
+      "ocation_asset_menu\030\215\002 \001(\001H\215\001\210\001\001\0228\n)all_c" +
+      "onversions_from_location_asset_order\030\216\002 " +
+      "\001(\001H\216\001\210\001\001\022C\n4all_conversions_from_locati" +
+      "on_asset_other_engagement\030\217\002 \001(\001H\217\001\210\001\001\022?" +
+      "\n0all_conversions_from_location_asset_st" +
+      "ore_visits\030\220\002 \001(\001H\220\001\210\001\001\022:\n+all_conversio" +
+      "ns_from_location_asset_website\030\221\002 \001(\001H\221\001" +
+      "\210\001\001\022C\n4eligible_impressions_from_locatio" +
+      "n_asset_store_reach\030\222\002 \001(\003H\222\001\210\001\001\022I\n:view" +
+      "_through_conversions_from_location_asset" +
+      "_click_to_call\030\223\002 \001(\001H\223\001\210\001\001\022F\n7view_thro" +
+      "ugh_conversions_from_location_asset_dire" +
+      "ctions\030\224\002 \001(\001H\224\001\210\001\001\022@\n1view_through_conv" +
+      "ersions_from_location_asset_menu\030\225\002 \001(\001H" +
+      "\225\001\210\001\001\022A\n2view_through_conversions_from_l" +
+      "ocation_asset_order\030\226\002 \001(\001H\226\001\210\001\001\022L\n=view" +
+      "_through_conversions_from_location_asset" +
+      "_other_engagement\030\227\002 \001(\001H\227\001\210\001\001\022H\n9view_t" +
+      "hrough_conversions_from_location_asset_s" +
+      "tore_visits\030\230\002 \001(\001H\230\001\210\001\001\022C\n4view_through" +
+      "_conversions_from_location_asset_website" +
+      "\030\231\002 \001(\001H\231\001\210\001\001\022\025\n\006orders\030\250\002 \001(\001H\232\001\210\001\001\022)\n\032" +
+      "average_order_value_micros\030\251\002 \001(\003H\233\001\210\001\001\022" +
+      " \n\021average_cart_size\030\252\002 \001(\001H\234\001\210\001\001\022(\n\031cos" +
+      "t_of_goods_sold_micros\030\253\002 \001(\003H\235\001\210\001\001\022\"\n\023g" +
+      "ross_profit_micros\030\254\002 \001(\003H\236\001\210\001\001\022\"\n\023gross" +
+      "_profit_margin\030\255\002 \001(\001H\237\001\210\001\001\022\035\n\016revenue_m" +
+      "icros\030\256\002 \001(\003H\240\001\210\001\001\022\031\n\nunits_sold\030\257\002 \001(\001H" +
+      "\241\001\210\001\001\0223\n$cross_sell_cost_of_goods_sold_m" +
+      "icros\030\260\002 \001(\003H\242\001\210\001\001\022-\n\036cross_sell_gross_p" +
+      "rofit_micros\030\261\002 \001(\003H\243\001\210\001\001\022(\n\031cross_sell_" +
+      "revenue_micros\030\262\002 \001(\003H\244\001\210\001\001\022$\n\025cross_sel" +
+      "l_units_sold\030\263\002 \001(\001H\245\001\210\001\001\022-\n\036lead_cost_o" +
+      "f_goods_sold_micros\030\264\002 \001(\003H\246\001\210\001\001\022\'\n\030lead" +
+      "_gross_profit_micros\030\265\002 \001(\003H\247\001\210\001\001\022\"\n\023lea" +
+      "d_revenue_micros\030\266\002 \001(\003H\250\001\210\001\001\022\036\n\017lead_un" +
+      "its_sold\030\267\002 \001(\001H\251\001\210\001\001\022\033\n\014unique_users\030\277\002" +
+      " \001(\003H\252\001\210\001\001\0224\n%average_impression_frequen" +
+      "cy_per_user\030\300\002 \001(\001H\253\001\210\001\001\022$\n\025linked_entit" +
+      "ies_count\030\325\002 \001(\003H\254\001\210\001\001\022\037\n\026linked_sample_" +
+      "entities\030\326\002 \003(\t\022\'\n\030asset_pinned_total_co" +
+      "unt\030\334\002 \001(\003H\255\001\210\001\001\022:\n+asset_pinned_as_head" +
+      "line_position_one_count\030\335\002 \001(\003H\256\001\210\001\001\022:\n+" +
+      "asset_pinned_as_headline_position_two_co" +
+      "unt\030\336\002 \001(\003H\257\001\210\001\001\022<\n-asset_pinned_as_head" +
+      "line_position_three_count\030\337\002 \001(\003H\260\001\210\001\001\022=" +
+      "\n.asset_pinned_as_description_position_o" +
+      "ne_count\030\340\002 \001(\003H\261\001\210\001\001\022=\n.asset_pinned_as" +
+      "_description_position_two_count\030\341\002 \001(\003H\262" +
+      "\001\210\001\001\022C\n4store_visits_last_click_model_at" +
+      "tributed_conversions\030\355\002 \001(\001H\263\001\210\001\001\022+\n\034res" +
+      "ults_conversions_purchase\030\356\002 \001(\001H\264\001\210\001\001\022/" +
+      "\n video_trueview_view_rate_in_feed\030\230\003 \001(" +
+      "\001H\265\001\210\001\001\0221\n\"video_trueview_view_rate_in_s" +
+      "tream\030\231\003 \001(\001H\266\001\210\001\001\022.\n\037video_trueview_vie" +
+      "w_rate_shorts\030\232\003 \001(\001H\267\001\210\001\001\022#\n\024coviewed_i" +
+      "mpressions\030\374\002 \001(\003H\270\001\210\001\001\022\"\n\023primary_impre" +
+      "ssions\030\375\002 \001(\003H\271\001\210\001\001\022E\n6platform_comparab" +
+      "le_conversions_from_interactions_rate\030\376\002" +
+      " \001(\001H\272\001\210\001\001\022.\n\037platform_comparable_conver" +
+      "sions\030\377\002 \001(\001H\273\001\210\001\001\0224\n%platform_comparabl" +
+      "e_conversions_value\030\200\003 \001(\001H\274\001\210\001\001\022=\n.plat" +
+      "form_comparable_conversions_value_per_co" +
+      "st\030\201\003 \001(\001H\275\001\210\001\001\022A\n2platform_comparable_c" +
+      "onversions_by_conversion_date\030\202\003 \001(\001H\276\001\210" +
+      "\001\001\022G\n8platform_comparable_conversions_va" +
+      "lue_by_conversion_date\030\203\003 \001(\001H\277\001\210\001\001\022V\nGp" +
+      "latform_comparable_conversions_from_inte" +
+      "ractions_value_per_interaction\030\204\003 \001(\001H\300\001" +
+      "\210\001\001\0226\n\'cost_per_platform_comparable_conv" +
+      "ersion\030\205\003 \001(\001H\301\001\210\001\001\0227\n(value_per_platfor" +
+      "m_comparable_conversion\030\206\003 \001(\001H\302\001\210\001\001\022K\n<" +
+      "value_per_platform_comparable_conversion" +
+      "s_by_conversion_date\030\207\003 \001(\001H\303\001\210\001\001\022I\n:cos" +
+      "t_converted_currency_per_platform_compar" +
+      "able_conversion\030\210\003 \001(\001H\304\001\210\001\001\022$\n\025unique_u" +
+      "sers_two_plus\030\211\003 \001(\003H\305\001\210\001\001\022&\n\027unique_use" +
+      "rs_three_plus\030\212\003 \001(\003H\306\001\210\001\001\022%\n\026unique_use" +
+      "rs_four_plus\030\213\003 \001(\003H\307\001\210\001\001\022%\n\026unique_user" +
+      "s_five_plus\030\214\003 \001(\003H\310\001\210\001\001\022$\n\025unique_users" +
+      "_six_plus\030\254\004 \001(\003H\311\001\210\001\001\022&\n\027unique_users_s" +
+      "even_plus\030\255\004 \001(\003H\312\001\210\001\001\022&\n\027unique_users_e" +
+      "ight_plus\030\256\004 \001(\003H\313\001\210\001\001\022%\n\026unique_users_n" +
+      "ine_plus\030\257\004 \001(\003H\314\001\210\001\001\022$\n\025unique_users_te" +
+      "n_plus\030\215\003 \001(\003H\315\001\210\001\001\022\037\n\020value_adjustment\030" +
+      "\216\003 \001(\001H\316\001\210\001\001\022#\n\024all_value_adjustment\030\217\003 " +
+      "\001(\001H\317\001\210\001\001\022+\n\034clicks_unique_query_cluster" +
+      "s\030\220\003 \001(\003H\320\001\210\001\001\0220\n!conversions_unique_que" +
+      "ry_clusters\030\221\003 \001(\003H\321\001\210\001\001\0220\n!impressions_" +
+      "unique_query_clusters\030\222\003 \001(\003H\322\001\210\001\001\022/\n vi" +
+      "deo_watch_time_duration_millis\030\223\003 \001(\003H\323\001" +
+      "\210\001\001\0227\n(average_video_watch_time_duration" +
+      "_millis\030\224\003 \001(\003H\324\001\210\001\001\022\022\n\003svr\030\233\003 \001(\003H\325\001\210\001\001" +
+      "\022<\n-active_view_audibility_measurable_im" +
+      "pressions\030\234\003 \001(\003H\326\001\210\001\001\022A\n2active_view_au" +
+      "dibility_measurable_impressions_rate\030\235\003 " +
+      "\001(\001H\327\001\210\001\001\022I\n:active_view_audibility_inva" +
+      "lid_measurable_impressions_rate\030\236\003 \001(\001H\330" +
+      "\001\210\001\001\022N\n?active_view_audibility_invalid_g" +
+      "ivt_measurable_impressions_rate\030\237\003 \001(\001H\331" +
+      "\001\210\001\001\022.\n\037active_view_audible_impressions\030" +
+      "\240\003 \001(\003H\332\001\210\001\001\0223\n$active_view_audible_impr" +
+      "essions_rate\030\241\003 \001(\001H\333\001\210\001\001\022:\n+active_view" +
+      "_audible_two_seconds_impressions\030\242\003 \001(\003H" +
+      "\334\001\210\001\001\022?\n0active_view_audible_two_seconds" +
+      "_impressions_rate\030\243\003 \001(\001H\335\001\210\001\001\022=\n.active" +
+      "_view_audible_thirty_seconds_impressions" +
+      "\030\244\003 \001(\003H\336\001\210\001\001\022B\n3active_view_audible_thi" +
+      "rty_seconds_impressions_rate\030\245\003 \001(\001H\337\001\210\001" +
+      "\001\0224\n%active_view_audible_quartile_p25_ra" +
+      "te\030\246\003 \001(\001H\340\001\210\001\001\0224\n%active_view_audible_q" +
+      "uartile_p50_rate\030\247\003 \001(\001H\341\001\210\001\001\0224\n%active_" +
+      "view_audible_quartile_p75_rate\030\250\003 \001(\001H\342\001" +
+      "\210\001\001\0225\n&active_view_audible_quartile_p100" +
+      "_rate\030\251\003 \001(\001H\343\001\210\001\001\022G\n8biddable_indirect_" +
+      "install_first_in_app_conversion_micros\030\252" +
+      "\003 \001(\003H\344\001\210\001\001\022$\n\025all_average_cart_size\030\253\003 " +
+      "\001(\001H\345\001\210\001\001\022-\n\036all_average_order_value_mic" +
+      "ros\030\254\003 \001(\003H\346\001\210\001\001\022,\n\035all_cost_of_goods_so" +
+      "ld_micros\030\255\003 \001(\003H\347\001\210\001\001\0227\n(all_cross_sell" +
+      "_cost_of_goods_sold_micros\030\256\003 \001(\003H\350\001\210\001\001\022" +
+      "1\n\"all_cross_sell_gross_profit_micros\030\257\003" +
+      " \001(\003H\351\001\210\001\001\022,\n\035all_cross_sell_revenue_mic" +
+      "ros\030\260\003 \001(\003H\352\001\210\001\001\022(\n\031all_cross_sell_units" +
+      "_sold\030\261\003 \001(\001H\353\001\210\001\001\022&\n\027all_gross_profit_m" +
+      "argin\030\262\003 \001(\001H\354\001\210\001\001\022&\n\027all_gross_profit_m" +
+      "icros\030\263\003 \001(\003H\355\001\210\001\001\0221\n\"all_lead_cost_of_g" +
+      "oods_sold_micros\030\264\003 \001(\003H\356\001\210\001\001\022+\n\034all_lea" +
+      "d_gross_profit_micros\030\265\003 \001(\003H\357\001\210\001\001\022&\n\027al" +
+      "l_lead_revenue_micros\030\266\003 \001(\003H\360\001\210\001\001\022\"\n\023al" +
+      "l_lead_units_sold\030\267\003 \001(\001H\361\001\210\001\001\022\031\n\nall_or" +
+      "ders\030\270\003 \001(\001H\362\001\210\001\001\022!\n\022all_revenue_micros\030" +
+      "\271\003 \001(\003H\363\001\210\001\001\022\035\n\016all_units_sold\030\272\003 \001(\001H\364\001" +
+      "\210\001\001\022*\n\033control_cost_per_conversion\030\276\003 \001(" +
+      "\001H\365\001\210\001\001\0222\n#cost_per_conversion_margin_of" +
+      "_error\030\277\003 \001(\001H\366\001\210\001\001\022*\n\033cost_per_conversi" +
+      "on_p_value\030\300\003 \001(\001H\367\001\210\001\001\0228\n)cost_per_conv" +
+      "ersion_change_point_estimate\030\301\003 \001(\001H\370\001\210\001" +
+      "\001\022\"\n\023control_conversions\030\302\003 \001(\001H\371\001\210\001\001\022:\n" +
+      "+conversions_absolute_change_margin_of_e" +
+      "rror\030\303\003 \001(\001H\372\001\210\001\001\0222\n#conversions_absolut" +
+      "e_change_p_value\030\304\003 \001(\001H\373\001\210\001\001\0229\n*convers" +
+      "ions_absolute_change_point_estimate\030\305\003 \001" +
+      "(\001H\374\001\210\001\001\0220\n!control_conversion_value_per" +
+      "_cost\030\306\003 \001(\001H\375\001\210\001\001\0228\n)conversion_value_p" +
+      "er_cost_margin_of_error\030\307\003 \001(\001H\376\001\210\001\001\0220\n!" +
+      "conversion_value_per_cost_p_value\030\310\003 \001(\001" +
+      "H\377\001\210\001\001\022>\n/conversion_value_per_cost_chan" +
+      "ge_point_estimate\030\311\003 \001(\001H\200\002\210\001\001\022\"\n\023contro" +
+      "l_cost_micros\030\312\003 \001(\003H\201\002\210\001\001\022*\n\033cost_micro" +
+      "s_margin_of_error\030\313\003 \001(\001H\202\002\210\001\001\022\"\n\023cost_m" +
+      "icros_p_value\030\314\003 \001(\001H\203\002\210\001\001\0220\n!cost_micro" +
+      "s_change_point_estimate\030\315\003 \001(\001H\204\002\210\001\001\022\"\n\023" +
+      "control_impressions\030\316\003 \001(\003H\205\002\210\001\001\022*\n\033impr" +
+      "essions_margin_of_error\030\317\003 \001(\001H\206\002\210\001\001\022\"\n\023" +
+      "impressions_p_value\030\320\003 \001(\001H\207\002\210\001\001\022)\n\032impr" +
+      "essions_point_estimate\030\321\003 \001(\001H\210\002\210\001\001\022%\n\026c" +
+      "licks_margin_of_error\030\322\003 \001(\001H\211\002\210\001\001\022\035\n\016cl" +
+      "icks_p_value\030\323\003 \001(\001H\212\002\210\001\001\022$\n\025clicks_poin" +
+      "t_estimate\030\324\003 \001(\001H\213\002\210\001\001\022\'\n\030control_conve" +
+      "rsion_value\030\325\003 \001(\001H\214\002\210\001\001\022/\n conversion_v" +
+      "alue_margin_of_error\030\326\003 \001(\001H\215\002\210\001\001\022\'\n\030con" +
+      "version_value_p_value\030\327\003 \001(\001H\216\002\210\001\001\0225\n&co" +
+      "nversion_value_change_point_estimate\030\330\003 " +
+      "\001(\001H\217\002\210\001\001\022&\n\027incremental_conversions\030\331\003 " +
+      "\001(\001H\220\002\210\001\001\0223\n$incremental_conversions_win" +
+      "ner_score\030\331\004 \001(\001H\221\002\210\001\001\022+\n\034incremental_co" +
+      "nversion_value\030\332\003 \001(\001H\222\002\210\001\001\0228\n)increment" +
+      "al_conversion_value_winner_score\030\332\004 \001(\001H" +
+      "\223\002\210\001\001\0223\n$conversion_lift_baseline_conver" +
+      "sions\030\333\003 \001(\001H\224\002\210\001\001\0228\n)conversion_lift_ba" +
+      "seline_conversion_value\030\334\003 \001(\001H\225\002\210\001\001\0222\n#" +
+      "conversion_lift_exposed_conversions\030\335\003 \001" +
+      "(\001H\226\002\210\001\001\0227\n(conversion_lift_exposed_conv" +
+      "ersion_value\030\336\003 \001(\001H\227\002\210\001\001\022.\n\037cost_per_in" +
+      "cremental_conversion\030\337\003 \001(\001H\230\002\210\001\001\022;\n,cos" +
+      "t_per_incremental_conversion_winner_scor" +
+      "e\030\333\004 \001(\001H\231\002\210\001\001\022>\n/cost_per_incremental_c" +
+      "onversion_p90_lower_bound\030\340\003 \001(\001H\232\002\210\001\001\022>" +
+      "\n/cost_per_incremental_conversion_p90_up" +
+      "per_bound\030\341\003 \001(\001H\233\002\210\001\001\0226\n\'incremental_co" +
+      "nversions_p90_lower_bound\030\342\003 \001(\001H\234\002\210\001\001\0226" +
+      "\n\'incremental_conversions_p90_upper_boun" +
+      "d\030\343\003 \001(\001H\235\002\210\001\001\022.\n\037incremental_conversion" +
+      "s_p_value\030\344\003 \001(\001H\236\002\210\001\001\022;\n,incremental_co" +
+      "nversion_value_p90_lower_bound\030\345\003 \001(\001H\237\002" +
+      "\210\001\001\022;\n,incremental_conversion_value_p90_" +
+      "upper_bound\030\346\003 \001(\001H\240\002\210\001\001\0223\n$incremental_" +
+      "conversion_value_p_value\030\347\003 \001(\001H\241\002\210\001\001\0224\n" +
+      "%incremental_conversion_value_per_cost\030\350" +
+      "\003 \001(\001H\242\002\210\001\001\022A\n2incremental_conversion_va" +
+      "lue_per_cost_winner_score\030\334\004 \001(\001H\243\002\210\001\001\022D" +
+      "\n5incremental_conversion_value_per_cost_" +
+      "p90_lower_bound\030\351\003 \001(\001H\244\002\210\001\001\022D\n5incremen" +
+      "tal_conversion_value_per_cost_p90_upper_" +
+      "bound\030\352\003 \001(\001H\245\002\210\001\001\022\'\n\030relative_conversio" +
+      "n_lift\030\353\003 \001(\001H\246\002\210\001\001\0227\n(relative_conversi" +
+      "on_lift_p90_lower_bound\030\354\003 \001(\001H\247\002\210\001\001\0227\n(" +
+      "relative_conversion_lift_p90_upper_bound" +
+      "\030\355\003 \001(\001H\250\002\210\001\001\022-\n\036relative_conversion_val" +
+      "ue_lift\030\356\003 \001(\001H\251\002\210\001\001\022=\n.relative_convers" +
+      "ion_value_lift_p90_lower_bound\030\357\003 \001(\001H\252\002" +
+      "\210\001\001\022=\n.relative_conversion_value_lift_p9" +
+      "0_upper_bound\030\360\003 \001(\001H\253\002\210\001\001\022\"\n\023absolute_b" +
+      "rand_lift\030\361\003 \001(\001H\254\002\210\001\001\0222\n#absolute_brand" +
+      "_lift_p90_lower_bound\030\362\003 \001(\001H\255\002\210\001\001\0222\n#ab" +
+      "solute_brand_lift_p90_upper_bound\030\363\003 \001(\001" +
+      "H\256\002\210\001\001\022*\n\033absolute_brand_lift_p_value\030\364\003" +
+      " \001(\001H\257\002\210\001\001\0229\n*brand_lift_baseline_positi" +
+      "ve_response_rate\030\365\003 \001(\001H\260\002\210\001\001\022I\n:brand_l" +
+      "ift_baseline_positive_response_rate_p90_" +
+      "lower_bound\030\366\003 \001(\001H\261\002\210\001\001\022I\n:brand_lift_b" +
+      "aseline_positive_response_rate_p90_upper" +
+      "_bound\030\367\003 \001(\001H\262\002\210\001\001\022G\n8brand_lift_expose" +
+      "d_positive_responder_fractional_cookies\030" +
+      "\370\003 \001(\001H\263\002\210\001\001\022W\nHbrand_lift_exposed_posit" +
+      "ive_responder_fractional_cookies_p90_low" +
+      "er_bound\030\371\003 \001(\001H\264\002\210\001\001\022W\nHbrand_lift_expo" +
+      "sed_positive_responder_fractional_cookie" +
+      "s_p90_upper_bound\030\372\003 \001(\001H\265\002\210\001\001\0228\n)brand_",
+      "lift_exposed_positive_response_rate\030\373\003 \001" +
+      "(\001H\266\002\210\001\001\022H\n9brand_lift_exposed_positive_" +
+      "response_rate_p90_lower_bound\030\374\003 \001(\001H\267\002\210" +
+      "\001\001\022H\n9brand_lift_exposed_positive_respon" +
+      "se_rate_p90_upper_bound\030\375\003 \001(\001H\270\002\210\001\001\022+\n\034" +
+      "brand_lift_responses_exposed\030\376\003 \001(\001H\271\002\210\001" +
+      "\001\022.\n\037brand_lift_responses_suppressed\030\377\003 " +
+      "\001(\001H\272\002\210\001\001\022J\n;brand_lift_suppressed_posit" +
+      "ive_responder_fractional_cookies\030\200\004 \001(\001H" +
+      "\273\002\210\001\001\022Z\nKbrand_lift_suppressed_positive_" +
+      "responder_fractional_cookies_p90_lower_b" +
+      "ound\030\201\004 \001(\001H\274\002\210\001\001\022Z\nKbrand_lift_suppress" +
+      "ed_positive_responder_fractional_cookies" +
+      "_p90_upper_bound\030\202\004 \001(\001H\275\002\210\001\001\022)\n\032brand_l" +
+      "ift_total_responses\030\203\004 \001(\001H\276\002\210\001\001\022%\n\026cost" +
+      "_per_lifted_cookie\030\204\004 \001(\001H\277\002\210\001\001\0225\n&cost_" +
+      "per_lifted_cookie_p90_lower_bound\030\205\004 \001(\001" +
+      "H\300\002\210\001\001\0225\n&cost_per_lifted_cookie_p90_upp" +
+      "er_bound\030\206\004 \001(\001H\301\002\210\001\001\022(\n\031fractional_lift" +
+      "ed_cookies\030\207\004 \001(\001H\302\002\210\001\001\0228\n)fractional_li" +
+      "fted_cookies_p90_lower_bound\030\210\004 \001(\001H\303\002\210\001" +
+      "\001\0228\n)fractional_lifted_cookies_p90_upper" +
+      "_bound\030\211\004 \001(\001H\304\002\210\001\001\022\"\n\023headroom_brand_li" +
+      "ft\030\212\004 \001(\001H\305\002\210\001\001\0222\n#headroom_brand_lift_p" +
+      "90_lower_bound\030\213\004 \001(\001H\306\002\210\001\001\0222\n#headroom_" +
+      "brand_lift_p90_upper_bound\030\214\004 \001(\001H\307\002\210\001\001\022" +
+      "\"\n\023relative_brand_lift\030\215\004 \001(\001H\310\002\210\001\001\0222\n#r" +
+      "elative_brand_lift_p90_lower_bound\030\216\004 \001(" +
+      "\001H\311\002\210\001\001\0222\n#relative_brand_lift_p90_upper" +
+      "_bound\030\217\004 \001(\001H\312\002\210\001\001\022\037\n\020youtube_comments\030" +
+      "\220\004 \001(\003H\313\002\210\001\001\022\034\n\ryoutube_likes\030\221\004 \001(\003H\314\002\210" +
+      "\001\001\022\035\n\016youtube_shares\030\222\004 \001(\003H\315\002\210\001\001\022(\n\031ori" +
+      "ginal_conversion_value\030\223\004 \001(\001H\316\002\210\001\001\0221\n\"v" +
+      "ertical_ads_potential_impressions\030\224\004 \001(\003" +
+      "H\317\002\210\001\001\0228\n)vertical_ads_average_booking_v" +
+      "alue_micros\030\225\004 \001(\003H\320\002\210\001\001\0227\n(vertical_ads" +
+      "_price_difference_percentage\030\226\004 \001(\001H\321\002\210\001" +
+      "\001\022#\n\024relative_search_lift\030\227\004 \001(\001H\322\002\210\001\001\0223" +
+      "\n$relative_search_lift_p90_lower_bound\030\230" +
+      "\004 \001(\001H\323\002\210\001\001\0223\n$relative_search_lift_p90_" +
+      "upper_bound\030\231\004 \001(\001H\324\002\210\001\001\022+\n\034incremental_" +
+      "searches_p_value\030\232\004 \001(\001H\325\002\210\001\001\022&\n\027search_" +
+      "lift_cost_micros\030\233\004 \001(\003H\326\002\210\001\001\022&\n\027search_" +
+      "lift_impressions\030\234\004 \001(\003H\327\002\210\001\001\022.\n\037normali" +
+      "zed_incremental_searches\030\235\004 \001(\001H\330\002\210\001\001\022>\n" +
+      "/normalized_incremental_searches_p90_low" +
+      "er_bound\030\236\004 \001(\001H\331\002\210\001\001\022>\n/normalized_incr" +
+      "emental_searches_p90_upper_bound\030\237\004 \001(\001H" +
+      "\332\002\210\001\001\0227\n(normalized_incremental_searches" +
+      "_per_cost\030\240\004 \001(\001H\333\002\210\001\001\022G\n8normalized_inc" +
+      "remental_searches_per_cost_p90_lower_bou" +
+      "nd\030\241\004 \001(\001H\334\002\210\001\001\022G\n8normalized_incrementa" +
+      "l_searches_per_cost_p90_upper_bound\030\242\004 \001" +
+      "(\001H\335\002\210\001\001\022=\n.normalized_incremental_searc" +
+      "hes_per_impression\030\243\004 \001(\001H\336\002\210\001\001\022M\n>norma" +
+      "lized_incremental_searches_per_impressio" +
+      "n_p90_lower_bound\030\244\004 \001(\001H\337\002\210\001\001\022M\n>normal" +
+      "ized_incremental_searches_per_impression" +
+      "_p90_upper_bound\030\245\004 \001(\001H\340\002\210\001\001\022R\n\021unique_" +
+      "users_info\030\246\004 \001(\01320.google.ads.googleads" +
+      ".v26.common.ReachMetricInfoH\341\002\210\001\001\022[\n\032uni" +
+      "que_users_two_plus_info\030\247\004 \001(\01320.google." +
+      "ads.googleads.v26.common.ReachMetricInfo" +
+      "H\342\002\210\001\001\022]\n\034unique_users_three_plus_info\030\250" +
+      "\004 \001(\01320.google.ads.googleads.v26.common." +
+      "ReachMetricInfoH\343\002\210\001\001\022\\\n\033unique_users_fo" +
+      "ur_plus_info\030\251\004 \001(\01320.google.ads.googlea" +
+      "ds.v26.common.ReachMetricInfoH\344\002\210\001\001\022\\\n\033u" +
+      "nique_users_five_plus_info\030\252\004 \001(\01320.goog" +
+      "le.ads.googleads.v26.common.ReachMetricI" +
+      "nfoH\345\002\210\001\001\022[\n\032unique_users_six_plus_info\030" +
+      "\260\004 \001(\01320.google.ads.googleads.v26.common" +
+      ".ReachMetricInfoH\346\002\210\001\001\022]\n\034unique_users_s" +
+      "even_plus_info\030\261\004 \001(\01320.google.ads.googl" +
+      "eads.v26.common.ReachMetricInfoH\347\002\210\001\001\022]\n" +
+      "\034unique_users_eight_plus_info\030\262\004 \001(\01320.g" +
+      "oogle.ads.googleads.v26.common.ReachMetr" +
+      "icInfoH\350\002\210\001\001\022\\\n\033unique_users_nine_plus_i" +
+      "nfo\030\263\004 \001(\01320.google.ads.googleads.v26.co" +
+      "mmon.ReachMetricInfoH\351\002\210\001\001\022[\n\032unique_use" +
+      "rs_ten_plus_info\030\253\004 \001(\01320.google.ads.goo" +
+      "gleads.v26.common.ReachMetricInfoH\352\002\210\001\001\022" +
+      "(\n\031partner_match_impressions\030\267\004 \001(\003H\353\002\210\001" +
+      "\001\022(\n\031partner_match_cost_micros\030\270\004 \001(\003H\354\002" +
+      "\210\001\001\022Y\n\023search_lift_outcome\030\271\004 \001(\0162;.goog" +
+      "le.ads.googleads.v26.enums.LiftOutcomeEn" +
+      "um.LiftOutcome\022]\n\027conversion_lift_outcom" +
+      "e\030\272\004 \001(\0162;.google.ads.googleads.v26.enum" +
+      "s.LiftOutcomeEnum.LiftOutcome\022X\n\022brand_l" +
+      "ift_outcome\030\273\004 \001(\0162;.google.ads.googlead" +
+      "s.v26.enums.LiftOutcomeEnum.LiftOutcomeB" +
+      "%\n#_absolute_top_impression_percentageB\022" +
+      "\n\020_active_view_cpmB\022\n\020_active_view_ctrB\032" +
+      "\n\030_active_view_impressionsB\034\n\032_active_vi" +
+      "ew_measurabilityB%\n#_active_view_measura" +
+      "ble_cost_microsB%\n#_active_view_measurab" +
+      "le_impressionsB\032\n\030_active_view_viewabili" +
+      "tyB)\n\'_all_conversions_from_interactions" +
+      "_rateB\030\n\026_all_conversions_valueB+\n)_all_" +
+      "conversions_value_by_conversion_dateB\"\n " +
+      "_all_new_customer_lifetime_valueB\022\n\020_all" +
+      "_conversionsB%\n#_all_conversions_by_conv" +
+      "ersion_dateB!\n\037_all_conversions_value_pe" +
+      "r_costB%\n#_all_conversions_from_click_to" +
+      "_callB\"\n _all_conversions_from_direction" +
+      "sB:\n8_all_conversions_from_interactions_" +
+      "value_per_interactionB\034\n\032_all_conversion" +
+      "s_from_menuB\035\n\033_all_conversions_from_ord" +
+      "erB(\n&_all_conversions_from_other_engage" +
+      "mentB#\n!_all_conversions_from_store_visi" +
+      "tB%\n#_all_conversions_from_store_website" +
+      "B<\n:_auction_insight_search_absolute_top" +
+      "_impression_percentageB*\n(_auction_insig" +
+      "ht_search_impression_shareB*\n(_auction_i" +
+      "nsight_search_outranking_shareB&\n$_aucti" +
+      "on_insight_search_overlap_rateB-\n+_aucti" +
+      "on_insight_search_position_above_rateB3\n" +
+      "1_auction_insight_search_top_impression_" +
+      "percentageB\017\n\r_average_costB\016\n\014_average_" +
+      "cpcB\016\n\014_average_cpeB\016\n\014_average_cpmB\027\n\025_" +
+      "trueview_average_cpvB\025\n\023_average_page_vi" +
+      "ewsB\027\n\025_average_time_on_siteB\034\n\032_benchma" +
+      "rk_average_max_cpcB#\n!_biddable_app_inst" +
+      "all_conversionsB(\n&_biddable_app_post_in" +
+      "stall_conversionsB/\n-_biddable_cohort_ap" +
+      "p_post_install_conversionsB\020\n\016_benchmark" +
+      "_ctrB\016\n\014_bounce_rateB\t\n\007_clicksB\021\n\017_cont" +
+      "rol_clicksB\022\n\020_combined_clicksB\034\n\032_combi" +
+      "ned_clicks_per_queryB\023\n\021_combined_querie" +
+      "sB\'\n%_content_budget_lost_impression_sha" +
+      "reB\033\n\031_content_impression_shareB-\n+_conv" +
+      "ersion_last_received_request_date_timeB\"" +
+      "\n _conversion_last_conversion_dateB%\n#_c" +
+      "ontent_rank_lost_impression_shareB%\n#_co" +
+      "nversions_from_interactions_rateB\024\n\022_con" +
+      "versions_valueB\'\n%_conversions_value_by_" +
+      "conversion_dateB\036\n\034_new_customer_lifetim" +
+      "e_valueB\035\n\033_conversions_value_per_costB6" +
+      "\n4_conversions_from_interactions_value_p" +
+      "er_interactionB\016\n\014_conversionsB!\n\037_conve" +
+      "rsions_by_conversion_dateB\016\n\014_cost_micro" +
+      "sB\033\n\031_cost_per_all_conversionsB\026\n\024_cost_" +
+      "per_conversionB/\n-_cost_per_current_mode" +
+      "l_attributed_conversionB\033\n\031_cross_device" +
+      "_conversionsB.\n,_cross_device_conversion" +
+      "s_by_conversion_dateB!\n\037_cross_device_co" +
+      "nversions_valueB(\n&_cross_device_convers" +
+      "ions_value_microsB4\n2_cross_device_conve" +
+      "rsions_value_by_conversion_dateB\006\n\004_ctrB" +
+      "\'\n%_current_model_attributed_conversions" +
+      "B>\n<_current_model_attributed_conversion" +
+      "s_from_interactions_rateBO\nM_current_mod" +
+      "el_attributed_conversions_from_interacti" +
+      "ons_value_per_interactionB-\n+_current_mo" +
+      "del_attributed_conversions_valueB6\n4_cur" +
+      "rent_model_attributed_conversions_value_" +
+      "per_costB\022\n\020_engagement_rateB\016\n\014_engagem" +
+      "entsB\"\n _hotel_average_lead_value_micros" +
+      "B\037\n\035_hotel_commission_rate_microsB!\n\037_ho" +
+      "tel_expected_commission_costB$\n\"_hotel_p" +
+      "rice_difference_percentageB\035\n\033_hotel_eli" +
+      "gible_impressionsB\033\n\031_historical_quality" +
+      "_scoreB\021\n\017_gmail_forwardsB\016\n\014_gmail_save" +
+      "sB\031\n\027_gmail_secondary_clicksB\037\n\035_impress" +
+      "ions_from_store_reachB\016\n\014_impressionsB\023\n" +
+      "\021_interaction_rateB\017\n\r_interactionsB\025\n\023_" +
+      "invalid_click_rateB\021\n\017_invalid_clicksB\035\n" +
+      "\033_general_invalid_click_rateB\031\n\027_general" +
+      "_invalid_clicksB\020\n\016_message_chatsB\026\n\024_me" +
+      "ssage_impressionsB\024\n\022_message_chat_rateB" +
+      "$\n\"_mobile_friendly_clicks_percentageB\034\n" +
+      "\032_optimization_score_upliftB\031\n\027_optimiza" +
+      "tion_score_urlB\021\n\017_organic_clicksB\033\n\031_or" +
+      "ganic_clicks_per_queryB\026\n\024_organic_impre" +
+      "ssionsB \n\036_organic_impressions_per_query" +
+      "B\022\n\020_organic_queriesB\027\n\025_percent_new_vis" +
+      "itorsB\016\n\014_phone_callsB\024\n\022_phone_impressi" +
+      "onsB\025\n\023_phone_through_rateB\017\n\r_relative_" +
+      "ctrB\'\n%_search_absolute_top_impression_s" +
+      "hareB3\n1_search_budget_lost_absolute_top" +
+      "_impression_shareB&\n$_search_budget_lost" +
+      "_impression_shareB*\n(_search_budget_lost" +
+      "_top_impression_shareB\025\n\023_search_click_s" +
+      "hareB&\n$_search_exact_match_impression_s" +
+      "hareB\032\n\030_search_impression_shareB1\n/_sea" +
+      "rch_rank_lost_absolute_top_impression_sh" +
+      "areB$\n\"_search_rank_lost_impression_shar" +
+      "eB(\n&_search_rank_lost_top_impression_sh" +
+      "areB\036\n\034_search_top_impression_shareB\020\n\016_" +
+      "search_volumeB\016\n\014_speed_scoreB\034\n\032_averag" +
+      "e_target_cpa_microsB\026\n\024_average_target_r" +
+      "oasB\034\n\032_top_impression_percentageB3\n1_va" +
+      "lid_accelerated_mobile_pages_clicks_perc" +
+      "entageB\034\n\032_value_per_all_conversionsB/\n-" +
+      "_value_per_all_conversions_by_conversion" +
+      "_dateB\027\n\025_value_per_conversionB+\n)_value" +
+      "_per_conversions_by_conversion_dateB0\n._" +
+      "value_per_current_model_attributed_conve" +
+      "rsionB\033\n\031_video_quartile_p100_rateB\032\n\030_v" +
+      "ideo_quartile_p25_rateB\032\n\030_video_quartil" +
+      "e_p50_rateB\032\n\030_video_quartile_p75_rateB\033" +
+      "\n\031_video_trueview_view_rateB\027\n\025_video_tr" +
+      "ueview_viewsB\033\n\031_view_through_conversion" +
+      "sB4\n2_all_conversions_from_location_asse" +
+      "t_click_to_callB1\n/_all_conversions_from" +
+      "_location_asset_directionsB+\n)_all_conve" +
+      "rsions_from_location_asset_menuB,\n*_all_" +
+      "conversions_from_location_asset_orderB7\n" +
+      "5_all_conversions_from_location_asset_ot" +
+      "her_engagementB3\n1_all_conversions_from_" +
+      "location_asset_store_visitsB.\n,_all_conv" +
+      "ersions_from_location_asset_websiteB7\n5_" +
+      "eligible_impressions_from_location_asset" +
+      "_store_reachB=\n;_view_through_conversion" +
+      "s_from_location_asset_click_to_callB:\n8_" +
+      "view_through_conversions_from_location_a" +
+      "sset_directionsB4\n2_view_through_convers" +
+      "ions_from_location_asset_menuB5\n3_view_t" +
+      "hrough_conversions_from_location_asset_o" +
+      "rderB@\n>_view_through_conversions_from_l" +
+      "ocation_asset_other_engagementB<\n:_view_" +
+      "through_conversions_from_location_asset_" +
+      "store_visitsB7\n5_view_through_conversion" +
+      "s_from_location_asset_websiteB\t\n\007_orders" +
+      "B\035\n\033_average_order_value_microsB\024\n\022_aver" +
+      "age_cart_sizeB\034\n\032_cost_of_goods_sold_mic" +
+      "rosB\026\n\024_gross_profit_microsB\026\n\024_gross_pr" +
+      "ofit_marginB\021\n\017_revenue_microsB\r\n\013_units" +
+      "_soldB\'\n%_cross_sell_cost_of_goods_sold_" +
+      "microsB!\n\037_cross_sell_gross_profit_micro" +
+      "sB\034\n\032_cross_sell_revenue_microsB\030\n\026_cros" +
+      "s_sell_units_soldB!\n\037_lead_cost_of_goods" +
+      "_sold_microsB\033\n\031_lead_gross_profit_micro" +
+      "sB\026\n\024_lead_revenue_microsB\022\n\020_lead_units" +
+      "_soldB\017\n\r_unique_usersB(\n&_average_impre" +
+      "ssion_frequency_per_userB\030\n\026_linked_enti" +
+      "ties_countB\033\n\031_asset_pinned_total_countB" +
+      ".\n,_asset_pinned_as_headline_position_on" +
+      "e_countB.\n,_asset_pinned_as_headline_pos" +
+      "ition_two_countB0\n._asset_pinned_as_head" +
+      "line_position_three_countB1\n/_asset_pinn" +
+      "ed_as_description_position_one_countB1\n/" +
+      "_asset_pinned_as_description_position_tw" +
+      "o_countB7\n5_store_visits_last_click_mode" +
+      "l_attributed_conversionsB\037\n\035_results_con" +
+      "versions_purchaseB#\n!_video_trueview_vie" +
+      "w_rate_in_feedB%\n#_video_trueview_view_r" +
+      "ate_in_streamB\"\n _video_trueview_view_ra" +
+      "te_shortsB\027\n\025_coviewed_impressionsB\026\n\024_p" +
+      "rimary_impressionsB9\n7_platform_comparab" +
+      "le_conversions_from_interactions_rateB\"\n" +
+      " _platform_comparable_conversionsB(\n&_pl" +
+      "atform_comparable_conversions_valueB1\n/_" +
+      "platform_comparable_conversions_value_pe" +
+      "r_costB5\n3_platform_comparable_conversio" +
+      "ns_by_conversion_dateB;\n9_platform_compa" +
+      "rable_conversions_value_by_conversion_da" +
+      "teBJ\nH_platform_comparable_conversions_f" +
+      "rom_interactions_value_per_interactionB*" +
+      "\n(_cost_per_platform_comparable_conversi" +
+      "onB+\n)_value_per_platform_comparable_con" +
+      "versionB?\n=_value_per_platform_comparabl" +
+      "e_conversions_by_conversion_dateB=\n;_cos" +
+      "t_converted_currency_per_platform_compar" +
+      "able_conversionB\030\n\026_unique_users_two_plu" +
+      "sB\032\n\030_unique_users_three_plusB\031\n\027_unique" +
+      "_users_four_plusB\031\n\027_unique_users_five_p" +
+      "lusB\030\n\026_unique_users_six_plusB\032\n\030_unique" +
+      "_users_seven_plusB\032\n\030_unique_users_eight" +
+      "_plusB\031\n\027_unique_users_nine_plusB\030\n\026_uni" +
+      "que_users_ten_plusB\023\n\021_value_adjustmentB" +
+      "\027\n\025_all_value_adjustmentB\037\n\035_clicks_uniq" +
+      "ue_query_clustersB$\n\"_conversions_unique" +
+      "_query_clustersB$\n\"_impressions_unique_q" +
+      "uery_clustersB#\n!_video_watch_time_durat" +
+      "ion_millisB+\n)_average_video_watch_time_" +
+      "duration_millisB\006\n\004_svrB0\n._active_view_" +
+      "audibility_measurable_impressionsB5\n3_ac" +
+      "tive_view_audibility_measurable_impressi" +
+      "ons_rateB=\n;_active_view_audibility_inva" +
+      "lid_measurable_impressions_rateBB\n@_acti" +
+      "ve_view_audibility_invalid_givt_measurab" +
+      "le_impressions_rateB\"\n _active_view_audi" +
+      "ble_impressionsB\'\n%_active_view_audible_" +
+      "impressions_rateB.\n,_active_view_audible" +
+      "_two_seconds_impressionsB3\n1_active_view" +
+      "_audible_two_seconds_impressions_rateB1\n" +
+      "/_active_view_audible_thirty_seconds_imp" +
+      "ressionsB6\n4_active_view_audible_thirty_" +
+      "seconds_impressions_rateB(\n&_active_view" +
+      "_audible_quartile_p25_rateB(\n&_active_vi" +
+      "ew_audible_quartile_p50_rateB(\n&_active_" +
+      "view_audible_quartile_p75_rateB)\n\'_activ" +
+      "e_view_audible_quartile_p100_rateB;\n9_bi" +
+      "ddable_indirect_install_first_in_app_con" +
+      "version_microsB\030\n\026_all_average_cart_size" +
+      "B!\n\037_all_average_order_value_microsB \n\036_" +
+      "all_cost_of_goods_sold_microsB+\n)_all_cr" +
+      "oss_sell_cost_of_goods_sold_microsB%\n#_a" +
+      "ll_cross_sell_gross_profit_microsB \n\036_al" +
+      "l_cross_sell_revenue_microsB\034\n\032_all_cros" +
+      "s_sell_units_soldB\032\n\030_all_gross_profit_m" +
+      "arginB\032\n\030_all_gross_profit_microsB%\n#_al" +
+      "l_lead_cost_of_goods_sold_microsB\037\n\035_all" +
+      "_lead_gross_profit_microsB\032\n\030_all_lead_r" +
+      "evenue_microsB\026\n\024_all_lead_units_soldB\r\n" +
+      "\013_all_ordersB\025\n\023_all_revenue_microsB\021\n\017_" +
+      "all_units_soldB\036\n\034_control_cost_per_conv" +
+      "ersionB&\n$_cost_per_conversion_margin_of" +
+      "_errorB\036\n\034_cost_per_conversion_p_valueB," +
+      "\n*_cost_per_conversion_change_point_esti" +
+      "mateB\026\n\024_control_conversionsB.\n,_convers" +
+      "ions_absolute_change_margin_of_errorB&\n$" +
+      "_conversions_absolute_change_p_valueB-\n+" +
+      "_conversions_absolute_change_point_estim" +
+      "ateB$\n\"_control_conversion_value_per_cos" +
+      "tB,\n*_conversion_value_per_cost_margin_o" +
+      "f_errorB$\n\"_conversion_value_per_cost_p_" +
+      "valueB2\n0_conversion_value_per_cost_chan" +
+      "ge_point_estimateB\026\n\024_control_cost_micro" +
+      "sB\036\n\034_cost_micros_margin_of_errorB\026\n\024_co" +
+      "st_micros_p_valueB$\n\"_cost_micros_change" +
+      "_point_estimateB\026\n\024_control_impressionsB" +
+      "\036\n\034_impressions_margin_of_errorB\026\n\024_impr" +
+      "essions_p_valueB\035\n\033_impressions_point_es" +
+      "timateB\031\n\027_clicks_margin_of_errorB\021\n\017_cl" +
+      "icks_p_valueB\030\n\026_clicks_point_estimateB\033" +
+      "\n\031_control_conversion_valueB#\n!_conversi" +
+      "on_value_margin_of_errorB\033\n\031_conversion_" +
+      "value_p_valueB)\n\'_conversion_value_chang" +
+      "e_point_estimateB\032\n\030_incremental_convers" +
+      "ionsB\'\n%_incremental_conversions_winner_" +
+      "scoreB\037\n\035_incremental_conversion_valueB," +
+      "\n*_incremental_conversion_value_winner_s" +
+      "coreB\'\n%_conversion_lift_baseline_conver" +
+      "sionsB,\n*_conversion_lift_baseline_conve" +
+      "rsion_valueB&\n$_conversion_lift_exposed_" +
+      "conversionsB+\n)_conversion_lift_exposed_" +
+      "conversion_valueB\"\n _cost_per_incrementa" +
+      "l_conversionB/\n-_cost_per_incremental_co" +
+      "nversion_winner_scoreB2\n0_cost_per_incre" +
+      "mental_conversion_p90_lower_boundB2\n0_co" +
+      "st_per_incremental_conversion_p90_upper_" +
+      "boundB*\n(_incremental_conversions_p90_lo" +
+      "wer_boundB*\n(_incremental_conversions_p9" +
+      "0_upper_boundB\"\n _incremental_conversion" +
+      "s_p_valueB/\n-_incremental_conversion_val" +
+      "ue_p90_lower_boundB/\n-_incremental_conve" +
+      "rsion_value_p90_upper_boundB\'\n%_incremen" +
+      "tal_conversion_value_p_valueB(\n&_increme" +
+      "ntal_conversion_value_per_costB5\n3_incre" +
+      "mental_conversion_value_per_cost_winner_" +
+      "scoreB8\n6_incremental_conversion_value_p" +
+      "er_cost_p90_lower_boundB8\n6_incremental_" +
+      "conversion_value_per_cost_p90_upper_boun" +
+      "dB\033\n\031_relative_conversion_liftB+\n)_relat" +
+      "ive_conversion_lift_p90_lower_boundB+\n)_" +
+      "relative_conversion_lift_p90_upper_bound" +
+      "B!\n\037_relative_conversion_value_liftB1\n/_" +
+      "relative_conversion_value_lift_p90_lower" +
+      "_boundB1\n/_relative_conversion_value_lif" +
+      "t_p90_upper_boundB\026\n\024_absolute_brand_lif" +
+      "tB&\n$_absolute_brand_lift_p90_lower_boun" +
+      "dB&\n$_absolute_brand_lift_p90_upper_boun" +
+      "dB\036\n\034_absolute_brand_lift_p_valueB-\n+_br" +
+      "and_lift_baseline_positive_response_rate" +
+      "B=\n;_brand_lift_baseline_positive_respon" +
+      "se_rate_p90_lower_boundB=\n;_brand_lift_b" +
+      "aseline_positive_response_rate_p90_upper" +
+      "_boundB;\n9_brand_lift_exposed_positive_r" +
+      "esponder_fractional_cookiesBK\nI_brand_li" +
+      "ft_exposed_positive_responder_fractional" +
+      "_cookies_p90_lower_boundBK\nI_brand_lift_" +
+      "exposed_positive_responder_fractional_co" +
+      "okies_p90_upper_boundB,\n*_brand_lift_exp" +
+      "osed_positive_response_rateB<\n:_brand_li" +
+      "ft_exposed_positive_response_rate_p90_lo" +
+      "wer_boundB<\n:_brand_lift_exposed_positiv" +
+      "e_response_rate_p90_upper_boundB\037\n\035_bran" +
+      "d_lift_responses_exposedB\"\n _brand_lift_" +
+      "responses_suppressedB>\n<_brand_lift_supp" +
+      "ressed_positive_responder_fractional_coo" +
+      "kiesBN\nL_brand_lift_suppressed_positive_" +
+      "responder_fractional_cookies_p90_lower_b" +
+      "oundBN\nL_brand_lift_suppressed_positive_" +
+      "responder_fractional_cookies_p90_upper_b" +
+      "oundB\035\n\033_brand_lift_total_responsesB\031\n\027_" +
+      "cost_per_lifted_cookieB)\n\'_cost_per_lift" +
+      "ed_cookie_p90_lower_boundB)\n\'_cost_per_l" +
+      "ifted_cookie_p90_upper_boundB\034\n\032_fractio" +
+      "nal_lifted_cookiesB,\n*_fractional_lifted" +
+      "_cookies_p90_lower_boundB,\n*_fractional_" +
+      "lifted_cookies_p90_upper_boundB\026\n\024_headr" +
+      "oom_brand_liftB&\n$_headroom_brand_lift_p" +
+      "90_lower_boundB&\n$_headroom_brand_lift_p" +
+      "90_upper_boundB\026\n\024_relative_brand_liftB&" +
+      "\n$_relative_brand_lift_p90_lower_boundB&" +
+      "\n$_relative_brand_lift_p90_upper_boundB\023" +
+      "\n\021_youtube_commentsB\020\n\016_youtube_likesB\021\n" +
+      "\017_youtube_sharesB\034\n\032_original_conversion",
+      "_valueB%\n#_vertical_ads_potential_impres" +
+      "sionsB,\n*_vertical_ads_average_booking_v" +
+      "alue_microsB+\n)_vertical_ads_price_diffe" +
+      "rence_percentageB\027\n\025_relative_search_lif" +
+      "tB\'\n%_relative_search_lift_p90_lower_bou" +
+      "ndB\'\n%_relative_search_lift_p90_upper_bo" +
+      "undB\037\n\035_incremental_searches_p_valueB\032\n\030" +
+      "_search_lift_cost_microsB\032\n\030_search_lift" +
+      "_impressionsB\"\n _normalized_incremental_" +
+      "searchesB2\n0_normalized_incremental_sear" +
+      "ches_p90_lower_boundB2\n0_normalized_incr" +
+      "emental_searches_p90_upper_boundB+\n)_nor" +
+      "malized_incremental_searches_per_costB;\n" +
+      "9_normalized_incremental_searches_per_co" +
+      "st_p90_lower_boundB;\n9_normalized_increm" +
+      "ental_searches_per_cost_p90_upper_boundB" +
+      "1\n/_normalized_incremental_searches_per_" +
+      "impressionBA\n?_normalized_incremental_se" +
+      "arches_per_impression_p90_lower_boundBA\n" +
+      "?_normalized_incremental_searches_per_im" +
+      "pression_p90_upper_boundB\024\n\022_unique_user" +
+      "s_infoB\035\n\033_unique_users_two_plus_infoB\037\n" +
+      "\035_unique_users_three_plus_infoB\036\n\034_uniqu" +
+      "e_users_four_plus_infoB\036\n\034_unique_users_" +
+      "five_plus_infoB\035\n\033_unique_users_six_plus" +
+      "_infoB\037\n\035_unique_users_seven_plus_infoB\037" +
+      "\n\035_unique_users_eight_plus_infoB\036\n\034_uniq" +
+      "ue_users_nine_plus_infoB\035\n\033_unique_users" +
+      "_ten_plus_infoB\034\n\032_partner_match_impress" +
+      "ionsB\034\n\032_partner_match_cost_micros\"G\n\021Se" +
+      "archVolumeRange\022\020\n\003min\030\001 \001(\003H\000\210\001\001\022\020\n\003max" +
+      "\030\002 \001(\003H\001\210\001\001B\006\n\004_minB\006\n\004_max\"u\n\017ReachMetr" +
+      "icInfo\022b\n\023reach_metric_states\030\001 \003(\0162E.go" +
+      "ogle.ads.googleads.v26.enums.ReachMetric" +
+      "StateEnum.ReachMetricStateB\354\001\n#com.googl" +
+      "e.ads.googleads.v26.commonB\014MetricsProto" +
+      "P\001ZEgoogle.golang.org/genproto/googleapi" +
+      "s/ads/googleads/v26/common;common\242\002\003GAA\252" +
+      "\002\037Google.Ads.GoogleAds.V26.Common\312\002\037Goog" +
+      "le\\Ads\\GoogleAds\\V26\\Common\352\002#Google::Ad" +
+      "s::GoogleAds::V26::Commonb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.ads.googleads.v26.enums.InteractionEventTypeProto.getDescriptor(),
+          com.google.ads.googleads.v26.enums.LiftOutcomeProto.getDescriptor(),
           com.google.ads.googleads.v26.enums.QualityScoreBucketProto.getDescriptor(),
           com.google.ads.googleads.v26.enums.ReachMetricStateProto.getDescriptor(),
         });
@@ -893,7 +905,7 @@ public final class MetricsProto extends com.google.protobuf.GeneratedFile {
     internal_static_google_ads_googleads_v26_common_Metrics_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_google_ads_googleads_v26_common_Metrics_descriptor,
-        new java.lang.String[] { "AbsoluteTopImpressionPercentage", "ActiveViewCpm", "ActiveViewCtr", "ActiveViewImpressions", "ActiveViewMeasurability", "ActiveViewMeasurableCostMicros", "ActiveViewMeasurableImpressions", "ActiveViewViewability", "AllConversionsFromInteractionsRate", "AllConversionsValue", "AllConversionsValueByConversionDate", "AllNewCustomerLifetimeValue", "AllConversions", "AllConversionsByConversionDate", "AllConversionsValuePerCost", "AllConversionsFromClickToCall", "AllConversionsFromDirections", "AllConversionsFromInteractionsValuePerInteraction", "AllConversionsFromMenu", "AllConversionsFromOrder", "AllConversionsFromOtherEngagement", "AllConversionsFromStoreVisit", "AllConversionsFromStoreWebsite", "AuctionInsightSearchAbsoluteTopImpressionPercentage", "AuctionInsightSearchImpressionShare", "AuctionInsightSearchOutrankingShare", "AuctionInsightSearchOverlapRate", "AuctionInsightSearchPositionAboveRate", "AuctionInsightSearchTopImpressionPercentage", "AverageCost", "AverageCpc", "AverageCpe", "AverageCpm", "TrueviewAverageCpv", "AveragePageViews", "AverageTimeOnSite", "BenchmarkAverageMaxCpc", "BiddableAppInstallConversions", "BiddableAppPostInstallConversions", "BiddableCohortAppPostInstallConversions", "BenchmarkCtr", "BounceRate", "Clicks", "ControlClicks", "CombinedClicks", "CombinedClicksPerQuery", "CombinedQueries", "ContentBudgetLostImpressionShare", "ContentImpressionShare", "ConversionLastReceivedRequestDateTime", "ConversionLastConversionDate", "ContentRankLostImpressionShare", "ConversionsFromInteractionsRate", "ConversionsValue", "ConversionsValueByConversionDate", "NewCustomerLifetimeValue", "ConversionsValuePerCost", "ConversionsFromInteractionsValuePerInteraction", "Conversions", "ConversionsByConversionDate", "CostMicros", "CostPerAllConversions", "CostPerConversion", "CostPerCurrentModelAttributedConversion", "CrossDeviceConversions", "CrossDeviceConversionsByConversionDate", "CrossDeviceConversionsValue", "CrossDeviceConversionsValueMicros", "CrossDeviceConversionsValueByConversionDate", "Ctr", "CurrentModelAttributedConversions", "CurrentModelAttributedConversionsFromInteractionsRate", "CurrentModelAttributedConversionsFromInteractionsValuePerInteraction", "CurrentModelAttributedConversionsValue", "CurrentModelAttributedConversionsValuePerCost", "EngagementRate", "Engagements", "HotelAverageLeadValueMicros", "HotelCommissionRateMicros", "HotelExpectedCommissionCost", "HotelPriceDifferencePercentage", "HotelEligibleImpressions", "HistoricalCreativeQualityScore", "HistoricalLandingPageQualityScore", "HistoricalQualityScore", "HistoricalSearchPredictedCtr", "GmailForwards", "GmailSaves", "GmailSecondaryClicks", "ImpressionsFromStoreReach", "Impressions", "InteractionRate", "Interactions", "InteractionEventTypes", "InvalidClickRate", "InvalidClicks", "GeneralInvalidClickRate", "GeneralInvalidClicks", "MessageChats", "MessageImpressions", "MessageChatRate", "MobileFriendlyClicksPercentage", "OptimizationScoreUplift", "OptimizationScoreUrl", "OrganicClicks", "OrganicClicksPerQuery", "OrganicImpressions", "OrganicImpressionsPerQuery", "OrganicQueries", "PercentNewVisitors", "PhoneCalls", "PhoneImpressions", "PhoneThroughRate", "RelativeCtr", "SearchAbsoluteTopImpressionShare", "SearchBudgetLostAbsoluteTopImpressionShare", "SearchBudgetLostImpressionShare", "SearchBudgetLostTopImpressionShare", "SearchClickShare", "SearchExactMatchImpressionShare", "SearchImpressionShare", "SearchRankLostAbsoluteTopImpressionShare", "SearchRankLostImpressionShare", "SearchRankLostTopImpressionShare", "SearchTopImpressionShare", "SearchVolume", "SpeedScore", "AverageTargetCpaMicros", "AverageTargetRoas", "TopImpressionPercentage", "ValidAcceleratedMobilePagesClicksPercentage", "ValuePerAllConversions", "ValuePerAllConversionsByConversionDate", "ValuePerConversion", "ValuePerConversionsByConversionDate", "ValuePerCurrentModelAttributedConversion", "VideoQuartileP100Rate", "VideoQuartileP25Rate", "VideoQuartileP50Rate", "VideoQuartileP75Rate", "VideoTrueviewViewRate", "VideoTrueviewViews", "ViewThroughConversions", "SkAdNetworkInstalls", "SkAdNetworkTotalConversions", "PublisherPurchasedClicks", "PublisherOrganicClicks", "PublisherUnknownClicks", "AllConversionsFromLocationAssetClickToCall", "AllConversionsFromLocationAssetDirections", "AllConversionsFromLocationAssetMenu", "AllConversionsFromLocationAssetOrder", "AllConversionsFromLocationAssetOtherEngagement", "AllConversionsFromLocationAssetStoreVisits", "AllConversionsFromLocationAssetWebsite", "EligibleImpressionsFromLocationAssetStoreReach", "ViewThroughConversionsFromLocationAssetClickToCall", "ViewThroughConversionsFromLocationAssetDirections", "ViewThroughConversionsFromLocationAssetMenu", "ViewThroughConversionsFromLocationAssetOrder", "ViewThroughConversionsFromLocationAssetOtherEngagement", "ViewThroughConversionsFromLocationAssetStoreVisits", "ViewThroughConversionsFromLocationAssetWebsite", "Orders", "AverageOrderValueMicros", "AverageCartSize", "CostOfGoodsSoldMicros", "GrossProfitMicros", "GrossProfitMargin", "RevenueMicros", "UnitsSold", "CrossSellCostOfGoodsSoldMicros", "CrossSellGrossProfitMicros", "CrossSellRevenueMicros", "CrossSellUnitsSold", "LeadCostOfGoodsSoldMicros", "LeadGrossProfitMicros", "LeadRevenueMicros", "LeadUnitsSold", "UniqueUsers", "AverageImpressionFrequencyPerUser", "LinkedEntitiesCount", "LinkedSampleEntities", "AssetPinnedTotalCount", "AssetPinnedAsHeadlinePositionOneCount", "AssetPinnedAsHeadlinePositionTwoCount", "AssetPinnedAsHeadlinePositionThreeCount", "AssetPinnedAsDescriptionPositionOneCount", "AssetPinnedAsDescriptionPositionTwoCount", "StoreVisitsLastClickModelAttributedConversions", "ResultsConversionsPurchase", "VideoTrueviewViewRateInFeed", "VideoTrueviewViewRateInStream", "VideoTrueviewViewRateShorts", "CoviewedImpressions", "PrimaryImpressions", "PlatformComparableConversionsFromInteractionsRate", "PlatformComparableConversions", "PlatformComparableConversionsValue", "PlatformComparableConversionsValuePerCost", "PlatformComparableConversionsByConversionDate", "PlatformComparableConversionsValueByConversionDate", "PlatformComparableConversionsFromInteractionsValuePerInteraction", "CostPerPlatformComparableConversion", "ValuePerPlatformComparableConversion", "ValuePerPlatformComparableConversionsByConversionDate", "CostConvertedCurrencyPerPlatformComparableConversion", "UniqueUsersTwoPlus", "UniqueUsersThreePlus", "UniqueUsersFourPlus", "UniqueUsersFivePlus", "UniqueUsersSixPlus", "UniqueUsersSevenPlus", "UniqueUsersEightPlus", "UniqueUsersNinePlus", "UniqueUsersTenPlus", "ValueAdjustment", "AllValueAdjustment", "ClicksUniqueQueryClusters", "ConversionsUniqueQueryClusters", "ImpressionsUniqueQueryClusters", "VideoWatchTimeDurationMillis", "AverageVideoWatchTimeDurationMillis", "Svr", "ActiveViewAudibilityMeasurableImpressions", "ActiveViewAudibilityMeasurableImpressionsRate", "ActiveViewAudibilityInvalidMeasurableImpressionsRate", "ActiveViewAudibilityInvalidGivtMeasurableImpressionsRate", "ActiveViewAudibleImpressions", "ActiveViewAudibleImpressionsRate", "ActiveViewAudibleTwoSecondsImpressions", "ActiveViewAudibleTwoSecondsImpressionsRate", "ActiveViewAudibleThirtySecondsImpressions", "ActiveViewAudibleThirtySecondsImpressionsRate", "ActiveViewAudibleQuartileP25Rate", "ActiveViewAudibleQuartileP50Rate", "ActiveViewAudibleQuartileP75Rate", "ActiveViewAudibleQuartileP100Rate", "BiddableIndirectInstallFirstInAppConversionMicros", "AllAverageCartSize", "AllAverageOrderValueMicros", "AllCostOfGoodsSoldMicros", "AllCrossSellCostOfGoodsSoldMicros", "AllCrossSellGrossProfitMicros", "AllCrossSellRevenueMicros", "AllCrossSellUnitsSold", "AllGrossProfitMargin", "AllGrossProfitMicros", "AllLeadCostOfGoodsSoldMicros", "AllLeadGrossProfitMicros", "AllLeadRevenueMicros", "AllLeadUnitsSold", "AllOrders", "AllRevenueMicros", "AllUnitsSold", "ControlCostPerConversion", "CostPerConversionMarginOfError", "CostPerConversionPValue", "CostPerConversionChangePointEstimate", "ControlConversions", "ConversionsAbsoluteChangeMarginOfError", "ConversionsAbsoluteChangePValue", "ConversionsAbsoluteChangePointEstimate", "ControlConversionValuePerCost", "ConversionValuePerCostMarginOfError", "ConversionValuePerCostPValue", "ConversionValuePerCostChangePointEstimate", "ControlCostMicros", "CostMicrosMarginOfError", "CostMicrosPValue", "CostMicrosChangePointEstimate", "ControlImpressions", "ImpressionsMarginOfError", "ImpressionsPValue", "ImpressionsPointEstimate", "ClicksMarginOfError", "ClicksPValue", "ClicksPointEstimate", "ControlConversionValue", "ConversionValueMarginOfError", "ConversionValuePValue", "ConversionValueChangePointEstimate", "IncrementalConversions", "IncrementalConversionsWinnerScore", "IncrementalConversionValue", "IncrementalConversionValueWinnerScore", "ConversionLiftBaselineConversions", "ConversionLiftBaselineConversionValue", "ConversionLiftExposedConversions", "ConversionLiftExposedConversionValue", "CostPerIncrementalConversion", "CostPerIncrementalConversionWinnerScore", "CostPerIncrementalConversionP90LowerBound", "CostPerIncrementalConversionP90UpperBound", "IncrementalConversionsP90LowerBound", "IncrementalConversionsP90UpperBound", "IncrementalConversionsPValue", "IncrementalConversionValueP90LowerBound", "IncrementalConversionValueP90UpperBound", "IncrementalConversionValuePValue", "IncrementalConversionValuePerCost", "IncrementalConversionValuePerCostWinnerScore", "IncrementalConversionValuePerCostP90LowerBound", "IncrementalConversionValuePerCostP90UpperBound", "RelativeConversionLift", "RelativeConversionLiftP90LowerBound", "RelativeConversionLiftP90UpperBound", "RelativeConversionValueLift", "RelativeConversionValueLiftP90LowerBound", "RelativeConversionValueLiftP90UpperBound", "AbsoluteBrandLift", "AbsoluteBrandLiftP90LowerBound", "AbsoluteBrandLiftP90UpperBound", "AbsoluteBrandLiftPValue", "BrandLiftBaselinePositiveResponseRate", "BrandLiftBaselinePositiveResponseRateP90LowerBound", "BrandLiftBaselinePositiveResponseRateP90UpperBound", "BrandLiftExposedPositiveResponderFractionalCookies", "BrandLiftExposedPositiveResponderFractionalCookiesP90LowerBound", "BrandLiftExposedPositiveResponderFractionalCookiesP90UpperBound", "BrandLiftExposedPositiveResponseRate", "BrandLiftExposedPositiveResponseRateP90LowerBound", "BrandLiftExposedPositiveResponseRateP90UpperBound", "BrandLiftResponsesExposed", "BrandLiftResponsesSuppressed", "BrandLiftSuppressedPositiveResponderFractionalCookies", "BrandLiftSuppressedPositiveResponderFractionalCookiesP90LowerBound", "BrandLiftSuppressedPositiveResponderFractionalCookiesP90UpperBound", "BrandLiftTotalResponses", "CostPerLiftedCookie", "CostPerLiftedCookieP90LowerBound", "CostPerLiftedCookieP90UpperBound", "FractionalLiftedCookies", "FractionalLiftedCookiesP90LowerBound", "FractionalLiftedCookiesP90UpperBound", "HeadroomBrandLift", "HeadroomBrandLiftP90LowerBound", "HeadroomBrandLiftP90UpperBound", "RelativeBrandLift", "RelativeBrandLiftP90LowerBound", "RelativeBrandLiftP90UpperBound", "YoutubeComments", "YoutubeLikes", "YoutubeShares", "OriginalConversionValue", "VerticalAdsPotentialImpressions", "VerticalAdsAverageBookingValueMicros", "VerticalAdsPriceDifferencePercentage", "RelativeSearchLift", "RelativeSearchLiftP90LowerBound", "RelativeSearchLiftP90UpperBound", "IncrementalSearchesPValue", "SearchLiftCostMicros", "SearchLiftImpressions", "NormalizedIncrementalSearches", "NormalizedIncrementalSearchesP90LowerBound", "NormalizedIncrementalSearchesP90UpperBound", "NormalizedIncrementalSearchesPerCost", "NormalizedIncrementalSearchesPerCostP90LowerBound", "NormalizedIncrementalSearchesPerCostP90UpperBound", "NormalizedIncrementalSearchesPerImpression", "NormalizedIncrementalSearchesPerImpressionP90LowerBound", "NormalizedIncrementalSearchesPerImpressionP90UpperBound", "UniqueUsersInfo", "UniqueUsersTwoPlusInfo", "UniqueUsersThreePlusInfo", "UniqueUsersFourPlusInfo", "UniqueUsersFivePlusInfo", "UniqueUsersSixPlusInfo", "UniqueUsersSevenPlusInfo", "UniqueUsersEightPlusInfo", "UniqueUsersNinePlusInfo", "UniqueUsersTenPlusInfo", });
+        new java.lang.String[] { "AbsoluteTopImpressionPercentage", "ActiveViewCpm", "ActiveViewCtr", "ActiveViewImpressions", "ActiveViewMeasurability", "ActiveViewMeasurableCostMicros", "ActiveViewMeasurableImpressions", "ActiveViewViewability", "AllConversionsFromInteractionsRate", "AllConversionsValue", "AllConversionsValueByConversionDate", "AllNewCustomerLifetimeValue", "AllConversions", "AllConversionsByConversionDate", "AllConversionsValuePerCost", "AllConversionsFromClickToCall", "AllConversionsFromDirections", "AllConversionsFromInteractionsValuePerInteraction", "AllConversionsFromMenu", "AllConversionsFromOrder", "AllConversionsFromOtherEngagement", "AllConversionsFromStoreVisit", "AllConversionsFromStoreWebsite", "AuctionInsightSearchAbsoluteTopImpressionPercentage", "AuctionInsightSearchImpressionShare", "AuctionInsightSearchOutrankingShare", "AuctionInsightSearchOverlapRate", "AuctionInsightSearchPositionAboveRate", "AuctionInsightSearchTopImpressionPercentage", "AverageCost", "AverageCpc", "AverageCpe", "AverageCpm", "TrueviewAverageCpv", "AveragePageViews", "AverageTimeOnSite", "BenchmarkAverageMaxCpc", "BiddableAppInstallConversions", "BiddableAppPostInstallConversions", "BiddableCohortAppPostInstallConversions", "BenchmarkCtr", "BounceRate", "Clicks", "ControlClicks", "CombinedClicks", "CombinedClicksPerQuery", "CombinedQueries", "ContentBudgetLostImpressionShare", "ContentImpressionShare", "ConversionLastReceivedRequestDateTime", "ConversionLastConversionDate", "ContentRankLostImpressionShare", "ConversionsFromInteractionsRate", "ConversionsValue", "ConversionsValueByConversionDate", "NewCustomerLifetimeValue", "ConversionsValuePerCost", "ConversionsFromInteractionsValuePerInteraction", "Conversions", "ConversionsByConversionDate", "CostMicros", "CostPerAllConversions", "CostPerConversion", "CostPerCurrentModelAttributedConversion", "CrossDeviceConversions", "CrossDeviceConversionsByConversionDate", "CrossDeviceConversionsValue", "CrossDeviceConversionsValueMicros", "CrossDeviceConversionsValueByConversionDate", "Ctr", "CurrentModelAttributedConversions", "CurrentModelAttributedConversionsFromInteractionsRate", "CurrentModelAttributedConversionsFromInteractionsValuePerInteraction", "CurrentModelAttributedConversionsValue", "CurrentModelAttributedConversionsValuePerCost", "EngagementRate", "Engagements", "HotelAverageLeadValueMicros", "HotelCommissionRateMicros", "HotelExpectedCommissionCost", "HotelPriceDifferencePercentage", "HotelEligibleImpressions", "HistoricalCreativeQualityScore", "HistoricalLandingPageQualityScore", "HistoricalQualityScore", "HistoricalSearchPredictedCtr", "GmailForwards", "GmailSaves", "GmailSecondaryClicks", "ImpressionsFromStoreReach", "Impressions", "InteractionRate", "Interactions", "InteractionEventTypes", "InvalidClickRate", "InvalidClicks", "GeneralInvalidClickRate", "GeneralInvalidClicks", "MessageChats", "MessageImpressions", "MessageChatRate", "MobileFriendlyClicksPercentage", "OptimizationScoreUplift", "OptimizationScoreUrl", "OrganicClicks", "OrganicClicksPerQuery", "OrganicImpressions", "OrganicImpressionsPerQuery", "OrganicQueries", "PercentNewVisitors", "PhoneCalls", "PhoneImpressions", "PhoneThroughRate", "RelativeCtr", "SearchAbsoluteTopImpressionShare", "SearchBudgetLostAbsoluteTopImpressionShare", "SearchBudgetLostImpressionShare", "SearchBudgetLostTopImpressionShare", "SearchClickShare", "SearchExactMatchImpressionShare", "SearchImpressionShare", "SearchRankLostAbsoluteTopImpressionShare", "SearchRankLostImpressionShare", "SearchRankLostTopImpressionShare", "SearchTopImpressionShare", "SearchVolume", "SpeedScore", "AverageTargetCpaMicros", "AverageTargetRoas", "TopImpressionPercentage", "ValidAcceleratedMobilePagesClicksPercentage", "ValuePerAllConversions", "ValuePerAllConversionsByConversionDate", "ValuePerConversion", "ValuePerConversionsByConversionDate", "ValuePerCurrentModelAttributedConversion", "VideoQuartileP100Rate", "VideoQuartileP25Rate", "VideoQuartileP50Rate", "VideoQuartileP75Rate", "VideoTrueviewViewRate", "VideoTrueviewViews", "ViewThroughConversions", "SkAdNetworkInstalls", "SkAdNetworkTotalConversions", "PublisherPurchasedClicks", "PublisherOrganicClicks", "PublisherUnknownClicks", "AllConversionsFromLocationAssetClickToCall", "AllConversionsFromLocationAssetDirections", "AllConversionsFromLocationAssetMenu", "AllConversionsFromLocationAssetOrder", "AllConversionsFromLocationAssetOtherEngagement", "AllConversionsFromLocationAssetStoreVisits", "AllConversionsFromLocationAssetWebsite", "EligibleImpressionsFromLocationAssetStoreReach", "ViewThroughConversionsFromLocationAssetClickToCall", "ViewThroughConversionsFromLocationAssetDirections", "ViewThroughConversionsFromLocationAssetMenu", "ViewThroughConversionsFromLocationAssetOrder", "ViewThroughConversionsFromLocationAssetOtherEngagement", "ViewThroughConversionsFromLocationAssetStoreVisits", "ViewThroughConversionsFromLocationAssetWebsite", "Orders", "AverageOrderValueMicros", "AverageCartSize", "CostOfGoodsSoldMicros", "GrossProfitMicros", "GrossProfitMargin", "RevenueMicros", "UnitsSold", "CrossSellCostOfGoodsSoldMicros", "CrossSellGrossProfitMicros", "CrossSellRevenueMicros", "CrossSellUnitsSold", "LeadCostOfGoodsSoldMicros", "LeadGrossProfitMicros", "LeadRevenueMicros", "LeadUnitsSold", "UniqueUsers", "AverageImpressionFrequencyPerUser", "LinkedEntitiesCount", "LinkedSampleEntities", "AssetPinnedTotalCount", "AssetPinnedAsHeadlinePositionOneCount", "AssetPinnedAsHeadlinePositionTwoCount", "AssetPinnedAsHeadlinePositionThreeCount", "AssetPinnedAsDescriptionPositionOneCount", "AssetPinnedAsDescriptionPositionTwoCount", "StoreVisitsLastClickModelAttributedConversions", "ResultsConversionsPurchase", "VideoTrueviewViewRateInFeed", "VideoTrueviewViewRateInStream", "VideoTrueviewViewRateShorts", "CoviewedImpressions", "PrimaryImpressions", "PlatformComparableConversionsFromInteractionsRate", "PlatformComparableConversions", "PlatformComparableConversionsValue", "PlatformComparableConversionsValuePerCost", "PlatformComparableConversionsByConversionDate", "PlatformComparableConversionsValueByConversionDate", "PlatformComparableConversionsFromInteractionsValuePerInteraction", "CostPerPlatformComparableConversion", "ValuePerPlatformComparableConversion", "ValuePerPlatformComparableConversionsByConversionDate", "CostConvertedCurrencyPerPlatformComparableConversion", "UniqueUsersTwoPlus", "UniqueUsersThreePlus", "UniqueUsersFourPlus", "UniqueUsersFivePlus", "UniqueUsersSixPlus", "UniqueUsersSevenPlus", "UniqueUsersEightPlus", "UniqueUsersNinePlus", "UniqueUsersTenPlus", "ValueAdjustment", "AllValueAdjustment", "ClicksUniqueQueryClusters", "ConversionsUniqueQueryClusters", "ImpressionsUniqueQueryClusters", "VideoWatchTimeDurationMillis", "AverageVideoWatchTimeDurationMillis", "Svr", "ActiveViewAudibilityMeasurableImpressions", "ActiveViewAudibilityMeasurableImpressionsRate", "ActiveViewAudibilityInvalidMeasurableImpressionsRate", "ActiveViewAudibilityInvalidGivtMeasurableImpressionsRate", "ActiveViewAudibleImpressions", "ActiveViewAudibleImpressionsRate", "ActiveViewAudibleTwoSecondsImpressions", "ActiveViewAudibleTwoSecondsImpressionsRate", "ActiveViewAudibleThirtySecondsImpressions", "ActiveViewAudibleThirtySecondsImpressionsRate", "ActiveViewAudibleQuartileP25Rate", "ActiveViewAudibleQuartileP50Rate", "ActiveViewAudibleQuartileP75Rate", "ActiveViewAudibleQuartileP100Rate", "BiddableIndirectInstallFirstInAppConversionMicros", "AllAverageCartSize", "AllAverageOrderValueMicros", "AllCostOfGoodsSoldMicros", "AllCrossSellCostOfGoodsSoldMicros", "AllCrossSellGrossProfitMicros", "AllCrossSellRevenueMicros", "AllCrossSellUnitsSold", "AllGrossProfitMargin", "AllGrossProfitMicros", "AllLeadCostOfGoodsSoldMicros", "AllLeadGrossProfitMicros", "AllLeadRevenueMicros", "AllLeadUnitsSold", "AllOrders", "AllRevenueMicros", "AllUnitsSold", "ControlCostPerConversion", "CostPerConversionMarginOfError", "CostPerConversionPValue", "CostPerConversionChangePointEstimate", "ControlConversions", "ConversionsAbsoluteChangeMarginOfError", "ConversionsAbsoluteChangePValue", "ConversionsAbsoluteChangePointEstimate", "ControlConversionValuePerCost", "ConversionValuePerCostMarginOfError", "ConversionValuePerCostPValue", "ConversionValuePerCostChangePointEstimate", "ControlCostMicros", "CostMicrosMarginOfError", "CostMicrosPValue", "CostMicrosChangePointEstimate", "ControlImpressions", "ImpressionsMarginOfError", "ImpressionsPValue", "ImpressionsPointEstimate", "ClicksMarginOfError", "ClicksPValue", "ClicksPointEstimate", "ControlConversionValue", "ConversionValueMarginOfError", "ConversionValuePValue", "ConversionValueChangePointEstimate", "IncrementalConversions", "IncrementalConversionsWinnerScore", "IncrementalConversionValue", "IncrementalConversionValueWinnerScore", "ConversionLiftBaselineConversions", "ConversionLiftBaselineConversionValue", "ConversionLiftExposedConversions", "ConversionLiftExposedConversionValue", "CostPerIncrementalConversion", "CostPerIncrementalConversionWinnerScore", "CostPerIncrementalConversionP90LowerBound", "CostPerIncrementalConversionP90UpperBound", "IncrementalConversionsP90LowerBound", "IncrementalConversionsP90UpperBound", "IncrementalConversionsPValue", "IncrementalConversionValueP90LowerBound", "IncrementalConversionValueP90UpperBound", "IncrementalConversionValuePValue", "IncrementalConversionValuePerCost", "IncrementalConversionValuePerCostWinnerScore", "IncrementalConversionValuePerCostP90LowerBound", "IncrementalConversionValuePerCostP90UpperBound", "RelativeConversionLift", "RelativeConversionLiftP90LowerBound", "RelativeConversionLiftP90UpperBound", "RelativeConversionValueLift", "RelativeConversionValueLiftP90LowerBound", "RelativeConversionValueLiftP90UpperBound", "AbsoluteBrandLift", "AbsoluteBrandLiftP90LowerBound", "AbsoluteBrandLiftP90UpperBound", "AbsoluteBrandLiftPValue", "BrandLiftBaselinePositiveResponseRate", "BrandLiftBaselinePositiveResponseRateP90LowerBound", "BrandLiftBaselinePositiveResponseRateP90UpperBound", "BrandLiftExposedPositiveResponderFractionalCookies", "BrandLiftExposedPositiveResponderFractionalCookiesP90LowerBound", "BrandLiftExposedPositiveResponderFractionalCookiesP90UpperBound", "BrandLiftExposedPositiveResponseRate", "BrandLiftExposedPositiveResponseRateP90LowerBound", "BrandLiftExposedPositiveResponseRateP90UpperBound", "BrandLiftResponsesExposed", "BrandLiftResponsesSuppressed", "BrandLiftSuppressedPositiveResponderFractionalCookies", "BrandLiftSuppressedPositiveResponderFractionalCookiesP90LowerBound", "BrandLiftSuppressedPositiveResponderFractionalCookiesP90UpperBound", "BrandLiftTotalResponses", "CostPerLiftedCookie", "CostPerLiftedCookieP90LowerBound", "CostPerLiftedCookieP90UpperBound", "FractionalLiftedCookies", "FractionalLiftedCookiesP90LowerBound", "FractionalLiftedCookiesP90UpperBound", "HeadroomBrandLift", "HeadroomBrandLiftP90LowerBound", "HeadroomBrandLiftP90UpperBound", "RelativeBrandLift", "RelativeBrandLiftP90LowerBound", "RelativeBrandLiftP90UpperBound", "YoutubeComments", "YoutubeLikes", "YoutubeShares", "OriginalConversionValue", "VerticalAdsPotentialImpressions", "VerticalAdsAverageBookingValueMicros", "VerticalAdsPriceDifferencePercentage", "RelativeSearchLift", "RelativeSearchLiftP90LowerBound", "RelativeSearchLiftP90UpperBound", "IncrementalSearchesPValue", "SearchLiftCostMicros", "SearchLiftImpressions", "NormalizedIncrementalSearches", "NormalizedIncrementalSearchesP90LowerBound", "NormalizedIncrementalSearchesP90UpperBound", "NormalizedIncrementalSearchesPerCost", "NormalizedIncrementalSearchesPerCostP90LowerBound", "NormalizedIncrementalSearchesPerCostP90UpperBound", "NormalizedIncrementalSearchesPerImpression", "NormalizedIncrementalSearchesPerImpressionP90LowerBound", "NormalizedIncrementalSearchesPerImpressionP90UpperBound", "UniqueUsersInfo", "UniqueUsersTwoPlusInfo", "UniqueUsersThreePlusInfo", "UniqueUsersFourPlusInfo", "UniqueUsersFivePlusInfo", "UniqueUsersSixPlusInfo", "UniqueUsersSevenPlusInfo", "UniqueUsersEightPlusInfo", "UniqueUsersNinePlusInfo", "UniqueUsersTenPlusInfo", "PartnerMatchImpressions", "PartnerMatchCostMicros", "SearchLiftOutcome", "ConversionLiftOutcome", "BrandLiftOutcome", });
     internal_static_google_ads_googleads_v26_common_SearchVolumeRange_descriptor =
       getDescriptor().getMessageType(1);
     internal_static_google_ads_googleads_v26_common_SearchVolumeRange_fieldAccessorTable = new
@@ -908,6 +920,7 @@ public final class MetricsProto extends com.google.protobuf.GeneratedFile {
         new java.lang.String[] { "ReachMetricStates", });
     descriptor.resolveAllFeaturesImmutable();
     com.google.ads.googleads.v26.enums.InteractionEventTypeProto.getDescriptor();
+    com.google.ads.googleads.v26.enums.LiftOutcomeProto.getDescriptor();
     com.google.ads.googleads.v26.enums.QualityScoreBucketProto.getDescriptor();
     com.google.ads.googleads.v26.enums.ReachMetricStateProto.getDescriptor();
   }

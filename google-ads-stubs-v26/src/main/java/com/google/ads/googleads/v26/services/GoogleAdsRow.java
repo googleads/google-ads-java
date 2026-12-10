@@ -53,6 +53,7 @@ private static final long serialVersionUID = 0L;
   private int bitField3_;
   private int bitField4_;
   private int bitField5_;
+  private int bitField6_;
   public static final int ACCOUNT_BUDGET_FIELD_NUMBER = 42;
   private com.google.ads.googleads.v26.resources.AccountBudget accountBudget_;
   /**
@@ -5449,6 +5450,44 @@ private static final long serialVersionUID = 0L;
     return parentalStatusView_ == null ? com.google.ads.googleads.v26.resources.ParentalStatusView.getDefaultInstance() : parentalStatusView_;
   }
 
+  public static final int PARTNER_MATCH_USER_LIST_VIEW_FIELD_NUMBER = 270;
+  private com.google.ads.googleads.v26.resources.PartnerMatchUserListView partnerMatchUserListView_;
+  /**
+   * <pre>
+   * The Partner Match user list view referenced in the query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+   * @return Whether the partnerMatchUserListView field is set.
+   */
+  @java.lang.Override
+  public boolean hasPartnerMatchUserListView() {
+    return ((bitField4_ & 0x00004000) != 0);
+  }
+  /**
+   * <pre>
+   * The Partner Match user list view referenced in the query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+   * @return The partnerMatchUserListView.
+   */
+  @java.lang.Override
+  public com.google.ads.googleads.v26.resources.PartnerMatchUserListView getPartnerMatchUserListView() {
+    return partnerMatchUserListView_ == null ? com.google.ads.googleads.v26.resources.PartnerMatchUserListView.getDefaultInstance() : partnerMatchUserListView_;
+  }
+  /**
+   * <pre>
+   * The Partner Match user list view referenced in the query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+   */
+  @java.lang.Override
+  public com.google.ads.googleads.v26.resources.PartnerMatchUserListViewOrBuilder getPartnerMatchUserListViewOrBuilder() {
+    return partnerMatchUserListView_ == null ? com.google.ads.googleads.v26.resources.PartnerMatchUserListView.getDefaultInstance() : partnerMatchUserListView_;
+  }
+
   public static final int PER_STORE_VIEW_FIELD_NUMBER = 198;
   private com.google.ads.googleads.v26.resources.PerStoreView perStoreView_;
   /**
@@ -5461,7 +5500,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasPerStoreView() {
-    return ((bitField4_ & 0x00004000) != 0);
+    return ((bitField4_ & 0x00008000) != 0);
   }
   /**
    * <pre>
@@ -5499,7 +5538,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasPerformanceMaxPlacementView() {
-    return ((bitField4_ & 0x00008000) != 0);
+    return ((bitField4_ & 0x00010000) != 0);
   }
   /**
    * <pre>
@@ -5537,7 +5576,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasProductCategoryConstant() {
-    return ((bitField4_ & 0x00010000) != 0);
+    return ((bitField4_ & 0x00020000) != 0);
   }
   /**
    * <pre>
@@ -5575,7 +5614,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasProductGroupView() {
-    return ((bitField4_ & 0x00020000) != 0);
+    return ((bitField4_ & 0x00040000) != 0);
   }
   /**
    * <pre>
@@ -5613,7 +5652,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasProductLink() {
-    return ((bitField4_ & 0x00040000) != 0);
+    return ((bitField4_ & 0x00080000) != 0);
   }
   /**
    * <pre>
@@ -5651,7 +5690,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasProductLinkInvitation() {
-    return ((bitField4_ & 0x00080000) != 0);
+    return ((bitField4_ & 0x00100000) != 0);
   }
   /**
    * <pre>
@@ -5689,7 +5728,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasRecommendation() {
-    return ((bitField4_ & 0x00100000) != 0);
+    return ((bitField4_ & 0x00200000) != 0);
   }
   /**
    * <pre>
@@ -5727,7 +5766,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasRecommendationSubscription() {
-    return ((bitField4_ & 0x00200000) != 0);
+    return ((bitField4_ & 0x00400000) != 0);
   }
   /**
    * <pre>
@@ -5765,7 +5804,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasSearchTermView() {
-    return ((bitField4_ & 0x00400000) != 0);
+    return ((bitField4_ & 0x00800000) != 0);
   }
   /**
    * <pre>
@@ -5803,7 +5842,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasSharedCriterion() {
-    return ((bitField4_ & 0x00800000) != 0);
+    return ((bitField4_ & 0x01000000) != 0);
   }
   /**
    * <pre>
@@ -5841,7 +5880,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasSharedSet() {
-    return ((bitField4_ & 0x01000000) != 0);
+    return ((bitField4_ & 0x02000000) != 0);
   }
   /**
    * <pre>
@@ -5879,7 +5918,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasSmartCampaignSetting() {
-    return ((bitField4_ & 0x02000000) != 0);
+    return ((bitField4_ & 0x04000000) != 0);
   }
   /**
    * <pre>
@@ -5917,7 +5956,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasShoppingPerformanceView() {
-    return ((bitField4_ & 0x04000000) != 0);
+    return ((bitField4_ & 0x08000000) != 0);
   }
   /**
    * <pre>
@@ -5955,7 +5994,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasShoppingProduct() {
-    return ((bitField4_ & 0x08000000) != 0);
+    return ((bitField4_ & 0x10000000) != 0);
   }
   /**
    * <pre>
@@ -5993,7 +6032,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasSmartCampaignSearchTermView() {
-    return ((bitField4_ & 0x10000000) != 0);
+    return ((bitField4_ & 0x20000000) != 0);
   }
   /**
    * <pre>
@@ -6031,7 +6070,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasTargetingExpansionView() {
-    return ((bitField4_ & 0x20000000) != 0);
+    return ((bitField4_ & 0x40000000) != 0);
   }
   /**
    * <pre>
@@ -6069,7 +6108,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasThirdPartyAppAnalyticsLink() {
-    return ((bitField4_ & 0x40000000) != 0);
+    return ((bitField4_ & 0x80000000) != 0);
   }
   /**
    * <pre>
@@ -6107,7 +6146,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasTopicView() {
-    return ((bitField4_ & 0x80000000) != 0);
+    return ((bitField5_ & 0x00000001) != 0);
   }
   /**
    * <pre>
@@ -6145,7 +6184,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasTravelActivityGroupView() {
-    return ((bitField5_ & 0x00000001) != 0);
+    return ((bitField5_ & 0x00000002) != 0);
   }
   /**
    * <pre>
@@ -6183,7 +6222,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasTravelActivityPerformanceView() {
-    return ((bitField5_ & 0x00000002) != 0);
+    return ((bitField5_ & 0x00000004) != 0);
   }
   /**
    * <pre>
@@ -6221,7 +6260,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasExperiment() {
-    return ((bitField5_ & 0x00000004) != 0);
+    return ((bitField5_ & 0x00000008) != 0);
   }
   /**
    * <pre>
@@ -6259,7 +6298,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasExperimentArm() {
-    return ((bitField5_ & 0x00000008) != 0);
+    return ((bitField5_ & 0x00000010) != 0);
   }
   /**
    * <pre>
@@ -6297,7 +6336,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasUserInterest() {
-    return ((bitField5_ & 0x00000010) != 0);
+    return ((bitField5_ & 0x00000020) != 0);
   }
   /**
    * <pre>
@@ -6335,7 +6374,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLifeEvent() {
-    return ((bitField5_ & 0x00000020) != 0);
+    return ((bitField5_ & 0x00000040) != 0);
   }
   /**
    * <pre>
@@ -6373,7 +6412,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasUserList() {
-    return ((bitField5_ & 0x00000040) != 0);
+    return ((bitField5_ & 0x00000080) != 0);
   }
   /**
    * <pre>
@@ -6411,7 +6450,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasUserListCustomerType() {
-    return ((bitField5_ & 0x00000080) != 0);
+    return ((bitField5_ & 0x00000100) != 0);
   }
   /**
    * <pre>
@@ -6449,7 +6488,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasUserLocationView() {
-    return ((bitField5_ & 0x00000100) != 0);
+    return ((bitField5_ & 0x00000200) != 0);
   }
   /**
    * <pre>
@@ -6487,7 +6526,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasRemarketingAction() {
-    return ((bitField5_ & 0x00000200) != 0);
+    return ((bitField5_ & 0x00000400) != 0);
   }
   /**
    * <pre>
@@ -6525,7 +6564,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasTopicConstant() {
-    return ((bitField5_ & 0x00000400) != 0);
+    return ((bitField5_ & 0x00000800) != 0);
   }
   /**
    * <pre>
@@ -6563,7 +6602,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasVideo() {
-    return ((bitField5_ & 0x00000800) != 0);
+    return ((bitField5_ & 0x00001000) != 0);
   }
   /**
    * <pre>
@@ -6601,7 +6640,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasVideoEnhancement() {
-    return ((bitField5_ & 0x00001000) != 0);
+    return ((bitField5_ & 0x00002000) != 0);
   }
   /**
    * <pre>
@@ -6639,7 +6678,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasWebpageView() {
-    return ((bitField5_ & 0x00002000) != 0);
+    return ((bitField5_ & 0x00004000) != 0);
   }
   /**
    * <pre>
@@ -6677,7 +6716,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLeadFormSubmissionData() {
-    return ((bitField5_ & 0x00004000) != 0);
+    return ((bitField5_ & 0x00008000) != 0);
   }
   /**
    * <pre>
@@ -6715,7 +6754,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLocalServicesLead() {
-    return ((bitField5_ & 0x00008000) != 0);
+    return ((bitField5_ & 0x00010000) != 0);
   }
   /**
    * <pre>
@@ -6753,7 +6792,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLocalServicesLeadConversation() {
-    return ((bitField5_ & 0x00010000) != 0);
+    return ((bitField5_ & 0x00020000) != 0);
   }
   /**
    * <pre>
@@ -6791,7 +6830,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLiftMeasurementConfig() {
-    return ((bitField5_ & 0x00020000) != 0);
+    return ((bitField5_ & 0x00040000) != 0);
   }
   /**
    * <pre>
@@ -6829,7 +6868,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLiftMeasurementAgeRange() {
-    return ((bitField5_ & 0x00040000) != 0);
+    return ((bitField5_ & 0x00080000) != 0);
   }
   /**
    * <pre>
@@ -6867,7 +6906,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLiftMeasurementGender() {
-    return ((bitField5_ & 0x00080000) != 0);
+    return ((bitField5_ & 0x00100000) != 0);
   }
   /**
    * <pre>
@@ -6905,7 +6944,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLiftMeasurementDevice() {
-    return ((bitField5_ & 0x00100000) != 0);
+    return ((bitField5_ & 0x00200000) != 0);
   }
   /**
    * <pre>
@@ -6943,7 +6982,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLiftMeasurementCampaign() {
-    return ((bitField5_ & 0x00200000) != 0);
+    return ((bitField5_ & 0x00400000) != 0);
   }
   /**
    * <pre>
@@ -6981,7 +7020,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLiftMeasurementVideo() {
-    return ((bitField5_ & 0x00400000) != 0);
+    return ((bitField5_ & 0x00800000) != 0);
   }
   /**
    * <pre>
@@ -7019,7 +7058,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasLiftMeasurementFlight() {
-    return ((bitField5_ & 0x00800000) != 0);
+    return ((bitField5_ & 0x01000000) != 0);
   }
   /**
    * <pre>
@@ -7057,7 +7096,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasSearchLiftKeywordBundle() {
-    return ((bitField5_ & 0x01000000) != 0);
+    return ((bitField5_ & 0x02000000) != 0);
   }
   /**
    * <pre>
@@ -7095,7 +7134,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasAndroidPrivacySharedKeyGoogleAdGroup() {
-    return ((bitField5_ & 0x02000000) != 0);
+    return ((bitField5_ & 0x04000000) != 0);
   }
   /**
    * <pre>
@@ -7133,7 +7172,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasAndroidPrivacySharedKeyGoogleCampaign() {
-    return ((bitField5_ & 0x04000000) != 0);
+    return ((bitField5_ & 0x08000000) != 0);
   }
   /**
    * <pre>
@@ -7171,7 +7210,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasAndroidPrivacySharedKeyGoogleNetworkType() {
-    return ((bitField5_ & 0x08000000) != 0);
+    return ((bitField5_ & 0x10000000) != 0);
   }
   /**
    * <pre>
@@ -7209,7 +7248,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasYouTubeVideoUpload() {
-    return ((bitField5_ & 0x10000000) != 0);
+    return ((bitField5_ & 0x20000000) != 0);
   }
   /**
    * <pre>
@@ -7247,7 +7286,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasAppliedIncentive() {
-    return ((bitField5_ & 0x20000000) != 0);
+    return ((bitField5_ & 0x40000000) != 0);
   }
   /**
    * <pre>
@@ -7285,7 +7324,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasMetrics() {
-    return ((bitField5_ & 0x40000000) != 0);
+    return ((bitField5_ & 0x80000000) != 0);
   }
   /**
    * <pre>
@@ -7323,7 +7362,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasSegments() {
-    return ((bitField5_ & 0x80000000) != 0);
+    return ((bitField6_ & 0x00000001) != 0);
   }
   /**
    * <pre>
@@ -7372,7 +7411,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x00000010) != 0)) {
       output.writeMessage(3, getAdGroup());
     }
-    if (((bitField5_ & 0x40000000) != 0)) {
+    if (((bitField5_ & 0x80000000) != 0)) {
       output.writeMessage(4, getMetrics());
     }
     if (((bitField0_ & 0x00000020) != 0)) {
@@ -7393,7 +7432,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField3_ & 0x00040000) != 0)) {
       output.writeMessage(21, getKeywordView());
     }
-    if (((bitField4_ & 0x00100000) != 0)) {
+    if (((bitField4_ & 0x00200000) != 0)) {
       output.writeMessage(22, getRecommendation());
     }
     if (((bitField3_ & 0x00000200) != 0)) {
@@ -7408,16 +7447,16 @@ private static final long serialVersionUID = 0L;
     if (((bitField1_ & 0x00080000) != 0)) {
       output.writeMessage(26, getCampaignBidModifier());
     }
-    if (((bitField4_ & 0x01000000) != 0)) {
+    if (((bitField4_ & 0x02000000) != 0)) {
       output.writeMessage(27, getSharedSet());
     }
-    if (((bitField4_ & 0x00800000) != 0)) {
+    if (((bitField4_ & 0x01000000) != 0)) {
       output.writeMessage(29, getSharedCriterion());
     }
     if (((bitField1_ & 0x20000000) != 0)) {
       output.writeMessage(30, getCampaignSharedSet());
     }
-    if (((bitField5_ & 0x00000400) != 0)) {
+    if (((bitField5_ & 0x00000800) != 0)) {
       output.writeMessage(31, getTopicConstant());
     }
     if (((bitField3_ & 0x00080000) != 0)) {
@@ -7432,10 +7471,10 @@ private static final long serialVersionUID = 0L;
     if (((bitField2_ & 0x00000004) != 0)) {
       output.writeMessage(37, getChangeStatus());
     }
-    if (((bitField5_ & 0x00000040) != 0)) {
+    if (((bitField5_ & 0x00000080) != 0)) {
       output.writeMessage(38, getUserList());
     }
-    if (((bitField5_ & 0x00000800) != 0)) {
+    if (((bitField5_ & 0x00001000) != 0)) {
       output.writeMessage(39, getVideo());
     }
     if (((bitField3_ & 0x00000100) != 0)) {
@@ -7450,7 +7489,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x00000002) != 0)) {
       output.writeMessage(43, getAccountBudgetProposal());
     }
-    if (((bitField4_ & 0x80000000) != 0)) {
+    if (((bitField5_ & 0x00000001) != 0)) {
       output.writeMessage(44, getTopicView());
     }
     if (((bitField4_ & 0x00002000) != 0)) {
@@ -7474,7 +7513,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField3_ & 0x40000000) != 0)) {
       output.writeMessage(53, getManagedPlacementView());
     }
-    if (((bitField4_ & 0x00020000) != 0)) {
+    if (((bitField4_ & 0x00040000) != 0)) {
       output.writeMessage(54, getProductGroupView());
     }
     if (((bitField3_ & 0x08000000) != 0)) {
@@ -7483,10 +7522,10 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x00001000) != 0)) {
       output.writeMessage(57, getAdGroupAudienceView());
     }
-    if (((bitField5_ & 0x00000010) != 0)) {
+    if (((bitField5_ & 0x00000020) != 0)) {
       output.writeMessage(59, getUserInterest());
     }
-    if (((bitField5_ & 0x00000200) != 0)) {
+    if (((bitField5_ & 0x00000400) != 0)) {
       output.writeMessage(60, getRemarketingAction());
     }
     if (((bitField2_ & 0x00200000) != 0)) {
@@ -7498,7 +7537,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField1_ & 0x80000000) != 0)) {
       output.writeMessage(66, getCarrierConstant());
     }
-    if (((bitField4_ & 0x00400000) != 0)) {
+    if (((bitField4_ & 0x00800000) != 0)) {
       output.writeMessage(68, getSearchTermView());
     }
     if (((bitField1_ & 0x00040000) != 0)) {
@@ -7531,7 +7570,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField4_ & 0x00000020) != 0)) {
       output.writeMessage(98, getMobileDeviceConstant());
     }
-    if (((bitField5_ & 0x80000000) != 0)) {
+    if (((bitField6_ & 0x00000001) != 0)) {
       output.writeMessage(102, getSegments());
     }
     if (((bitField2_ & 0x00000020) != 0)) {
@@ -7558,7 +7597,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x00080000) != 0)) {
       output.writeMessage(115, getAdGroupLabel());
     }
-    if (((bitField4_ & 0x04000000) != 0)) {
+    if (((bitField4_ & 0x08000000) != 0)) {
       output.writeMessage(117, getShoppingPerformanceView());
     }
     if (((bitField3_ & 0x00000002) != 0)) {
@@ -7603,13 +7642,13 @@ private static final long serialVersionUID = 0L;
     if (((bitField3_ & 0x00000010) != 0)) {
       output.writeMessage(132, getDistanceView());
     }
-    if (((bitField5_ & 0x00000004) != 0)) {
+    if (((bitField5_ & 0x00000008) != 0)) {
       output.writeMessage(133, getExperiment());
     }
     if (((bitField2_ & 0x00000800) != 0)) {
       output.writeMessage(134, getCurrencyConstant());
     }
-    if (((bitField5_ & 0x00000100) != 0)) {
+    if (((bitField5_ & 0x00000200) != 0)) {
       output.writeMessage(135, getUserLocationView());
     }
     if (((bitField4_ & 0x00000200) != 0)) {
@@ -7633,7 +7672,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x00000004) != 0)) {
       output.writeMessage(143, getAccountLink());
     }
-    if (((bitField4_ & 0x40000000) != 0)) {
+    if (((bitField4_ & 0x80000000) != 0)) {
       output.writeMessage(144, getThirdPartyAppAnalyticsLink());
     }
     if (((bitField2_ & 0x00000002) != 0)) {
@@ -7675,10 +7714,10 @@ private static final long serialVersionUID = 0L;
     if (((bitField1_ & 0x00000200) != 0)) {
       output.writeMessage(160, getBiddingSeasonalityAdjustment());
     }
-    if (((bitField5_ & 0x00000020) != 0)) {
+    if (((bitField5_ & 0x00000040) != 0)) {
       output.writeMessage(161, getLifeEvent());
     }
-    if (((bitField5_ & 0x00002000) != 0)) {
+    if (((bitField5_ & 0x00004000) != 0)) {
       output.writeMessage(162, getWebpageView());
     }
     if (((bitField3_ & 0x01000000) != 0)) {
@@ -7693,7 +7732,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField3_ & 0x00000004) != 0)) {
       output.writeMessage(166, getDetailedDemographic());
     }
-    if (((bitField4_ & 0x02000000) != 0)) {
+    if (((bitField4_ & 0x04000000) != 0)) {
       output.writeMessage(167, getSmartCampaignSetting());
     }
     if (((bitField0_ & 0x08000000) != 0)) {
@@ -7702,7 +7741,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField2_ & 0x00080000) != 0)) {
       output.writeMessage(169, getAccessibleBiddingStrategy());
     }
-    if (((bitField4_ & 0x10000000) != 0)) {
+    if (((bitField4_ & 0x20000000) != 0)) {
       output.writeMessage(170, getSmartCampaignSearchTermView());
     }
     if (((bitField1_ & 0x00000008) != 0)) {
@@ -7738,7 +7777,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField1_ & 0x00000001) != 0)) {
       output.writeMessage(182, getAssetGroupListingGroupFilter());
     }
-    if (((bitField5_ & 0x00000008) != 0)) {
+    if (((bitField5_ & 0x00000010) != 0)) {
       output.writeMessage(183, getExperimentArm());
     }
     if (((bitField2_ & 0x00100000) != 0)) {
@@ -7765,13 +7804,13 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x80000000) != 0)) {
       output.writeMessage(191, getAssetGroupSignal());
     }
-    if (((bitField5_ & 0x00004000) != 0)) {
+    if (((bitField5_ & 0x00008000) != 0)) {
       output.writeMessage(192, getLeadFormSubmissionData());
     }
     if (((bitField0_ & 0x00000040) != 0)) {
       output.writeMessage(193, getAdGroupAdAssetCombinationView());
     }
-    if (((bitField4_ & 0x00040000) != 0)) {
+    if (((bitField4_ & 0x00080000) != 0)) {
       output.writeMessage(194, getProductLink());
     }
     if (((bitField2_ & 0x00020000) != 0)) {
@@ -7783,16 +7822,16 @@ private static final long serialVersionUID = 0L;
     if (((bitField1_ & 0x00000040) != 0)) {
       output.writeMessage(197, getAssetSetTypeView());
     }
-    if (((bitField4_ & 0x00004000) != 0)) {
+    if (((bitField4_ & 0x00008000) != 0)) {
       output.writeMessage(198, getPerStoreView());
     }
     if (((bitField1_ & 0x00000004) != 0)) {
       output.writeMessage(199, getAssetGroupTopCombinationView());
     }
-    if (((bitField5_ & 0x00000002) != 0)) {
+    if (((bitField5_ & 0x00000004) != 0)) {
       output.writeMessage(200, getTravelActivityPerformanceView());
     }
-    if (((bitField5_ & 0x00000001) != 0)) {
+    if (((bitField5_ & 0x00000002) != 0)) {
       output.writeMessage(201, getTravelActivityGroupView());
     }
     if (((bitField4_ & 0x00001000) != 0)) {
@@ -7804,34 +7843,34 @@ private static final long serialVersionUID = 0L;
     if (((bitField2_ & 0x08000000) != 0)) {
       output.writeMessage(205, getCustomerSearchTermInsight());
     }
-    if (((bitField4_ & 0x00010000) != 0)) {
+    if (((bitField4_ & 0x00020000) != 0)) {
       output.writeMessage(208, getProductCategoryConstant());
     }
-    if (((bitField4_ & 0x00080000) != 0)) {
+    if (((bitField4_ & 0x00100000) != 0)) {
       output.writeMessage(209, getProductLinkInvitation());
     }
-    if (((bitField5_ & 0x00008000) != 0)) {
+    if (((bitField5_ & 0x00010000) != 0)) {
       output.writeMessage(210, getLocalServicesLead());
     }
     if (((bitField4_ & 0x00000008) != 0)) {
       output.writeMessage(211, getLocalServicesVerificationArtifact());
     }
-    if (((bitField5_ & 0x00010000) != 0)) {
+    if (((bitField5_ & 0x00020000) != 0)) {
       output.writeMessage(214, getLocalServicesLeadConversation());
     }
     if (((bitField4_ & 0x00000080) != 0)) {
       output.writeMessage(216, getOfflineConversionUploadClientSummary());
     }
-    if (((bitField5_ & 0x02000000) != 0)) {
+    if (((bitField5_ & 0x04000000) != 0)) {
       output.writeMessage(217, getAndroidPrivacySharedKeyGoogleAdGroup());
     }
-    if (((bitField5_ & 0x04000000) != 0)) {
+    if (((bitField5_ & 0x08000000) != 0)) {
       output.writeMessage(218, getAndroidPrivacySharedKeyGoogleCampaign());
     }
-    if (((bitField5_ & 0x08000000) != 0)) {
+    if (((bitField5_ & 0x10000000) != 0)) {
       output.writeMessage(219, getAndroidPrivacySharedKeyGoogleNetworkType());
     }
-    if (((bitField4_ & 0x00200000) != 0)) {
+    if (((bitField4_ & 0x00400000) != 0)) {
       output.writeMessage(220, getRecommendationSubscription());
     }
     if (((bitField2_ & 0x00000001) != 0)) {
@@ -7846,10 +7885,10 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x20000000) != 0)) {
       output.writeMessage(224, getCampaignAggregateAssetView());
     }
-    if (((bitField5_ & 0x00000080) != 0)) {
+    if (((bitField5_ & 0x00000100) != 0)) {
       output.writeMessage(225, getUserListCustomerType());
     }
-    if (((bitField4_ & 0x08000000) != 0)) {
+    if (((bitField4_ & 0x10000000) != 0)) {
       output.writeMessage(226, getShoppingProduct());
     }
     if (((bitField0_ & 0x00000008) != 0)) {
@@ -7864,7 +7903,7 @@ private static final long serialVersionUID = 0L;
     if (((bitField4_ & 0x00000001) != 0)) {
       output.writeMessage(232, getContentCriterionView());
     }
-    if (((bitField4_ & 0x00008000) != 0)) {
+    if (((bitField4_ & 0x00010000) != 0)) {
       output.writeMessage(233, getPerformanceMaxPlacementView());
     }
     if (((bitField1_ & 0x02000000) != 0)) {
@@ -7891,13 +7930,13 @@ private static final long serialVersionUID = 0L;
     if (((bitField1_ & 0x10000000) != 0)) {
       output.writeMessage(243, getCampaignSearchTermView());
     }
-    if (((bitField4_ & 0x20000000) != 0)) {
+    if (((bitField4_ & 0x40000000) != 0)) {
       output.writeMessage(244, getTargetingExpansionView());
     }
-    if (((bitField5_ & 0x10000000) != 0)) {
+    if (((bitField5_ & 0x20000000) != 0)) {
       output.writeMessage(245, getYouTubeVideoUpload());
     }
-    if (((bitField5_ & 0x20000000) != 0)) {
+    if (((bitField5_ & 0x40000000) != 0)) {
       output.writeMessage(246, getAppliedIncentive());
     }
     if (((bitField0_ & 0x00000080) != 0)) {
@@ -7906,38 +7945,41 @@ private static final long serialVersionUID = 0L;
     if (((bitField3_ & 0x80000000) != 0)) {
       output.writeMessage(248, getMatchedLocationInterestView());
     }
-    if (((bitField5_ & 0x00001000) != 0)) {
+    if (((bitField5_ & 0x00002000) != 0)) {
       output.writeMessage(250, getVideoEnhancement());
     }
-    if (((bitField5_ & 0x00020000) != 0)) {
+    if (((bitField5_ & 0x00040000) != 0)) {
       output.writeMessage(251, getLiftMeasurementConfig());
     }
-    if (((bitField5_ & 0x00040000) != 0)) {
+    if (((bitField5_ & 0x00080000) != 0)) {
       output.writeMessage(260, getLiftMeasurementAgeRange());
     }
-    if (((bitField5_ & 0x00080000) != 0)) {
+    if (((bitField5_ & 0x00100000) != 0)) {
       output.writeMessage(261, getLiftMeasurementGender());
     }
-    if (((bitField5_ & 0x00100000) != 0)) {
+    if (((bitField5_ & 0x00200000) != 0)) {
       output.writeMessage(262, getLiftMeasurementDevice());
     }
-    if (((bitField5_ & 0x00200000) != 0)) {
+    if (((bitField5_ & 0x00400000) != 0)) {
       output.writeMessage(263, getLiftMeasurementCampaign());
     }
-    if (((bitField5_ & 0x00400000) != 0)) {
+    if (((bitField5_ & 0x00800000) != 0)) {
       output.writeMessage(264, getLiftMeasurementVideo());
     }
     if (((bitField4_ & 0x00000040) != 0)) {
       output.writeMessage(265, getMultiPartyAuthReview());
     }
-    if (((bitField5_ & 0x00800000) != 0)) {
+    if (((bitField5_ & 0x01000000) != 0)) {
       output.writeMessage(266, getLiftMeasurementFlight());
     }
-    if (((bitField5_ & 0x01000000) != 0)) {
+    if (((bitField5_ & 0x02000000) != 0)) {
       output.writeMessage(267, getSearchLiftKeywordBundle());
     }
     if (((bitField2_ & 0x00040000) != 0)) {
       output.writeMessage(268, getCustomerBudgetNetworkSetting());
+    }
+    if (((bitField4_ & 0x00004000) != 0)) {
+      output.writeMessage(270, getPartnerMatchUserListView());
     }
     getUnknownFields().writeTo(output);
   }
@@ -7960,7 +8002,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getAdGroup());
     }
-    if (((bitField5_ & 0x40000000) != 0)) {
+    if (((bitField5_ & 0x80000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(4, getMetrics());
     }
@@ -7988,7 +8030,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(21, getKeywordView());
     }
-    if (((bitField4_ & 0x00100000) != 0)) {
+    if (((bitField4_ & 0x00200000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(22, getRecommendation());
     }
@@ -8008,11 +8050,11 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(26, getCampaignBidModifier());
     }
-    if (((bitField4_ & 0x01000000) != 0)) {
+    if (((bitField4_ & 0x02000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(27, getSharedSet());
     }
-    if (((bitField4_ & 0x00800000) != 0)) {
+    if (((bitField4_ & 0x01000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(29, getSharedCriterion());
     }
@@ -8020,7 +8062,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(30, getCampaignSharedSet());
     }
-    if (((bitField5_ & 0x00000400) != 0)) {
+    if (((bitField5_ & 0x00000800) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(31, getTopicConstant());
     }
@@ -8040,11 +8082,11 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(37, getChangeStatus());
     }
-    if (((bitField5_ & 0x00000040) != 0)) {
+    if (((bitField5_ & 0x00000080) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(38, getUserList());
     }
-    if (((bitField5_ & 0x00000800) != 0)) {
+    if (((bitField5_ & 0x00001000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(39, getVideo());
     }
@@ -8064,7 +8106,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(43, getAccountBudgetProposal());
     }
-    if (((bitField4_ & 0x80000000) != 0)) {
+    if (((bitField5_ & 0x00000001) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(44, getTopicView());
     }
@@ -8096,7 +8138,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(53, getManagedPlacementView());
     }
-    if (((bitField4_ & 0x00020000) != 0)) {
+    if (((bitField4_ & 0x00040000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(54, getProductGroupView());
     }
@@ -8108,11 +8150,11 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(57, getAdGroupAudienceView());
     }
-    if (((bitField5_ & 0x00000010) != 0)) {
+    if (((bitField5_ & 0x00000020) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(59, getUserInterest());
     }
-    if (((bitField5_ & 0x00000200) != 0)) {
+    if (((bitField5_ & 0x00000400) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(60, getRemarketingAction());
     }
@@ -8128,7 +8170,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(66, getCarrierConstant());
     }
-    if (((bitField4_ & 0x00400000) != 0)) {
+    if (((bitField4_ & 0x00800000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(68, getSearchTermView());
     }
@@ -8172,7 +8214,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(98, getMobileDeviceConstant());
     }
-    if (((bitField5_ & 0x80000000) != 0)) {
+    if (((bitField6_ & 0x00000001) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(102, getSegments());
     }
@@ -8208,7 +8250,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(115, getAdGroupLabel());
     }
-    if (((bitField4_ & 0x04000000) != 0)) {
+    if (((bitField4_ & 0x08000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(117, getShoppingPerformanceView());
     }
@@ -8268,7 +8310,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(132, getDistanceView());
     }
-    if (((bitField5_ & 0x00000004) != 0)) {
+    if (((bitField5_ & 0x00000008) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(133, getExperiment());
     }
@@ -8276,7 +8318,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(134, getCurrencyConstant());
     }
-    if (((bitField5_ & 0x00000100) != 0)) {
+    if (((bitField5_ & 0x00000200) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(135, getUserLocationView());
     }
@@ -8308,7 +8350,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(143, getAccountLink());
     }
-    if (((bitField4_ & 0x40000000) != 0)) {
+    if (((bitField4_ & 0x80000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(144, getThirdPartyAppAnalyticsLink());
     }
@@ -8364,11 +8406,11 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(160, getBiddingSeasonalityAdjustment());
     }
-    if (((bitField5_ & 0x00000020) != 0)) {
+    if (((bitField5_ & 0x00000040) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(161, getLifeEvent());
     }
-    if (((bitField5_ & 0x00002000) != 0)) {
+    if (((bitField5_ & 0x00004000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(162, getWebpageView());
     }
@@ -8388,7 +8430,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(166, getDetailedDemographic());
     }
-    if (((bitField4_ & 0x02000000) != 0)) {
+    if (((bitField4_ & 0x04000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(167, getSmartCampaignSetting());
     }
@@ -8400,7 +8442,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(169, getAccessibleBiddingStrategy());
     }
-    if (((bitField4_ & 0x10000000) != 0)) {
+    if (((bitField4_ & 0x20000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(170, getSmartCampaignSearchTermView());
     }
@@ -8448,7 +8490,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(182, getAssetGroupListingGroupFilter());
     }
-    if (((bitField5_ & 0x00000008) != 0)) {
+    if (((bitField5_ & 0x00000010) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(183, getExperimentArm());
     }
@@ -8484,7 +8526,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(191, getAssetGroupSignal());
     }
-    if (((bitField5_ & 0x00004000) != 0)) {
+    if (((bitField5_ & 0x00008000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(192, getLeadFormSubmissionData());
     }
@@ -8492,7 +8534,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(193, getAdGroupAdAssetCombinationView());
     }
-    if (((bitField4_ & 0x00040000) != 0)) {
+    if (((bitField4_ & 0x00080000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(194, getProductLink());
     }
@@ -8508,7 +8550,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(197, getAssetSetTypeView());
     }
-    if (((bitField4_ & 0x00004000) != 0)) {
+    if (((bitField4_ & 0x00008000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(198, getPerStoreView());
     }
@@ -8516,11 +8558,11 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(199, getAssetGroupTopCombinationView());
     }
-    if (((bitField5_ & 0x00000002) != 0)) {
+    if (((bitField5_ & 0x00000004) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(200, getTravelActivityPerformanceView());
     }
-    if (((bitField5_ & 0x00000001) != 0)) {
+    if (((bitField5_ & 0x00000002) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(201, getTravelActivityGroupView());
     }
@@ -8536,15 +8578,15 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(205, getCustomerSearchTermInsight());
     }
-    if (((bitField4_ & 0x00010000) != 0)) {
+    if (((bitField4_ & 0x00020000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(208, getProductCategoryConstant());
     }
-    if (((bitField4_ & 0x00080000) != 0)) {
+    if (((bitField4_ & 0x00100000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(209, getProductLinkInvitation());
     }
-    if (((bitField5_ & 0x00008000) != 0)) {
+    if (((bitField5_ & 0x00010000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(210, getLocalServicesLead());
     }
@@ -8552,7 +8594,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(211, getLocalServicesVerificationArtifact());
     }
-    if (((bitField5_ & 0x00010000) != 0)) {
+    if (((bitField5_ & 0x00020000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(214, getLocalServicesLeadConversation());
     }
@@ -8560,19 +8602,19 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(216, getOfflineConversionUploadClientSummary());
     }
-    if (((bitField5_ & 0x02000000) != 0)) {
+    if (((bitField5_ & 0x04000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(217, getAndroidPrivacySharedKeyGoogleAdGroup());
     }
-    if (((bitField5_ & 0x04000000) != 0)) {
+    if (((bitField5_ & 0x08000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(218, getAndroidPrivacySharedKeyGoogleCampaign());
     }
-    if (((bitField5_ & 0x08000000) != 0)) {
+    if (((bitField5_ & 0x10000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(219, getAndroidPrivacySharedKeyGoogleNetworkType());
     }
-    if (((bitField4_ & 0x00200000) != 0)) {
+    if (((bitField4_ & 0x00400000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(220, getRecommendationSubscription());
     }
@@ -8592,11 +8634,11 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(224, getCampaignAggregateAssetView());
     }
-    if (((bitField5_ & 0x00000080) != 0)) {
+    if (((bitField5_ & 0x00000100) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(225, getUserListCustomerType());
     }
-    if (((bitField4_ & 0x08000000) != 0)) {
+    if (((bitField4_ & 0x10000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(226, getShoppingProduct());
     }
@@ -8616,7 +8658,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(232, getContentCriterionView());
     }
-    if (((bitField4_ & 0x00008000) != 0)) {
+    if (((bitField4_ & 0x00010000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(233, getPerformanceMaxPlacementView());
     }
@@ -8652,15 +8694,15 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(243, getCampaignSearchTermView());
     }
-    if (((bitField4_ & 0x20000000) != 0)) {
+    if (((bitField4_ & 0x40000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(244, getTargetingExpansionView());
     }
-    if (((bitField5_ & 0x10000000) != 0)) {
+    if (((bitField5_ & 0x20000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(245, getYouTubeVideoUpload());
     }
-    if (((bitField5_ & 0x20000000) != 0)) {
+    if (((bitField5_ & 0x40000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(246, getAppliedIncentive());
     }
@@ -8672,31 +8714,31 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(248, getMatchedLocationInterestView());
     }
-    if (((bitField5_ & 0x00001000) != 0)) {
+    if (((bitField5_ & 0x00002000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(250, getVideoEnhancement());
     }
-    if (((bitField5_ & 0x00020000) != 0)) {
+    if (((bitField5_ & 0x00040000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(251, getLiftMeasurementConfig());
     }
-    if (((bitField5_ & 0x00040000) != 0)) {
+    if (((bitField5_ & 0x00080000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(260, getLiftMeasurementAgeRange());
     }
-    if (((bitField5_ & 0x00080000) != 0)) {
+    if (((bitField5_ & 0x00100000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(261, getLiftMeasurementGender());
     }
-    if (((bitField5_ & 0x00100000) != 0)) {
+    if (((bitField5_ & 0x00200000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(262, getLiftMeasurementDevice());
     }
-    if (((bitField5_ & 0x00200000) != 0)) {
+    if (((bitField5_ & 0x00400000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(263, getLiftMeasurementCampaign());
     }
-    if (((bitField5_ & 0x00400000) != 0)) {
+    if (((bitField5_ & 0x00800000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(264, getLiftMeasurementVideo());
     }
@@ -8704,17 +8746,21 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(265, getMultiPartyAuthReview());
     }
-    if (((bitField5_ & 0x00800000) != 0)) {
+    if (((bitField5_ & 0x01000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(266, getLiftMeasurementFlight());
     }
-    if (((bitField5_ & 0x01000000) != 0)) {
+    if (((bitField5_ & 0x02000000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(267, getSearchLiftKeywordBundle());
     }
     if (((bitField2_ & 0x00040000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(268, getCustomerBudgetNetworkSetting());
+    }
+    if (((bitField4_ & 0x00004000) != 0)) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(270, getPartnerMatchUserListView());
     }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
@@ -9440,6 +9486,11 @@ private static final long serialVersionUID = 0L;
     if (hasParentalStatusView()) {
       if (!getParentalStatusView()
           .equals(other.getParentalStatusView())) return false;
+    }
+    if (hasPartnerMatchUserListView() != other.hasPartnerMatchUserListView()) return false;
+    if (hasPartnerMatchUserListView()) {
+      if (!getPartnerMatchUserListView()
+          .equals(other.getPartnerMatchUserListView())) return false;
     }
     if (hasPerStoreView() != other.hasPerStoreView()) return false;
     if (hasPerStoreView()) {
@@ -10270,6 +10321,10 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + PARENTAL_STATUS_VIEW_FIELD_NUMBER;
       hash = (53 * hash) + getParentalStatusView().hashCode();
     }
+    if (hasPartnerMatchUserListView()) {
+      hash = (37 * hash) + PARTNER_MATCH_USER_LIST_VIEW_FIELD_NUMBER;
+      hash = (53 * hash) + getPartnerMatchUserListView().hashCode();
+    }
     if (hasPerStoreView()) {
       hash = (37 * hash) + PER_STORE_VIEW_FIELD_NUMBER;
       hash = (53 * hash) + getPerStoreView().hashCode();
@@ -10746,6 +10801,7 @@ private static final long serialVersionUID = 0L;
         internalGetPaidOrganicSearchTermViewFieldBuilder();
         internalGetQualifyingQuestionFieldBuilder();
         internalGetParentalStatusViewFieldBuilder();
+        internalGetPartnerMatchUserListViewFieldBuilder();
         internalGetPerStoreViewFieldBuilder();
         internalGetPerformanceMaxPlacementViewFieldBuilder();
         internalGetProductCategoryConstantFieldBuilder();
@@ -10807,6 +10863,7 @@ private static final long serialVersionUID = 0L;
       bitField3_ = 0;
       bitField4_ = 0;
       bitField5_ = 0;
+      bitField6_ = 0;
       accountBudget_ = null;
       if (accountBudgetBuilder_ != null) {
         accountBudgetBuilder_.dispose();
@@ -11517,6 +11574,11 @@ private static final long serialVersionUID = 0L;
         parentalStatusViewBuilder_.dispose();
         parentalStatusViewBuilder_ = null;
       }
+      partnerMatchUserListView_ = null;
+      if (partnerMatchUserListViewBuilder_ != null) {
+        partnerMatchUserListViewBuilder_.dispose();
+        partnerMatchUserListViewBuilder_ = null;
+      }
       perStoreView_ = null;
       if (perStoreViewBuilder_ != null) {
         perStoreViewBuilder_.dispose();
@@ -11799,6 +11861,7 @@ private static final long serialVersionUID = 0L;
       if (bitField3_ != 0) { buildPartial3(result); }
       if (bitField4_ != 0) { buildPartial4(result); }
       if (bitField5_ != 0) { buildPartial5(result); }
+      if (bitField6_ != 0) { buildPartial6(result); }
       onBuilt();
       return result;
     }
@@ -12683,111 +12746,111 @@ private static final long serialVersionUID = 0L;
         to_bitField4_ |= 0x00002000;
       }
       if (((from_bitField4_ & 0x00004000) != 0)) {
-        result.perStoreView_ = perStoreViewBuilder_ == null
-            ? perStoreView_
-            : perStoreViewBuilder_.build();
+        result.partnerMatchUserListView_ = partnerMatchUserListViewBuilder_ == null
+            ? partnerMatchUserListView_
+            : partnerMatchUserListViewBuilder_.build();
         to_bitField4_ |= 0x00004000;
       }
       if (((from_bitField4_ & 0x00008000) != 0)) {
-        result.performanceMaxPlacementView_ = performanceMaxPlacementViewBuilder_ == null
-            ? performanceMaxPlacementView_
-            : performanceMaxPlacementViewBuilder_.build();
+        result.perStoreView_ = perStoreViewBuilder_ == null
+            ? perStoreView_
+            : perStoreViewBuilder_.build();
         to_bitField4_ |= 0x00008000;
       }
       if (((from_bitField4_ & 0x00010000) != 0)) {
-        result.productCategoryConstant_ = productCategoryConstantBuilder_ == null
-            ? productCategoryConstant_
-            : productCategoryConstantBuilder_.build();
+        result.performanceMaxPlacementView_ = performanceMaxPlacementViewBuilder_ == null
+            ? performanceMaxPlacementView_
+            : performanceMaxPlacementViewBuilder_.build();
         to_bitField4_ |= 0x00010000;
       }
       if (((from_bitField4_ & 0x00020000) != 0)) {
-        result.productGroupView_ = productGroupViewBuilder_ == null
-            ? productGroupView_
-            : productGroupViewBuilder_.build();
+        result.productCategoryConstant_ = productCategoryConstantBuilder_ == null
+            ? productCategoryConstant_
+            : productCategoryConstantBuilder_.build();
         to_bitField4_ |= 0x00020000;
       }
       if (((from_bitField4_ & 0x00040000) != 0)) {
-        result.productLink_ = productLinkBuilder_ == null
-            ? productLink_
-            : productLinkBuilder_.build();
+        result.productGroupView_ = productGroupViewBuilder_ == null
+            ? productGroupView_
+            : productGroupViewBuilder_.build();
         to_bitField4_ |= 0x00040000;
       }
       if (((from_bitField4_ & 0x00080000) != 0)) {
-        result.productLinkInvitation_ = productLinkInvitationBuilder_ == null
-            ? productLinkInvitation_
-            : productLinkInvitationBuilder_.build();
+        result.productLink_ = productLinkBuilder_ == null
+            ? productLink_
+            : productLinkBuilder_.build();
         to_bitField4_ |= 0x00080000;
       }
       if (((from_bitField4_ & 0x00100000) != 0)) {
-        result.recommendation_ = recommendationBuilder_ == null
-            ? recommendation_
-            : recommendationBuilder_.build();
+        result.productLinkInvitation_ = productLinkInvitationBuilder_ == null
+            ? productLinkInvitation_
+            : productLinkInvitationBuilder_.build();
         to_bitField4_ |= 0x00100000;
       }
       if (((from_bitField4_ & 0x00200000) != 0)) {
-        result.recommendationSubscription_ = recommendationSubscriptionBuilder_ == null
-            ? recommendationSubscription_
-            : recommendationSubscriptionBuilder_.build();
+        result.recommendation_ = recommendationBuilder_ == null
+            ? recommendation_
+            : recommendationBuilder_.build();
         to_bitField4_ |= 0x00200000;
       }
       if (((from_bitField4_ & 0x00400000) != 0)) {
-        result.searchTermView_ = searchTermViewBuilder_ == null
-            ? searchTermView_
-            : searchTermViewBuilder_.build();
+        result.recommendationSubscription_ = recommendationSubscriptionBuilder_ == null
+            ? recommendationSubscription_
+            : recommendationSubscriptionBuilder_.build();
         to_bitField4_ |= 0x00400000;
       }
       if (((from_bitField4_ & 0x00800000) != 0)) {
-        result.sharedCriterion_ = sharedCriterionBuilder_ == null
-            ? sharedCriterion_
-            : sharedCriterionBuilder_.build();
+        result.searchTermView_ = searchTermViewBuilder_ == null
+            ? searchTermView_
+            : searchTermViewBuilder_.build();
         to_bitField4_ |= 0x00800000;
       }
       if (((from_bitField4_ & 0x01000000) != 0)) {
-        result.sharedSet_ = sharedSetBuilder_ == null
-            ? sharedSet_
-            : sharedSetBuilder_.build();
+        result.sharedCriterion_ = sharedCriterionBuilder_ == null
+            ? sharedCriterion_
+            : sharedCriterionBuilder_.build();
         to_bitField4_ |= 0x01000000;
       }
       if (((from_bitField4_ & 0x02000000) != 0)) {
-        result.smartCampaignSetting_ = smartCampaignSettingBuilder_ == null
-            ? smartCampaignSetting_
-            : smartCampaignSettingBuilder_.build();
+        result.sharedSet_ = sharedSetBuilder_ == null
+            ? sharedSet_
+            : sharedSetBuilder_.build();
         to_bitField4_ |= 0x02000000;
       }
       if (((from_bitField4_ & 0x04000000) != 0)) {
-        result.shoppingPerformanceView_ = shoppingPerformanceViewBuilder_ == null
-            ? shoppingPerformanceView_
-            : shoppingPerformanceViewBuilder_.build();
+        result.smartCampaignSetting_ = smartCampaignSettingBuilder_ == null
+            ? smartCampaignSetting_
+            : smartCampaignSettingBuilder_.build();
         to_bitField4_ |= 0x04000000;
       }
       if (((from_bitField4_ & 0x08000000) != 0)) {
-        result.shoppingProduct_ = shoppingProductBuilder_ == null
-            ? shoppingProduct_
-            : shoppingProductBuilder_.build();
+        result.shoppingPerformanceView_ = shoppingPerformanceViewBuilder_ == null
+            ? shoppingPerformanceView_
+            : shoppingPerformanceViewBuilder_.build();
         to_bitField4_ |= 0x08000000;
       }
       if (((from_bitField4_ & 0x10000000) != 0)) {
-        result.smartCampaignSearchTermView_ = smartCampaignSearchTermViewBuilder_ == null
-            ? smartCampaignSearchTermView_
-            : smartCampaignSearchTermViewBuilder_.build();
+        result.shoppingProduct_ = shoppingProductBuilder_ == null
+            ? shoppingProduct_
+            : shoppingProductBuilder_.build();
         to_bitField4_ |= 0x10000000;
       }
       if (((from_bitField4_ & 0x20000000) != 0)) {
-        result.targetingExpansionView_ = targetingExpansionViewBuilder_ == null
-            ? targetingExpansionView_
-            : targetingExpansionViewBuilder_.build();
+        result.smartCampaignSearchTermView_ = smartCampaignSearchTermViewBuilder_ == null
+            ? smartCampaignSearchTermView_
+            : smartCampaignSearchTermViewBuilder_.build();
         to_bitField4_ |= 0x20000000;
       }
       if (((from_bitField4_ & 0x40000000) != 0)) {
-        result.thirdPartyAppAnalyticsLink_ = thirdPartyAppAnalyticsLinkBuilder_ == null
-            ? thirdPartyAppAnalyticsLink_
-            : thirdPartyAppAnalyticsLinkBuilder_.build();
+        result.targetingExpansionView_ = targetingExpansionViewBuilder_ == null
+            ? targetingExpansionView_
+            : targetingExpansionViewBuilder_.build();
         to_bitField4_ |= 0x40000000;
       }
       if (((from_bitField4_ & 0x80000000) != 0)) {
-        result.topicView_ = topicViewBuilder_ == null
-            ? topicView_
-            : topicViewBuilder_.build();
+        result.thirdPartyAppAnalyticsLink_ = thirdPartyAppAnalyticsLinkBuilder_ == null
+            ? thirdPartyAppAnalyticsLink_
+            : thirdPartyAppAnalyticsLinkBuilder_.build();
         to_bitField4_ |= 0x80000000;
       }
       result.bitField4_ |= to_bitField4_;
@@ -12797,198 +12860,210 @@ private static final long serialVersionUID = 0L;
       int from_bitField5_ = bitField5_;
       int to_bitField5_ = 0;
       if (((from_bitField5_ & 0x00000001) != 0)) {
-        result.travelActivityGroupView_ = travelActivityGroupViewBuilder_ == null
-            ? travelActivityGroupView_
-            : travelActivityGroupViewBuilder_.build();
+        result.topicView_ = topicViewBuilder_ == null
+            ? topicView_
+            : topicViewBuilder_.build();
         to_bitField5_ |= 0x00000001;
       }
       if (((from_bitField5_ & 0x00000002) != 0)) {
-        result.travelActivityPerformanceView_ = travelActivityPerformanceViewBuilder_ == null
-            ? travelActivityPerformanceView_
-            : travelActivityPerformanceViewBuilder_.build();
+        result.travelActivityGroupView_ = travelActivityGroupViewBuilder_ == null
+            ? travelActivityGroupView_
+            : travelActivityGroupViewBuilder_.build();
         to_bitField5_ |= 0x00000002;
       }
       if (((from_bitField5_ & 0x00000004) != 0)) {
-        result.experiment_ = experimentBuilder_ == null
-            ? experiment_
-            : experimentBuilder_.build();
+        result.travelActivityPerformanceView_ = travelActivityPerformanceViewBuilder_ == null
+            ? travelActivityPerformanceView_
+            : travelActivityPerformanceViewBuilder_.build();
         to_bitField5_ |= 0x00000004;
       }
       if (((from_bitField5_ & 0x00000008) != 0)) {
-        result.experimentArm_ = experimentArmBuilder_ == null
-            ? experimentArm_
-            : experimentArmBuilder_.build();
+        result.experiment_ = experimentBuilder_ == null
+            ? experiment_
+            : experimentBuilder_.build();
         to_bitField5_ |= 0x00000008;
       }
       if (((from_bitField5_ & 0x00000010) != 0)) {
-        result.userInterest_ = userInterestBuilder_ == null
-            ? userInterest_
-            : userInterestBuilder_.build();
+        result.experimentArm_ = experimentArmBuilder_ == null
+            ? experimentArm_
+            : experimentArmBuilder_.build();
         to_bitField5_ |= 0x00000010;
       }
       if (((from_bitField5_ & 0x00000020) != 0)) {
-        result.lifeEvent_ = lifeEventBuilder_ == null
-            ? lifeEvent_
-            : lifeEventBuilder_.build();
+        result.userInterest_ = userInterestBuilder_ == null
+            ? userInterest_
+            : userInterestBuilder_.build();
         to_bitField5_ |= 0x00000020;
       }
       if (((from_bitField5_ & 0x00000040) != 0)) {
-        result.userList_ = userListBuilder_ == null
-            ? userList_
-            : userListBuilder_.build();
+        result.lifeEvent_ = lifeEventBuilder_ == null
+            ? lifeEvent_
+            : lifeEventBuilder_.build();
         to_bitField5_ |= 0x00000040;
       }
       if (((from_bitField5_ & 0x00000080) != 0)) {
-        result.userListCustomerType_ = userListCustomerTypeBuilder_ == null
-            ? userListCustomerType_
-            : userListCustomerTypeBuilder_.build();
+        result.userList_ = userListBuilder_ == null
+            ? userList_
+            : userListBuilder_.build();
         to_bitField5_ |= 0x00000080;
       }
       if (((from_bitField5_ & 0x00000100) != 0)) {
-        result.userLocationView_ = userLocationViewBuilder_ == null
-            ? userLocationView_
-            : userLocationViewBuilder_.build();
+        result.userListCustomerType_ = userListCustomerTypeBuilder_ == null
+            ? userListCustomerType_
+            : userListCustomerTypeBuilder_.build();
         to_bitField5_ |= 0x00000100;
       }
       if (((from_bitField5_ & 0x00000200) != 0)) {
-        result.remarketingAction_ = remarketingActionBuilder_ == null
-            ? remarketingAction_
-            : remarketingActionBuilder_.build();
+        result.userLocationView_ = userLocationViewBuilder_ == null
+            ? userLocationView_
+            : userLocationViewBuilder_.build();
         to_bitField5_ |= 0x00000200;
       }
       if (((from_bitField5_ & 0x00000400) != 0)) {
-        result.topicConstant_ = topicConstantBuilder_ == null
-            ? topicConstant_
-            : topicConstantBuilder_.build();
+        result.remarketingAction_ = remarketingActionBuilder_ == null
+            ? remarketingAction_
+            : remarketingActionBuilder_.build();
         to_bitField5_ |= 0x00000400;
       }
       if (((from_bitField5_ & 0x00000800) != 0)) {
-        result.video_ = videoBuilder_ == null
-            ? video_
-            : videoBuilder_.build();
+        result.topicConstant_ = topicConstantBuilder_ == null
+            ? topicConstant_
+            : topicConstantBuilder_.build();
         to_bitField5_ |= 0x00000800;
       }
       if (((from_bitField5_ & 0x00001000) != 0)) {
-        result.videoEnhancement_ = videoEnhancementBuilder_ == null
-            ? videoEnhancement_
-            : videoEnhancementBuilder_.build();
+        result.video_ = videoBuilder_ == null
+            ? video_
+            : videoBuilder_.build();
         to_bitField5_ |= 0x00001000;
       }
       if (((from_bitField5_ & 0x00002000) != 0)) {
-        result.webpageView_ = webpageViewBuilder_ == null
-            ? webpageView_
-            : webpageViewBuilder_.build();
+        result.videoEnhancement_ = videoEnhancementBuilder_ == null
+            ? videoEnhancement_
+            : videoEnhancementBuilder_.build();
         to_bitField5_ |= 0x00002000;
       }
       if (((from_bitField5_ & 0x00004000) != 0)) {
-        result.leadFormSubmissionData_ = leadFormSubmissionDataBuilder_ == null
-            ? leadFormSubmissionData_
-            : leadFormSubmissionDataBuilder_.build();
+        result.webpageView_ = webpageViewBuilder_ == null
+            ? webpageView_
+            : webpageViewBuilder_.build();
         to_bitField5_ |= 0x00004000;
       }
       if (((from_bitField5_ & 0x00008000) != 0)) {
-        result.localServicesLead_ = localServicesLeadBuilder_ == null
-            ? localServicesLead_
-            : localServicesLeadBuilder_.build();
+        result.leadFormSubmissionData_ = leadFormSubmissionDataBuilder_ == null
+            ? leadFormSubmissionData_
+            : leadFormSubmissionDataBuilder_.build();
         to_bitField5_ |= 0x00008000;
       }
       if (((from_bitField5_ & 0x00010000) != 0)) {
-        result.localServicesLeadConversation_ = localServicesLeadConversationBuilder_ == null
-            ? localServicesLeadConversation_
-            : localServicesLeadConversationBuilder_.build();
+        result.localServicesLead_ = localServicesLeadBuilder_ == null
+            ? localServicesLead_
+            : localServicesLeadBuilder_.build();
         to_bitField5_ |= 0x00010000;
       }
       if (((from_bitField5_ & 0x00020000) != 0)) {
-        result.liftMeasurementConfig_ = liftMeasurementConfigBuilder_ == null
-            ? liftMeasurementConfig_
-            : liftMeasurementConfigBuilder_.build();
+        result.localServicesLeadConversation_ = localServicesLeadConversationBuilder_ == null
+            ? localServicesLeadConversation_
+            : localServicesLeadConversationBuilder_.build();
         to_bitField5_ |= 0x00020000;
       }
       if (((from_bitField5_ & 0x00040000) != 0)) {
-        result.liftMeasurementAgeRange_ = liftMeasurementAgeRangeBuilder_ == null
-            ? liftMeasurementAgeRange_
-            : liftMeasurementAgeRangeBuilder_.build();
+        result.liftMeasurementConfig_ = liftMeasurementConfigBuilder_ == null
+            ? liftMeasurementConfig_
+            : liftMeasurementConfigBuilder_.build();
         to_bitField5_ |= 0x00040000;
       }
       if (((from_bitField5_ & 0x00080000) != 0)) {
-        result.liftMeasurementGender_ = liftMeasurementGenderBuilder_ == null
-            ? liftMeasurementGender_
-            : liftMeasurementGenderBuilder_.build();
+        result.liftMeasurementAgeRange_ = liftMeasurementAgeRangeBuilder_ == null
+            ? liftMeasurementAgeRange_
+            : liftMeasurementAgeRangeBuilder_.build();
         to_bitField5_ |= 0x00080000;
       }
       if (((from_bitField5_ & 0x00100000) != 0)) {
-        result.liftMeasurementDevice_ = liftMeasurementDeviceBuilder_ == null
-            ? liftMeasurementDevice_
-            : liftMeasurementDeviceBuilder_.build();
+        result.liftMeasurementGender_ = liftMeasurementGenderBuilder_ == null
+            ? liftMeasurementGender_
+            : liftMeasurementGenderBuilder_.build();
         to_bitField5_ |= 0x00100000;
       }
       if (((from_bitField5_ & 0x00200000) != 0)) {
-        result.liftMeasurementCampaign_ = liftMeasurementCampaignBuilder_ == null
-            ? liftMeasurementCampaign_
-            : liftMeasurementCampaignBuilder_.build();
+        result.liftMeasurementDevice_ = liftMeasurementDeviceBuilder_ == null
+            ? liftMeasurementDevice_
+            : liftMeasurementDeviceBuilder_.build();
         to_bitField5_ |= 0x00200000;
       }
       if (((from_bitField5_ & 0x00400000) != 0)) {
-        result.liftMeasurementVideo_ = liftMeasurementVideoBuilder_ == null
-            ? liftMeasurementVideo_
-            : liftMeasurementVideoBuilder_.build();
+        result.liftMeasurementCampaign_ = liftMeasurementCampaignBuilder_ == null
+            ? liftMeasurementCampaign_
+            : liftMeasurementCampaignBuilder_.build();
         to_bitField5_ |= 0x00400000;
       }
       if (((from_bitField5_ & 0x00800000) != 0)) {
-        result.liftMeasurementFlight_ = liftMeasurementFlightBuilder_ == null
-            ? liftMeasurementFlight_
-            : liftMeasurementFlightBuilder_.build();
+        result.liftMeasurementVideo_ = liftMeasurementVideoBuilder_ == null
+            ? liftMeasurementVideo_
+            : liftMeasurementVideoBuilder_.build();
         to_bitField5_ |= 0x00800000;
       }
       if (((from_bitField5_ & 0x01000000) != 0)) {
-        result.searchLiftKeywordBundle_ = searchLiftKeywordBundleBuilder_ == null
-            ? searchLiftKeywordBundle_
-            : searchLiftKeywordBundleBuilder_.build();
+        result.liftMeasurementFlight_ = liftMeasurementFlightBuilder_ == null
+            ? liftMeasurementFlight_
+            : liftMeasurementFlightBuilder_.build();
         to_bitField5_ |= 0x01000000;
       }
       if (((from_bitField5_ & 0x02000000) != 0)) {
-        result.androidPrivacySharedKeyGoogleAdGroup_ = androidPrivacySharedKeyGoogleAdGroupBuilder_ == null
-            ? androidPrivacySharedKeyGoogleAdGroup_
-            : androidPrivacySharedKeyGoogleAdGroupBuilder_.build();
+        result.searchLiftKeywordBundle_ = searchLiftKeywordBundleBuilder_ == null
+            ? searchLiftKeywordBundle_
+            : searchLiftKeywordBundleBuilder_.build();
         to_bitField5_ |= 0x02000000;
       }
       if (((from_bitField5_ & 0x04000000) != 0)) {
-        result.androidPrivacySharedKeyGoogleCampaign_ = androidPrivacySharedKeyGoogleCampaignBuilder_ == null
-            ? androidPrivacySharedKeyGoogleCampaign_
-            : androidPrivacySharedKeyGoogleCampaignBuilder_.build();
+        result.androidPrivacySharedKeyGoogleAdGroup_ = androidPrivacySharedKeyGoogleAdGroupBuilder_ == null
+            ? androidPrivacySharedKeyGoogleAdGroup_
+            : androidPrivacySharedKeyGoogleAdGroupBuilder_.build();
         to_bitField5_ |= 0x04000000;
       }
       if (((from_bitField5_ & 0x08000000) != 0)) {
-        result.androidPrivacySharedKeyGoogleNetworkType_ = androidPrivacySharedKeyGoogleNetworkTypeBuilder_ == null
-            ? androidPrivacySharedKeyGoogleNetworkType_
-            : androidPrivacySharedKeyGoogleNetworkTypeBuilder_.build();
+        result.androidPrivacySharedKeyGoogleCampaign_ = androidPrivacySharedKeyGoogleCampaignBuilder_ == null
+            ? androidPrivacySharedKeyGoogleCampaign_
+            : androidPrivacySharedKeyGoogleCampaignBuilder_.build();
         to_bitField5_ |= 0x08000000;
       }
       if (((from_bitField5_ & 0x10000000) != 0)) {
-        result.youTubeVideoUpload_ = youTubeVideoUploadBuilder_ == null
-            ? youTubeVideoUpload_
-            : youTubeVideoUploadBuilder_.build();
+        result.androidPrivacySharedKeyGoogleNetworkType_ = androidPrivacySharedKeyGoogleNetworkTypeBuilder_ == null
+            ? androidPrivacySharedKeyGoogleNetworkType_
+            : androidPrivacySharedKeyGoogleNetworkTypeBuilder_.build();
         to_bitField5_ |= 0x10000000;
       }
       if (((from_bitField5_ & 0x20000000) != 0)) {
-        result.appliedIncentive_ = appliedIncentiveBuilder_ == null
-            ? appliedIncentive_
-            : appliedIncentiveBuilder_.build();
+        result.youTubeVideoUpload_ = youTubeVideoUploadBuilder_ == null
+            ? youTubeVideoUpload_
+            : youTubeVideoUploadBuilder_.build();
         to_bitField5_ |= 0x20000000;
       }
       if (((from_bitField5_ & 0x40000000) != 0)) {
-        result.metrics_ = metricsBuilder_ == null
-            ? metrics_
-            : metricsBuilder_.build();
+        result.appliedIncentive_ = appliedIncentiveBuilder_ == null
+            ? appliedIncentive_
+            : appliedIncentiveBuilder_.build();
         to_bitField5_ |= 0x40000000;
       }
       if (((from_bitField5_ & 0x80000000) != 0)) {
-        result.segments_ = segmentsBuilder_ == null
-            ? segments_
-            : segmentsBuilder_.build();
+        result.metrics_ = metricsBuilder_ == null
+            ? metrics_
+            : metricsBuilder_.build();
         to_bitField5_ |= 0x80000000;
       }
       result.bitField5_ |= to_bitField5_;
+    }
+
+    private void buildPartial6(com.google.ads.googleads.v26.services.GoogleAdsRow result) {
+      int from_bitField6_ = bitField6_;
+      int to_bitField6_ = 0;
+      if (((from_bitField6_ & 0x00000001) != 0)) {
+        result.segments_ = segmentsBuilder_ == null
+            ? segments_
+            : segmentsBuilder_.build();
+        to_bitField6_ |= 0x00000001;
+      }
+      result.bitField6_ |= to_bitField6_;
     }
 
     @java.lang.Override
@@ -13429,6 +13504,9 @@ private static final long serialVersionUID = 0L;
       if (other.hasParentalStatusView()) {
         mergeParentalStatusView(other.getParentalStatusView());
       }
+      if (other.hasPartnerMatchUserListView()) {
+        mergePartnerMatchUserListView(other.getPartnerMatchUserListView());
+      }
       if (other.hasPerStoreView()) {
         mergePerStoreView(other.getPerStoreView());
       }
@@ -13630,7 +13708,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetMetricsFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x40000000;
+              bitField5_ |= 0x80000000;
               break;
             } // case 34
             case 130: {
@@ -13679,7 +13757,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetRecommendationFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x00100000;
+              bitField4_ |= 0x00200000;
               break;
             } // case 178
             case 186: {
@@ -13714,14 +13792,14 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetSharedSetFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x01000000;
+              bitField4_ |= 0x02000000;
               break;
             } // case 218
             case 234: {
               input.readMessage(
                   internalGetSharedCriterionFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x00800000;
+              bitField4_ |= 0x01000000;
               break;
             } // case 234
             case 242: {
@@ -13735,7 +13813,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetTopicConstantFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000400;
+              bitField5_ |= 0x00000800;
               break;
             } // case 250
             case 258: {
@@ -13770,14 +13848,14 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetUserListFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000040;
+              bitField5_ |= 0x00000080;
               break;
             } // case 306
             case 314: {
               input.readMessage(
                   internalGetVideoFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000800;
+              bitField5_ |= 0x00001000;
               break;
             } // case 314
             case 322: {
@@ -13812,7 +13890,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetTopicViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x80000000;
+              bitField5_ |= 0x00000001;
               break;
             } // case 354
             case 362: {
@@ -13868,7 +13946,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetProductGroupViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x00020000;
+              bitField4_ |= 0x00040000;
               break;
             } // case 434
             case 442: {
@@ -13889,14 +13967,14 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetUserInterestFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000010;
+              bitField5_ |= 0x00000020;
               break;
             } // case 474
             case 482: {
               input.readMessage(
                   internalGetRemarketingActionFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000200;
+              bitField5_ |= 0x00000400;
               break;
             } // case 482
             case 490: {
@@ -13924,7 +14002,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetSearchTermViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x00400000;
+              bitField4_ |= 0x00800000;
               break;
             } // case 546
             case 554: {
@@ -14001,7 +14079,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetSegmentsFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x80000000;
+              bitField6_ |= 0x00000001;
               break;
             } // case 818
             case 826: {
@@ -14064,7 +14142,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetShoppingPerformanceViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x04000000;
+              bitField4_ |= 0x08000000;
               break;
             } // case 938
             case 946: {
@@ -14169,7 +14247,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetExperimentFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000004;
+              bitField5_ |= 0x00000008;
               break;
             } // case 1066
             case 1074: {
@@ -14183,7 +14261,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetUserLocationViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000100;
+              bitField5_ |= 0x00000200;
               break;
             } // case 1082
             case 1098: {
@@ -14239,7 +14317,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetThirdPartyAppAnalyticsLinkFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x40000000;
+              bitField4_ |= 0x80000000;
               break;
             } // case 1154
             case 1162: {
@@ -14337,14 +14415,14 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetLifeEventFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000020;
+              bitField5_ |= 0x00000040;
               break;
             } // case 1290
             case 1298: {
               input.readMessage(
                   internalGetWebpageViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00002000;
+              bitField5_ |= 0x00004000;
               break;
             } // case 1298
             case 1306: {
@@ -14379,7 +14457,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetSmartCampaignSettingFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x02000000;
+              bitField4_ |= 0x04000000;
               break;
             } // case 1338
             case 1346: {
@@ -14400,7 +14478,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetSmartCampaignSearchTermViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x10000000;
+              bitField4_ |= 0x20000000;
               break;
             } // case 1362
             case 1378: {
@@ -14484,7 +14562,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetExperimentArmFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000008;
+              bitField5_ |= 0x00000010;
               break;
             } // case 1466
             case 1474: {
@@ -14547,7 +14625,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetLeadFormSubmissionDataFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00004000;
+              bitField5_ |= 0x00008000;
               break;
             } // case 1538
             case 1546: {
@@ -14561,7 +14639,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetProductLinkFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x00040000;
+              bitField4_ |= 0x00080000;
               break;
             } // case 1554
             case 1562: {
@@ -14589,7 +14667,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetPerStoreViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x00004000;
+              bitField4_ |= 0x00008000;
               break;
             } // case 1586
             case 1594: {
@@ -14603,14 +14681,14 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetTravelActivityPerformanceViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000002;
+              bitField5_ |= 0x00000004;
               break;
             } // case 1602
             case 1610: {
               input.readMessage(
                   internalGetTravelActivityGroupViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000001;
+              bitField5_ |= 0x00000002;
               break;
             } // case 1610
             case 1618: {
@@ -14638,21 +14716,21 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetProductCategoryConstantFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x00010000;
+              bitField4_ |= 0x00020000;
               break;
             } // case 1666
             case 1674: {
               input.readMessage(
                   internalGetProductLinkInvitationFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x00080000;
+              bitField4_ |= 0x00100000;
               break;
             } // case 1674
             case 1682: {
               input.readMessage(
                   internalGetLocalServicesLeadFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00008000;
+              bitField5_ |= 0x00010000;
               break;
             } // case 1682
             case 1690: {
@@ -14666,7 +14744,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetLocalServicesLeadConversationFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00010000;
+              bitField5_ |= 0x00020000;
               break;
             } // case 1714
             case 1730: {
@@ -14680,28 +14758,28 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetAndroidPrivacySharedKeyGoogleAdGroupFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x02000000;
+              bitField5_ |= 0x04000000;
               break;
             } // case 1738
             case 1746: {
               input.readMessage(
                   internalGetAndroidPrivacySharedKeyGoogleCampaignFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x04000000;
+              bitField5_ |= 0x08000000;
               break;
             } // case 1746
             case 1754: {
               input.readMessage(
                   internalGetAndroidPrivacySharedKeyGoogleNetworkTypeFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x08000000;
+              bitField5_ |= 0x10000000;
               break;
             } // case 1754
             case 1762: {
               input.readMessage(
                   internalGetRecommendationSubscriptionFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x00200000;
+              bitField4_ |= 0x00400000;
               break;
             } // case 1762
             case 1770: {
@@ -14736,14 +14814,14 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetUserListCustomerTypeFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00000080;
+              bitField5_ |= 0x00000100;
               break;
             } // case 1802
             case 1810: {
               input.readMessage(
                   internalGetShoppingProductFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x08000000;
+              bitField4_ |= 0x10000000;
               break;
             } // case 1810
             case 1818: {
@@ -14778,7 +14856,7 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetPerformanceMaxPlacementViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x00008000;
+              bitField4_ |= 0x00010000;
               break;
             } // case 1866
             case 1890: {
@@ -14841,21 +14919,21 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetTargetingExpansionViewFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField4_ |= 0x20000000;
+              bitField4_ |= 0x40000000;
               break;
             } // case 1954
             case 1962: {
               input.readMessage(
                   internalGetYouTubeVideoUploadFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x10000000;
+              bitField5_ |= 0x20000000;
               break;
             } // case 1962
             case 1970: {
               input.readMessage(
                   internalGetAppliedIncentiveFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x20000000;
+              bitField5_ |= 0x40000000;
               break;
             } // case 1970
             case 1978: {
@@ -14876,49 +14954,49 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetVideoEnhancementFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00001000;
+              bitField5_ |= 0x00002000;
               break;
             } // case 2002
             case 2010: {
               input.readMessage(
                   internalGetLiftMeasurementConfigFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00020000;
+              bitField5_ |= 0x00040000;
               break;
             } // case 2010
             case 2082: {
               input.readMessage(
                   internalGetLiftMeasurementAgeRangeFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00040000;
+              bitField5_ |= 0x00080000;
               break;
             } // case 2082
             case 2090: {
               input.readMessage(
                   internalGetLiftMeasurementGenderFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00080000;
+              bitField5_ |= 0x00100000;
               break;
             } // case 2090
             case 2098: {
               input.readMessage(
                   internalGetLiftMeasurementDeviceFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00100000;
+              bitField5_ |= 0x00200000;
               break;
             } // case 2098
             case 2106: {
               input.readMessage(
                   internalGetLiftMeasurementCampaignFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00200000;
+              bitField5_ |= 0x00400000;
               break;
             } // case 2106
             case 2114: {
               input.readMessage(
                   internalGetLiftMeasurementVideoFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00400000;
+              bitField5_ |= 0x00800000;
               break;
             } // case 2114
             case 2122: {
@@ -14932,14 +15010,14 @@ private static final long serialVersionUID = 0L;
               input.readMessage(
                   internalGetLiftMeasurementFlightFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x00800000;
+              bitField5_ |= 0x01000000;
               break;
             } // case 2130
             case 2138: {
               input.readMessage(
                   internalGetSearchLiftKeywordBundleFieldBuilder().getBuilder(),
                   extensionRegistry);
-              bitField5_ |= 0x01000000;
+              bitField5_ |= 0x02000000;
               break;
             } // case 2138
             case 2146: {
@@ -14949,6 +15027,13 @@ private static final long serialVersionUID = 0L;
               bitField2_ |= 0x00040000;
               break;
             } // case 2146
+            case 2162: {
+              input.readMessage(
+                  internalGetPartnerMatchUserListViewFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField4_ |= 0x00004000;
+              break;
+            } // case 2162
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -14970,6 +15055,7 @@ private static final long serialVersionUID = 0L;
     private int bitField3_;
     private int bitField4_;
     private int bitField5_;
+    private int bitField6_;
 
     private com.google.ads.googleads.v26.resources.AccountBudget accountBudget_;
     private com.google.protobuf.SingleFieldBuilder<
@@ -37265,6 +37351,163 @@ private static final long serialVersionUID = 0L;
       return parentalStatusViewBuilder_;
     }
 
+    private com.google.ads.googleads.v26.resources.PartnerMatchUserListView partnerMatchUserListView_;
+    private com.google.protobuf.SingleFieldBuilder<
+        com.google.ads.googleads.v26.resources.PartnerMatchUserListView, com.google.ads.googleads.v26.resources.PartnerMatchUserListView.Builder, com.google.ads.googleads.v26.resources.PartnerMatchUserListViewOrBuilder> partnerMatchUserListViewBuilder_;
+    /**
+     * <pre>
+     * The Partner Match user list view referenced in the query.
+     * </pre>
+     *
+     * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+     * @return Whether the partnerMatchUserListView field is set.
+     */
+    public boolean hasPartnerMatchUserListView() {
+      return ((bitField4_ & 0x00004000) != 0);
+    }
+    /**
+     * <pre>
+     * The Partner Match user list view referenced in the query.
+     * </pre>
+     *
+     * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+     * @return The partnerMatchUserListView.
+     */
+    public com.google.ads.googleads.v26.resources.PartnerMatchUserListView getPartnerMatchUserListView() {
+      if (partnerMatchUserListViewBuilder_ == null) {
+        return partnerMatchUserListView_ == null ? com.google.ads.googleads.v26.resources.PartnerMatchUserListView.getDefaultInstance() : partnerMatchUserListView_;
+      } else {
+        return partnerMatchUserListViewBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * The Partner Match user list view referenced in the query.
+     * </pre>
+     *
+     * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+     */
+    public Builder setPartnerMatchUserListView(com.google.ads.googleads.v26.resources.PartnerMatchUserListView value) {
+      if (partnerMatchUserListViewBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        partnerMatchUserListView_ = value;
+      } else {
+        partnerMatchUserListViewBuilder_.setMessage(value);
+      }
+      bitField4_ |= 0x00004000;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * The Partner Match user list view referenced in the query.
+     * </pre>
+     *
+     * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+     */
+    public Builder setPartnerMatchUserListView(
+        com.google.ads.googleads.v26.resources.PartnerMatchUserListView.Builder builderForValue) {
+      if (partnerMatchUserListViewBuilder_ == null) {
+        partnerMatchUserListView_ = builderForValue.build();
+      } else {
+        partnerMatchUserListViewBuilder_.setMessage(builderForValue.build());
+      }
+      bitField4_ |= 0x00004000;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * The Partner Match user list view referenced in the query.
+     * </pre>
+     *
+     * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+     */
+    public Builder mergePartnerMatchUserListView(com.google.ads.googleads.v26.resources.PartnerMatchUserListView value) {
+      if (partnerMatchUserListViewBuilder_ == null) {
+        if (((bitField4_ & 0x00004000) != 0) &&
+          partnerMatchUserListView_ != null &&
+          partnerMatchUserListView_ != com.google.ads.googleads.v26.resources.PartnerMatchUserListView.getDefaultInstance()) {
+          getPartnerMatchUserListViewBuilder().mergeFrom(value);
+        } else {
+          partnerMatchUserListView_ = value;
+        }
+      } else {
+        partnerMatchUserListViewBuilder_.mergeFrom(value);
+      }
+      if (partnerMatchUserListView_ != null) {
+        bitField4_ |= 0x00004000;
+        onChanged();
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * The Partner Match user list view referenced in the query.
+     * </pre>
+     *
+     * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+     */
+    public Builder clearPartnerMatchUserListView() {
+      bitField4_ = (bitField4_ & ~0x00004000);
+      partnerMatchUserListView_ = null;
+      if (partnerMatchUserListViewBuilder_ != null) {
+        partnerMatchUserListViewBuilder_.dispose();
+        partnerMatchUserListViewBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * The Partner Match user list view referenced in the query.
+     * </pre>
+     *
+     * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+     */
+    public com.google.ads.googleads.v26.resources.PartnerMatchUserListView.Builder getPartnerMatchUserListViewBuilder() {
+      bitField4_ |= 0x00004000;
+      onChanged();
+      return internalGetPartnerMatchUserListViewFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * The Partner Match user list view referenced in the query.
+     * </pre>
+     *
+     * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+     */
+    public com.google.ads.googleads.v26.resources.PartnerMatchUserListViewOrBuilder getPartnerMatchUserListViewOrBuilder() {
+      if (partnerMatchUserListViewBuilder_ != null) {
+        return partnerMatchUserListViewBuilder_.getMessageOrBuilder();
+      } else {
+        return partnerMatchUserListView_ == null ?
+            com.google.ads.googleads.v26.resources.PartnerMatchUserListView.getDefaultInstance() : partnerMatchUserListView_;
+      }
+    }
+    /**
+     * <pre>
+     * The Partner Match user list view referenced in the query.
+     * </pre>
+     *
+     * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilder<
+        com.google.ads.googleads.v26.resources.PartnerMatchUserListView, com.google.ads.googleads.v26.resources.PartnerMatchUserListView.Builder, com.google.ads.googleads.v26.resources.PartnerMatchUserListViewOrBuilder> 
+        internalGetPartnerMatchUserListViewFieldBuilder() {
+      if (partnerMatchUserListViewBuilder_ == null) {
+        partnerMatchUserListViewBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+            com.google.ads.googleads.v26.resources.PartnerMatchUserListView, com.google.ads.googleads.v26.resources.PartnerMatchUserListView.Builder, com.google.ads.googleads.v26.resources.PartnerMatchUserListViewOrBuilder>(
+                getPartnerMatchUserListView(),
+                getParentForChildren(),
+                isClean());
+        partnerMatchUserListView_ = null;
+      }
+      return partnerMatchUserListViewBuilder_;
+    }
+
     private com.google.ads.googleads.v26.resources.PerStoreView perStoreView_;
     private com.google.protobuf.SingleFieldBuilder<
         com.google.ads.googleads.v26.resources.PerStoreView, com.google.ads.googleads.v26.resources.PerStoreView.Builder, com.google.ads.googleads.v26.resources.PerStoreViewOrBuilder> perStoreViewBuilder_;
@@ -37277,7 +37520,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the perStoreView field is set.
      */
     public boolean hasPerStoreView() {
-      return ((bitField4_ & 0x00004000) != 0);
+      return ((bitField4_ & 0x00008000) != 0);
     }
     /**
      * <pre>
@@ -37310,7 +37553,7 @@ private static final long serialVersionUID = 0L;
       } else {
         perStoreViewBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x00004000;
+      bitField4_ |= 0x00008000;
       onChanged();
       return this;
     }
@@ -37328,7 +37571,7 @@ private static final long serialVersionUID = 0L;
       } else {
         perStoreViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x00004000;
+      bitField4_ |= 0x00008000;
       onChanged();
       return this;
     }
@@ -37341,7 +37584,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePerStoreView(com.google.ads.googleads.v26.resources.PerStoreView value) {
       if (perStoreViewBuilder_ == null) {
-        if (((bitField4_ & 0x00004000) != 0) &&
+        if (((bitField4_ & 0x00008000) != 0) &&
           perStoreView_ != null &&
           perStoreView_ != com.google.ads.googleads.v26.resources.PerStoreView.getDefaultInstance()) {
           getPerStoreViewBuilder().mergeFrom(value);
@@ -37352,7 +37595,7 @@ private static final long serialVersionUID = 0L;
         perStoreViewBuilder_.mergeFrom(value);
       }
       if (perStoreView_ != null) {
-        bitField4_ |= 0x00004000;
+        bitField4_ |= 0x00008000;
         onChanged();
       }
       return this;
@@ -37365,7 +37608,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.PerStoreView per_store_view = 198;</code>
      */
     public Builder clearPerStoreView() {
-      bitField4_ = (bitField4_ & ~0x00004000);
+      bitField4_ = (bitField4_ & ~0x00008000);
       perStoreView_ = null;
       if (perStoreViewBuilder_ != null) {
         perStoreViewBuilder_.dispose();
@@ -37382,7 +37625,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.PerStoreView per_store_view = 198;</code>
      */
     public com.google.ads.googleads.v26.resources.PerStoreView.Builder getPerStoreViewBuilder() {
-      bitField4_ |= 0x00004000;
+      bitField4_ |= 0x00008000;
       onChanged();
       return internalGetPerStoreViewFieldBuilder().getBuilder();
     }
@@ -37434,7 +37677,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the performanceMaxPlacementView field is set.
      */
     public boolean hasPerformanceMaxPlacementView() {
-      return ((bitField4_ & 0x00008000) != 0);
+      return ((bitField4_ & 0x00010000) != 0);
     }
     /**
      * <pre>
@@ -37467,7 +37710,7 @@ private static final long serialVersionUID = 0L;
       } else {
         performanceMaxPlacementViewBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x00008000;
+      bitField4_ |= 0x00010000;
       onChanged();
       return this;
     }
@@ -37485,7 +37728,7 @@ private static final long serialVersionUID = 0L;
       } else {
         performanceMaxPlacementViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x00008000;
+      bitField4_ |= 0x00010000;
       onChanged();
       return this;
     }
@@ -37498,7 +37741,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePerformanceMaxPlacementView(com.google.ads.googleads.v26.resources.PerformanceMaxPlacementView value) {
       if (performanceMaxPlacementViewBuilder_ == null) {
-        if (((bitField4_ & 0x00008000) != 0) &&
+        if (((bitField4_ & 0x00010000) != 0) &&
           performanceMaxPlacementView_ != null &&
           performanceMaxPlacementView_ != com.google.ads.googleads.v26.resources.PerformanceMaxPlacementView.getDefaultInstance()) {
           getPerformanceMaxPlacementViewBuilder().mergeFrom(value);
@@ -37509,7 +37752,7 @@ private static final long serialVersionUID = 0L;
         performanceMaxPlacementViewBuilder_.mergeFrom(value);
       }
       if (performanceMaxPlacementView_ != null) {
-        bitField4_ |= 0x00008000;
+        bitField4_ |= 0x00010000;
         onChanged();
       }
       return this;
@@ -37522,7 +37765,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.PerformanceMaxPlacementView performance_max_placement_view = 233;</code>
      */
     public Builder clearPerformanceMaxPlacementView() {
-      bitField4_ = (bitField4_ & ~0x00008000);
+      bitField4_ = (bitField4_ & ~0x00010000);
       performanceMaxPlacementView_ = null;
       if (performanceMaxPlacementViewBuilder_ != null) {
         performanceMaxPlacementViewBuilder_.dispose();
@@ -37539,7 +37782,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.PerformanceMaxPlacementView performance_max_placement_view = 233;</code>
      */
     public com.google.ads.googleads.v26.resources.PerformanceMaxPlacementView.Builder getPerformanceMaxPlacementViewBuilder() {
-      bitField4_ |= 0x00008000;
+      bitField4_ |= 0x00010000;
       onChanged();
       return internalGetPerformanceMaxPlacementViewFieldBuilder().getBuilder();
     }
@@ -37591,7 +37834,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the productCategoryConstant field is set.
      */
     public boolean hasProductCategoryConstant() {
-      return ((bitField4_ & 0x00010000) != 0);
+      return ((bitField4_ & 0x00020000) != 0);
     }
     /**
      * <pre>
@@ -37624,7 +37867,7 @@ private static final long serialVersionUID = 0L;
       } else {
         productCategoryConstantBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x00010000;
+      bitField4_ |= 0x00020000;
       onChanged();
       return this;
     }
@@ -37642,7 +37885,7 @@ private static final long serialVersionUID = 0L;
       } else {
         productCategoryConstantBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x00010000;
+      bitField4_ |= 0x00020000;
       onChanged();
       return this;
     }
@@ -37655,7 +37898,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeProductCategoryConstant(com.google.ads.googleads.v26.resources.ProductCategoryConstant value) {
       if (productCategoryConstantBuilder_ == null) {
-        if (((bitField4_ & 0x00010000) != 0) &&
+        if (((bitField4_ & 0x00020000) != 0) &&
           productCategoryConstant_ != null &&
           productCategoryConstant_ != com.google.ads.googleads.v26.resources.ProductCategoryConstant.getDefaultInstance()) {
           getProductCategoryConstantBuilder().mergeFrom(value);
@@ -37666,7 +37909,7 @@ private static final long serialVersionUID = 0L;
         productCategoryConstantBuilder_.mergeFrom(value);
       }
       if (productCategoryConstant_ != null) {
-        bitField4_ |= 0x00010000;
+        bitField4_ |= 0x00020000;
         onChanged();
       }
       return this;
@@ -37679,7 +37922,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ProductCategoryConstant product_category_constant = 208;</code>
      */
     public Builder clearProductCategoryConstant() {
-      bitField4_ = (bitField4_ & ~0x00010000);
+      bitField4_ = (bitField4_ & ~0x00020000);
       productCategoryConstant_ = null;
       if (productCategoryConstantBuilder_ != null) {
         productCategoryConstantBuilder_.dispose();
@@ -37696,7 +37939,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ProductCategoryConstant product_category_constant = 208;</code>
      */
     public com.google.ads.googleads.v26.resources.ProductCategoryConstant.Builder getProductCategoryConstantBuilder() {
-      bitField4_ |= 0x00010000;
+      bitField4_ |= 0x00020000;
       onChanged();
       return internalGetProductCategoryConstantFieldBuilder().getBuilder();
     }
@@ -37748,7 +37991,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the productGroupView field is set.
      */
     public boolean hasProductGroupView() {
-      return ((bitField4_ & 0x00020000) != 0);
+      return ((bitField4_ & 0x00040000) != 0);
     }
     /**
      * <pre>
@@ -37781,7 +38024,7 @@ private static final long serialVersionUID = 0L;
       } else {
         productGroupViewBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x00020000;
+      bitField4_ |= 0x00040000;
       onChanged();
       return this;
     }
@@ -37799,7 +38042,7 @@ private static final long serialVersionUID = 0L;
       } else {
         productGroupViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x00020000;
+      bitField4_ |= 0x00040000;
       onChanged();
       return this;
     }
@@ -37812,7 +38055,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeProductGroupView(com.google.ads.googleads.v26.resources.ProductGroupView value) {
       if (productGroupViewBuilder_ == null) {
-        if (((bitField4_ & 0x00020000) != 0) &&
+        if (((bitField4_ & 0x00040000) != 0) &&
           productGroupView_ != null &&
           productGroupView_ != com.google.ads.googleads.v26.resources.ProductGroupView.getDefaultInstance()) {
           getProductGroupViewBuilder().mergeFrom(value);
@@ -37823,7 +38066,7 @@ private static final long serialVersionUID = 0L;
         productGroupViewBuilder_.mergeFrom(value);
       }
       if (productGroupView_ != null) {
-        bitField4_ |= 0x00020000;
+        bitField4_ |= 0x00040000;
         onChanged();
       }
       return this;
@@ -37836,7 +38079,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ProductGroupView product_group_view = 54;</code>
      */
     public Builder clearProductGroupView() {
-      bitField4_ = (bitField4_ & ~0x00020000);
+      bitField4_ = (bitField4_ & ~0x00040000);
       productGroupView_ = null;
       if (productGroupViewBuilder_ != null) {
         productGroupViewBuilder_.dispose();
@@ -37853,7 +38096,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ProductGroupView product_group_view = 54;</code>
      */
     public com.google.ads.googleads.v26.resources.ProductGroupView.Builder getProductGroupViewBuilder() {
-      bitField4_ |= 0x00020000;
+      bitField4_ |= 0x00040000;
       onChanged();
       return internalGetProductGroupViewFieldBuilder().getBuilder();
     }
@@ -37905,7 +38148,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the productLink field is set.
      */
     public boolean hasProductLink() {
-      return ((bitField4_ & 0x00040000) != 0);
+      return ((bitField4_ & 0x00080000) != 0);
     }
     /**
      * <pre>
@@ -37938,7 +38181,7 @@ private static final long serialVersionUID = 0L;
       } else {
         productLinkBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x00040000;
+      bitField4_ |= 0x00080000;
       onChanged();
       return this;
     }
@@ -37956,7 +38199,7 @@ private static final long serialVersionUID = 0L;
       } else {
         productLinkBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x00040000;
+      bitField4_ |= 0x00080000;
       onChanged();
       return this;
     }
@@ -37969,7 +38212,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeProductLink(com.google.ads.googleads.v26.resources.ProductLink value) {
       if (productLinkBuilder_ == null) {
-        if (((bitField4_ & 0x00040000) != 0) &&
+        if (((bitField4_ & 0x00080000) != 0) &&
           productLink_ != null &&
           productLink_ != com.google.ads.googleads.v26.resources.ProductLink.getDefaultInstance()) {
           getProductLinkBuilder().mergeFrom(value);
@@ -37980,7 +38223,7 @@ private static final long serialVersionUID = 0L;
         productLinkBuilder_.mergeFrom(value);
       }
       if (productLink_ != null) {
-        bitField4_ |= 0x00040000;
+        bitField4_ |= 0x00080000;
         onChanged();
       }
       return this;
@@ -37993,7 +38236,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ProductLink product_link = 194;</code>
      */
     public Builder clearProductLink() {
-      bitField4_ = (bitField4_ & ~0x00040000);
+      bitField4_ = (bitField4_ & ~0x00080000);
       productLink_ = null;
       if (productLinkBuilder_ != null) {
         productLinkBuilder_.dispose();
@@ -38010,7 +38253,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ProductLink product_link = 194;</code>
      */
     public com.google.ads.googleads.v26.resources.ProductLink.Builder getProductLinkBuilder() {
-      bitField4_ |= 0x00040000;
+      bitField4_ |= 0x00080000;
       onChanged();
       return internalGetProductLinkFieldBuilder().getBuilder();
     }
@@ -38062,7 +38305,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the productLinkInvitation field is set.
      */
     public boolean hasProductLinkInvitation() {
-      return ((bitField4_ & 0x00080000) != 0);
+      return ((bitField4_ & 0x00100000) != 0);
     }
     /**
      * <pre>
@@ -38095,7 +38338,7 @@ private static final long serialVersionUID = 0L;
       } else {
         productLinkInvitationBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x00080000;
+      bitField4_ |= 0x00100000;
       onChanged();
       return this;
     }
@@ -38113,7 +38356,7 @@ private static final long serialVersionUID = 0L;
       } else {
         productLinkInvitationBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x00080000;
+      bitField4_ |= 0x00100000;
       onChanged();
       return this;
     }
@@ -38126,7 +38369,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeProductLinkInvitation(com.google.ads.googleads.v26.resources.ProductLinkInvitation value) {
       if (productLinkInvitationBuilder_ == null) {
-        if (((bitField4_ & 0x00080000) != 0) &&
+        if (((bitField4_ & 0x00100000) != 0) &&
           productLinkInvitation_ != null &&
           productLinkInvitation_ != com.google.ads.googleads.v26.resources.ProductLinkInvitation.getDefaultInstance()) {
           getProductLinkInvitationBuilder().mergeFrom(value);
@@ -38137,7 +38380,7 @@ private static final long serialVersionUID = 0L;
         productLinkInvitationBuilder_.mergeFrom(value);
       }
       if (productLinkInvitation_ != null) {
-        bitField4_ |= 0x00080000;
+        bitField4_ |= 0x00100000;
         onChanged();
       }
       return this;
@@ -38150,7 +38393,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ProductLinkInvitation product_link_invitation = 209;</code>
      */
     public Builder clearProductLinkInvitation() {
-      bitField4_ = (bitField4_ & ~0x00080000);
+      bitField4_ = (bitField4_ & ~0x00100000);
       productLinkInvitation_ = null;
       if (productLinkInvitationBuilder_ != null) {
         productLinkInvitationBuilder_.dispose();
@@ -38167,7 +38410,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ProductLinkInvitation product_link_invitation = 209;</code>
      */
     public com.google.ads.googleads.v26.resources.ProductLinkInvitation.Builder getProductLinkInvitationBuilder() {
-      bitField4_ |= 0x00080000;
+      bitField4_ |= 0x00100000;
       onChanged();
       return internalGetProductLinkInvitationFieldBuilder().getBuilder();
     }
@@ -38219,7 +38462,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the recommendation field is set.
      */
     public boolean hasRecommendation() {
-      return ((bitField4_ & 0x00100000) != 0);
+      return ((bitField4_ & 0x00200000) != 0);
     }
     /**
      * <pre>
@@ -38252,7 +38495,7 @@ private static final long serialVersionUID = 0L;
       } else {
         recommendationBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x00100000;
+      bitField4_ |= 0x00200000;
       onChanged();
       return this;
     }
@@ -38270,7 +38513,7 @@ private static final long serialVersionUID = 0L;
       } else {
         recommendationBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x00100000;
+      bitField4_ |= 0x00200000;
       onChanged();
       return this;
     }
@@ -38283,7 +38526,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeRecommendation(com.google.ads.googleads.v26.resources.Recommendation value) {
       if (recommendationBuilder_ == null) {
-        if (((bitField4_ & 0x00100000) != 0) &&
+        if (((bitField4_ & 0x00200000) != 0) &&
           recommendation_ != null &&
           recommendation_ != com.google.ads.googleads.v26.resources.Recommendation.getDefaultInstance()) {
           getRecommendationBuilder().mergeFrom(value);
@@ -38294,7 +38537,7 @@ private static final long serialVersionUID = 0L;
         recommendationBuilder_.mergeFrom(value);
       }
       if (recommendation_ != null) {
-        bitField4_ |= 0x00100000;
+        bitField4_ |= 0x00200000;
         onChanged();
       }
       return this;
@@ -38307,7 +38550,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.Recommendation recommendation = 22;</code>
      */
     public Builder clearRecommendation() {
-      bitField4_ = (bitField4_ & ~0x00100000);
+      bitField4_ = (bitField4_ & ~0x00200000);
       recommendation_ = null;
       if (recommendationBuilder_ != null) {
         recommendationBuilder_.dispose();
@@ -38324,7 +38567,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.Recommendation recommendation = 22;</code>
      */
     public com.google.ads.googleads.v26.resources.Recommendation.Builder getRecommendationBuilder() {
-      bitField4_ |= 0x00100000;
+      bitField4_ |= 0x00200000;
       onChanged();
       return internalGetRecommendationFieldBuilder().getBuilder();
     }
@@ -38376,7 +38619,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the recommendationSubscription field is set.
      */
     public boolean hasRecommendationSubscription() {
-      return ((bitField4_ & 0x00200000) != 0);
+      return ((bitField4_ & 0x00400000) != 0);
     }
     /**
      * <pre>
@@ -38409,7 +38652,7 @@ private static final long serialVersionUID = 0L;
       } else {
         recommendationSubscriptionBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x00200000;
+      bitField4_ |= 0x00400000;
       onChanged();
       return this;
     }
@@ -38427,7 +38670,7 @@ private static final long serialVersionUID = 0L;
       } else {
         recommendationSubscriptionBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x00200000;
+      bitField4_ |= 0x00400000;
       onChanged();
       return this;
     }
@@ -38440,7 +38683,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeRecommendationSubscription(com.google.ads.googleads.v26.resources.RecommendationSubscription value) {
       if (recommendationSubscriptionBuilder_ == null) {
-        if (((bitField4_ & 0x00200000) != 0) &&
+        if (((bitField4_ & 0x00400000) != 0) &&
           recommendationSubscription_ != null &&
           recommendationSubscription_ != com.google.ads.googleads.v26.resources.RecommendationSubscription.getDefaultInstance()) {
           getRecommendationSubscriptionBuilder().mergeFrom(value);
@@ -38451,7 +38694,7 @@ private static final long serialVersionUID = 0L;
         recommendationSubscriptionBuilder_.mergeFrom(value);
       }
       if (recommendationSubscription_ != null) {
-        bitField4_ |= 0x00200000;
+        bitField4_ |= 0x00400000;
         onChanged();
       }
       return this;
@@ -38464,7 +38707,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.RecommendationSubscription recommendation_subscription = 220;</code>
      */
     public Builder clearRecommendationSubscription() {
-      bitField4_ = (bitField4_ & ~0x00200000);
+      bitField4_ = (bitField4_ & ~0x00400000);
       recommendationSubscription_ = null;
       if (recommendationSubscriptionBuilder_ != null) {
         recommendationSubscriptionBuilder_.dispose();
@@ -38481,7 +38724,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.RecommendationSubscription recommendation_subscription = 220;</code>
      */
     public com.google.ads.googleads.v26.resources.RecommendationSubscription.Builder getRecommendationSubscriptionBuilder() {
-      bitField4_ |= 0x00200000;
+      bitField4_ |= 0x00400000;
       onChanged();
       return internalGetRecommendationSubscriptionFieldBuilder().getBuilder();
     }
@@ -38533,7 +38776,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the searchTermView field is set.
      */
     public boolean hasSearchTermView() {
-      return ((bitField4_ & 0x00400000) != 0);
+      return ((bitField4_ & 0x00800000) != 0);
     }
     /**
      * <pre>
@@ -38566,7 +38809,7 @@ private static final long serialVersionUID = 0L;
       } else {
         searchTermViewBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x00400000;
+      bitField4_ |= 0x00800000;
       onChanged();
       return this;
     }
@@ -38584,7 +38827,7 @@ private static final long serialVersionUID = 0L;
       } else {
         searchTermViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x00400000;
+      bitField4_ |= 0x00800000;
       onChanged();
       return this;
     }
@@ -38597,7 +38840,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSearchTermView(com.google.ads.googleads.v26.resources.SearchTermView value) {
       if (searchTermViewBuilder_ == null) {
-        if (((bitField4_ & 0x00400000) != 0) &&
+        if (((bitField4_ & 0x00800000) != 0) &&
           searchTermView_ != null &&
           searchTermView_ != com.google.ads.googleads.v26.resources.SearchTermView.getDefaultInstance()) {
           getSearchTermViewBuilder().mergeFrom(value);
@@ -38608,7 +38851,7 @@ private static final long serialVersionUID = 0L;
         searchTermViewBuilder_.mergeFrom(value);
       }
       if (searchTermView_ != null) {
-        bitField4_ |= 0x00400000;
+        bitField4_ |= 0x00800000;
         onChanged();
       }
       return this;
@@ -38621,7 +38864,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SearchTermView search_term_view = 68;</code>
      */
     public Builder clearSearchTermView() {
-      bitField4_ = (bitField4_ & ~0x00400000);
+      bitField4_ = (bitField4_ & ~0x00800000);
       searchTermView_ = null;
       if (searchTermViewBuilder_ != null) {
         searchTermViewBuilder_.dispose();
@@ -38638,7 +38881,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SearchTermView search_term_view = 68;</code>
      */
     public com.google.ads.googleads.v26.resources.SearchTermView.Builder getSearchTermViewBuilder() {
-      bitField4_ |= 0x00400000;
+      bitField4_ |= 0x00800000;
       onChanged();
       return internalGetSearchTermViewFieldBuilder().getBuilder();
     }
@@ -38690,7 +38933,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the sharedCriterion field is set.
      */
     public boolean hasSharedCriterion() {
-      return ((bitField4_ & 0x00800000) != 0);
+      return ((bitField4_ & 0x01000000) != 0);
     }
     /**
      * <pre>
@@ -38723,7 +38966,7 @@ private static final long serialVersionUID = 0L;
       } else {
         sharedCriterionBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x00800000;
+      bitField4_ |= 0x01000000;
       onChanged();
       return this;
     }
@@ -38741,7 +38984,7 @@ private static final long serialVersionUID = 0L;
       } else {
         sharedCriterionBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x00800000;
+      bitField4_ |= 0x01000000;
       onChanged();
       return this;
     }
@@ -38754,7 +38997,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSharedCriterion(com.google.ads.googleads.v26.resources.SharedCriterion value) {
       if (sharedCriterionBuilder_ == null) {
-        if (((bitField4_ & 0x00800000) != 0) &&
+        if (((bitField4_ & 0x01000000) != 0) &&
           sharedCriterion_ != null &&
           sharedCriterion_ != com.google.ads.googleads.v26.resources.SharedCriterion.getDefaultInstance()) {
           getSharedCriterionBuilder().mergeFrom(value);
@@ -38765,7 +39008,7 @@ private static final long serialVersionUID = 0L;
         sharedCriterionBuilder_.mergeFrom(value);
       }
       if (sharedCriterion_ != null) {
-        bitField4_ |= 0x00800000;
+        bitField4_ |= 0x01000000;
         onChanged();
       }
       return this;
@@ -38778,7 +39021,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SharedCriterion shared_criterion = 29;</code>
      */
     public Builder clearSharedCriterion() {
-      bitField4_ = (bitField4_ & ~0x00800000);
+      bitField4_ = (bitField4_ & ~0x01000000);
       sharedCriterion_ = null;
       if (sharedCriterionBuilder_ != null) {
         sharedCriterionBuilder_.dispose();
@@ -38795,7 +39038,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SharedCriterion shared_criterion = 29;</code>
      */
     public com.google.ads.googleads.v26.resources.SharedCriterion.Builder getSharedCriterionBuilder() {
-      bitField4_ |= 0x00800000;
+      bitField4_ |= 0x01000000;
       onChanged();
       return internalGetSharedCriterionFieldBuilder().getBuilder();
     }
@@ -38847,7 +39090,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the sharedSet field is set.
      */
     public boolean hasSharedSet() {
-      return ((bitField4_ & 0x01000000) != 0);
+      return ((bitField4_ & 0x02000000) != 0);
     }
     /**
      * <pre>
@@ -38880,7 +39123,7 @@ private static final long serialVersionUID = 0L;
       } else {
         sharedSetBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x01000000;
+      bitField4_ |= 0x02000000;
       onChanged();
       return this;
     }
@@ -38898,7 +39141,7 @@ private static final long serialVersionUID = 0L;
       } else {
         sharedSetBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x01000000;
+      bitField4_ |= 0x02000000;
       onChanged();
       return this;
     }
@@ -38911,7 +39154,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSharedSet(com.google.ads.googleads.v26.resources.SharedSet value) {
       if (sharedSetBuilder_ == null) {
-        if (((bitField4_ & 0x01000000) != 0) &&
+        if (((bitField4_ & 0x02000000) != 0) &&
           sharedSet_ != null &&
           sharedSet_ != com.google.ads.googleads.v26.resources.SharedSet.getDefaultInstance()) {
           getSharedSetBuilder().mergeFrom(value);
@@ -38922,7 +39165,7 @@ private static final long serialVersionUID = 0L;
         sharedSetBuilder_.mergeFrom(value);
       }
       if (sharedSet_ != null) {
-        bitField4_ |= 0x01000000;
+        bitField4_ |= 0x02000000;
         onChanged();
       }
       return this;
@@ -38935,7 +39178,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SharedSet shared_set = 27;</code>
      */
     public Builder clearSharedSet() {
-      bitField4_ = (bitField4_ & ~0x01000000);
+      bitField4_ = (bitField4_ & ~0x02000000);
       sharedSet_ = null;
       if (sharedSetBuilder_ != null) {
         sharedSetBuilder_.dispose();
@@ -38952,7 +39195,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SharedSet shared_set = 27;</code>
      */
     public com.google.ads.googleads.v26.resources.SharedSet.Builder getSharedSetBuilder() {
-      bitField4_ |= 0x01000000;
+      bitField4_ |= 0x02000000;
       onChanged();
       return internalGetSharedSetFieldBuilder().getBuilder();
     }
@@ -39004,7 +39247,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the smartCampaignSetting field is set.
      */
     public boolean hasSmartCampaignSetting() {
-      return ((bitField4_ & 0x02000000) != 0);
+      return ((bitField4_ & 0x04000000) != 0);
     }
     /**
      * <pre>
@@ -39037,7 +39280,7 @@ private static final long serialVersionUID = 0L;
       } else {
         smartCampaignSettingBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x02000000;
+      bitField4_ |= 0x04000000;
       onChanged();
       return this;
     }
@@ -39055,7 +39298,7 @@ private static final long serialVersionUID = 0L;
       } else {
         smartCampaignSettingBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x02000000;
+      bitField4_ |= 0x04000000;
       onChanged();
       return this;
     }
@@ -39068,7 +39311,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSmartCampaignSetting(com.google.ads.googleads.v26.resources.SmartCampaignSetting value) {
       if (smartCampaignSettingBuilder_ == null) {
-        if (((bitField4_ & 0x02000000) != 0) &&
+        if (((bitField4_ & 0x04000000) != 0) &&
           smartCampaignSetting_ != null &&
           smartCampaignSetting_ != com.google.ads.googleads.v26.resources.SmartCampaignSetting.getDefaultInstance()) {
           getSmartCampaignSettingBuilder().mergeFrom(value);
@@ -39079,7 +39322,7 @@ private static final long serialVersionUID = 0L;
         smartCampaignSettingBuilder_.mergeFrom(value);
       }
       if (smartCampaignSetting_ != null) {
-        bitField4_ |= 0x02000000;
+        bitField4_ |= 0x04000000;
         onChanged();
       }
       return this;
@@ -39092,7 +39335,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SmartCampaignSetting smart_campaign_setting = 167;</code>
      */
     public Builder clearSmartCampaignSetting() {
-      bitField4_ = (bitField4_ & ~0x02000000);
+      bitField4_ = (bitField4_ & ~0x04000000);
       smartCampaignSetting_ = null;
       if (smartCampaignSettingBuilder_ != null) {
         smartCampaignSettingBuilder_.dispose();
@@ -39109,7 +39352,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SmartCampaignSetting smart_campaign_setting = 167;</code>
      */
     public com.google.ads.googleads.v26.resources.SmartCampaignSetting.Builder getSmartCampaignSettingBuilder() {
-      bitField4_ |= 0x02000000;
+      bitField4_ |= 0x04000000;
       onChanged();
       return internalGetSmartCampaignSettingFieldBuilder().getBuilder();
     }
@@ -39161,7 +39404,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the shoppingPerformanceView field is set.
      */
     public boolean hasShoppingPerformanceView() {
-      return ((bitField4_ & 0x04000000) != 0);
+      return ((bitField4_ & 0x08000000) != 0);
     }
     /**
      * <pre>
@@ -39194,7 +39437,7 @@ private static final long serialVersionUID = 0L;
       } else {
         shoppingPerformanceViewBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x04000000;
+      bitField4_ |= 0x08000000;
       onChanged();
       return this;
     }
@@ -39212,7 +39455,7 @@ private static final long serialVersionUID = 0L;
       } else {
         shoppingPerformanceViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x04000000;
+      bitField4_ |= 0x08000000;
       onChanged();
       return this;
     }
@@ -39225,7 +39468,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeShoppingPerformanceView(com.google.ads.googleads.v26.resources.ShoppingPerformanceView value) {
       if (shoppingPerformanceViewBuilder_ == null) {
-        if (((bitField4_ & 0x04000000) != 0) &&
+        if (((bitField4_ & 0x08000000) != 0) &&
           shoppingPerformanceView_ != null &&
           shoppingPerformanceView_ != com.google.ads.googleads.v26.resources.ShoppingPerformanceView.getDefaultInstance()) {
           getShoppingPerformanceViewBuilder().mergeFrom(value);
@@ -39236,7 +39479,7 @@ private static final long serialVersionUID = 0L;
         shoppingPerformanceViewBuilder_.mergeFrom(value);
       }
       if (shoppingPerformanceView_ != null) {
-        bitField4_ |= 0x04000000;
+        bitField4_ |= 0x08000000;
         onChanged();
       }
       return this;
@@ -39249,7 +39492,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ShoppingPerformanceView shopping_performance_view = 117;</code>
      */
     public Builder clearShoppingPerformanceView() {
-      bitField4_ = (bitField4_ & ~0x04000000);
+      bitField4_ = (bitField4_ & ~0x08000000);
       shoppingPerformanceView_ = null;
       if (shoppingPerformanceViewBuilder_ != null) {
         shoppingPerformanceViewBuilder_.dispose();
@@ -39266,7 +39509,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ShoppingPerformanceView shopping_performance_view = 117;</code>
      */
     public com.google.ads.googleads.v26.resources.ShoppingPerformanceView.Builder getShoppingPerformanceViewBuilder() {
-      bitField4_ |= 0x04000000;
+      bitField4_ |= 0x08000000;
       onChanged();
       return internalGetShoppingPerformanceViewFieldBuilder().getBuilder();
     }
@@ -39318,7 +39561,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the shoppingProduct field is set.
      */
     public boolean hasShoppingProduct() {
-      return ((bitField4_ & 0x08000000) != 0);
+      return ((bitField4_ & 0x10000000) != 0);
     }
     /**
      * <pre>
@@ -39351,7 +39594,7 @@ private static final long serialVersionUID = 0L;
       } else {
         shoppingProductBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x08000000;
+      bitField4_ |= 0x10000000;
       onChanged();
       return this;
     }
@@ -39369,7 +39612,7 @@ private static final long serialVersionUID = 0L;
       } else {
         shoppingProductBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x08000000;
+      bitField4_ |= 0x10000000;
       onChanged();
       return this;
     }
@@ -39382,7 +39625,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeShoppingProduct(com.google.ads.googleads.v26.resources.ShoppingProduct value) {
       if (shoppingProductBuilder_ == null) {
-        if (((bitField4_ & 0x08000000) != 0) &&
+        if (((bitField4_ & 0x10000000) != 0) &&
           shoppingProduct_ != null &&
           shoppingProduct_ != com.google.ads.googleads.v26.resources.ShoppingProduct.getDefaultInstance()) {
           getShoppingProductBuilder().mergeFrom(value);
@@ -39393,7 +39636,7 @@ private static final long serialVersionUID = 0L;
         shoppingProductBuilder_.mergeFrom(value);
       }
       if (shoppingProduct_ != null) {
-        bitField4_ |= 0x08000000;
+        bitField4_ |= 0x10000000;
         onChanged();
       }
       return this;
@@ -39406,7 +39649,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ShoppingProduct shopping_product = 226;</code>
      */
     public Builder clearShoppingProduct() {
-      bitField4_ = (bitField4_ & ~0x08000000);
+      bitField4_ = (bitField4_ & ~0x10000000);
       shoppingProduct_ = null;
       if (shoppingProductBuilder_ != null) {
         shoppingProductBuilder_.dispose();
@@ -39423,7 +39666,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ShoppingProduct shopping_product = 226;</code>
      */
     public com.google.ads.googleads.v26.resources.ShoppingProduct.Builder getShoppingProductBuilder() {
-      bitField4_ |= 0x08000000;
+      bitField4_ |= 0x10000000;
       onChanged();
       return internalGetShoppingProductFieldBuilder().getBuilder();
     }
@@ -39475,7 +39718,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the smartCampaignSearchTermView field is set.
      */
     public boolean hasSmartCampaignSearchTermView() {
-      return ((bitField4_ & 0x10000000) != 0);
+      return ((bitField4_ & 0x20000000) != 0);
     }
     /**
      * <pre>
@@ -39508,7 +39751,7 @@ private static final long serialVersionUID = 0L;
       } else {
         smartCampaignSearchTermViewBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x10000000;
+      bitField4_ |= 0x20000000;
       onChanged();
       return this;
     }
@@ -39526,7 +39769,7 @@ private static final long serialVersionUID = 0L;
       } else {
         smartCampaignSearchTermViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x10000000;
+      bitField4_ |= 0x20000000;
       onChanged();
       return this;
     }
@@ -39539,7 +39782,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSmartCampaignSearchTermView(com.google.ads.googleads.v26.resources.SmartCampaignSearchTermView value) {
       if (smartCampaignSearchTermViewBuilder_ == null) {
-        if (((bitField4_ & 0x10000000) != 0) &&
+        if (((bitField4_ & 0x20000000) != 0) &&
           smartCampaignSearchTermView_ != null &&
           smartCampaignSearchTermView_ != com.google.ads.googleads.v26.resources.SmartCampaignSearchTermView.getDefaultInstance()) {
           getSmartCampaignSearchTermViewBuilder().mergeFrom(value);
@@ -39550,7 +39793,7 @@ private static final long serialVersionUID = 0L;
         smartCampaignSearchTermViewBuilder_.mergeFrom(value);
       }
       if (smartCampaignSearchTermView_ != null) {
-        bitField4_ |= 0x10000000;
+        bitField4_ |= 0x20000000;
         onChanged();
       }
       return this;
@@ -39563,7 +39806,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SmartCampaignSearchTermView smart_campaign_search_term_view = 170;</code>
      */
     public Builder clearSmartCampaignSearchTermView() {
-      bitField4_ = (bitField4_ & ~0x10000000);
+      bitField4_ = (bitField4_ & ~0x20000000);
       smartCampaignSearchTermView_ = null;
       if (smartCampaignSearchTermViewBuilder_ != null) {
         smartCampaignSearchTermViewBuilder_.dispose();
@@ -39580,7 +39823,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SmartCampaignSearchTermView smart_campaign_search_term_view = 170;</code>
      */
     public com.google.ads.googleads.v26.resources.SmartCampaignSearchTermView.Builder getSmartCampaignSearchTermViewBuilder() {
-      bitField4_ |= 0x10000000;
+      bitField4_ |= 0x20000000;
       onChanged();
       return internalGetSmartCampaignSearchTermViewFieldBuilder().getBuilder();
     }
@@ -39632,7 +39875,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the targetingExpansionView field is set.
      */
     public boolean hasTargetingExpansionView() {
-      return ((bitField4_ & 0x20000000) != 0);
+      return ((bitField4_ & 0x40000000) != 0);
     }
     /**
      * <pre>
@@ -39665,7 +39908,7 @@ private static final long serialVersionUID = 0L;
       } else {
         targetingExpansionViewBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x20000000;
+      bitField4_ |= 0x40000000;
       onChanged();
       return this;
     }
@@ -39683,7 +39926,7 @@ private static final long serialVersionUID = 0L;
       } else {
         targetingExpansionViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x20000000;
+      bitField4_ |= 0x40000000;
       onChanged();
       return this;
     }
@@ -39696,7 +39939,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeTargetingExpansionView(com.google.ads.googleads.v26.resources.TargetingExpansionView value) {
       if (targetingExpansionViewBuilder_ == null) {
-        if (((bitField4_ & 0x20000000) != 0) &&
+        if (((bitField4_ & 0x40000000) != 0) &&
           targetingExpansionView_ != null &&
           targetingExpansionView_ != com.google.ads.googleads.v26.resources.TargetingExpansionView.getDefaultInstance()) {
           getTargetingExpansionViewBuilder().mergeFrom(value);
@@ -39707,7 +39950,7 @@ private static final long serialVersionUID = 0L;
         targetingExpansionViewBuilder_.mergeFrom(value);
       }
       if (targetingExpansionView_ != null) {
-        bitField4_ |= 0x20000000;
+        bitField4_ |= 0x40000000;
         onChanged();
       }
       return this;
@@ -39720,7 +39963,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.TargetingExpansionView targeting_expansion_view = 244;</code>
      */
     public Builder clearTargetingExpansionView() {
-      bitField4_ = (bitField4_ & ~0x20000000);
+      bitField4_ = (bitField4_ & ~0x40000000);
       targetingExpansionView_ = null;
       if (targetingExpansionViewBuilder_ != null) {
         targetingExpansionViewBuilder_.dispose();
@@ -39737,7 +39980,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.TargetingExpansionView targeting_expansion_view = 244;</code>
      */
     public com.google.ads.googleads.v26.resources.TargetingExpansionView.Builder getTargetingExpansionViewBuilder() {
-      bitField4_ |= 0x20000000;
+      bitField4_ |= 0x40000000;
       onChanged();
       return internalGetTargetingExpansionViewFieldBuilder().getBuilder();
     }
@@ -39789,7 +40032,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the thirdPartyAppAnalyticsLink field is set.
      */
     public boolean hasThirdPartyAppAnalyticsLink() {
-      return ((bitField4_ & 0x40000000) != 0);
+      return ((bitField4_ & 0x80000000) != 0);
     }
     /**
      * <pre>
@@ -39822,7 +40065,7 @@ private static final long serialVersionUID = 0L;
       } else {
         thirdPartyAppAnalyticsLinkBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x40000000;
+      bitField4_ |= 0x80000000;
       onChanged();
       return this;
     }
@@ -39840,7 +40083,7 @@ private static final long serialVersionUID = 0L;
       } else {
         thirdPartyAppAnalyticsLinkBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x40000000;
+      bitField4_ |= 0x80000000;
       onChanged();
       return this;
     }
@@ -39853,7 +40096,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeThirdPartyAppAnalyticsLink(com.google.ads.googleads.v26.resources.ThirdPartyAppAnalyticsLink value) {
       if (thirdPartyAppAnalyticsLinkBuilder_ == null) {
-        if (((bitField4_ & 0x40000000) != 0) &&
+        if (((bitField4_ & 0x80000000) != 0) &&
           thirdPartyAppAnalyticsLink_ != null &&
           thirdPartyAppAnalyticsLink_ != com.google.ads.googleads.v26.resources.ThirdPartyAppAnalyticsLink.getDefaultInstance()) {
           getThirdPartyAppAnalyticsLinkBuilder().mergeFrom(value);
@@ -39864,7 +40107,7 @@ private static final long serialVersionUID = 0L;
         thirdPartyAppAnalyticsLinkBuilder_.mergeFrom(value);
       }
       if (thirdPartyAppAnalyticsLink_ != null) {
-        bitField4_ |= 0x40000000;
+        bitField4_ |= 0x80000000;
         onChanged();
       }
       return this;
@@ -39877,7 +40120,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ThirdPartyAppAnalyticsLink third_party_app_analytics_link = 144;</code>
      */
     public Builder clearThirdPartyAppAnalyticsLink() {
-      bitField4_ = (bitField4_ & ~0x40000000);
+      bitField4_ = (bitField4_ & ~0x80000000);
       thirdPartyAppAnalyticsLink_ = null;
       if (thirdPartyAppAnalyticsLinkBuilder_ != null) {
         thirdPartyAppAnalyticsLinkBuilder_.dispose();
@@ -39894,7 +40137,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ThirdPartyAppAnalyticsLink third_party_app_analytics_link = 144;</code>
      */
     public com.google.ads.googleads.v26.resources.ThirdPartyAppAnalyticsLink.Builder getThirdPartyAppAnalyticsLinkBuilder() {
-      bitField4_ |= 0x40000000;
+      bitField4_ |= 0x80000000;
       onChanged();
       return internalGetThirdPartyAppAnalyticsLinkFieldBuilder().getBuilder();
     }
@@ -39946,7 +40189,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the topicView field is set.
      */
     public boolean hasTopicView() {
-      return ((bitField4_ & 0x80000000) != 0);
+      return ((bitField5_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -39979,7 +40222,7 @@ private static final long serialVersionUID = 0L;
       } else {
         topicViewBuilder_.setMessage(value);
       }
-      bitField4_ |= 0x80000000;
+      bitField5_ |= 0x00000001;
       onChanged();
       return this;
     }
@@ -39997,7 +40240,7 @@ private static final long serialVersionUID = 0L;
       } else {
         topicViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField4_ |= 0x80000000;
+      bitField5_ |= 0x00000001;
       onChanged();
       return this;
     }
@@ -40010,7 +40253,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeTopicView(com.google.ads.googleads.v26.resources.TopicView value) {
       if (topicViewBuilder_ == null) {
-        if (((bitField4_ & 0x80000000) != 0) &&
+        if (((bitField5_ & 0x00000001) != 0) &&
           topicView_ != null &&
           topicView_ != com.google.ads.googleads.v26.resources.TopicView.getDefaultInstance()) {
           getTopicViewBuilder().mergeFrom(value);
@@ -40021,7 +40264,7 @@ private static final long serialVersionUID = 0L;
         topicViewBuilder_.mergeFrom(value);
       }
       if (topicView_ != null) {
-        bitField4_ |= 0x80000000;
+        bitField5_ |= 0x00000001;
         onChanged();
       }
       return this;
@@ -40034,7 +40277,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.TopicView topic_view = 44;</code>
      */
     public Builder clearTopicView() {
-      bitField4_ = (bitField4_ & ~0x80000000);
+      bitField5_ = (bitField5_ & ~0x00000001);
       topicView_ = null;
       if (topicViewBuilder_ != null) {
         topicViewBuilder_.dispose();
@@ -40051,7 +40294,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.TopicView topic_view = 44;</code>
      */
     public com.google.ads.googleads.v26.resources.TopicView.Builder getTopicViewBuilder() {
-      bitField4_ |= 0x80000000;
+      bitField5_ |= 0x00000001;
       onChanged();
       return internalGetTopicViewFieldBuilder().getBuilder();
     }
@@ -40103,7 +40346,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the travelActivityGroupView field is set.
      */
     public boolean hasTravelActivityGroupView() {
-      return ((bitField5_ & 0x00000001) != 0);
+      return ((bitField5_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -40136,7 +40379,7 @@ private static final long serialVersionUID = 0L;
       } else {
         travelActivityGroupViewBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000001;
+      bitField5_ |= 0x00000002;
       onChanged();
       return this;
     }
@@ -40154,7 +40397,7 @@ private static final long serialVersionUID = 0L;
       } else {
         travelActivityGroupViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000001;
+      bitField5_ |= 0x00000002;
       onChanged();
       return this;
     }
@@ -40167,7 +40410,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeTravelActivityGroupView(com.google.ads.googleads.v26.resources.TravelActivityGroupView value) {
       if (travelActivityGroupViewBuilder_ == null) {
-        if (((bitField5_ & 0x00000001) != 0) &&
+        if (((bitField5_ & 0x00000002) != 0) &&
           travelActivityGroupView_ != null &&
           travelActivityGroupView_ != com.google.ads.googleads.v26.resources.TravelActivityGroupView.getDefaultInstance()) {
           getTravelActivityGroupViewBuilder().mergeFrom(value);
@@ -40178,7 +40421,7 @@ private static final long serialVersionUID = 0L;
         travelActivityGroupViewBuilder_.mergeFrom(value);
       }
       if (travelActivityGroupView_ != null) {
-        bitField5_ |= 0x00000001;
+        bitField5_ |= 0x00000002;
         onChanged();
       }
       return this;
@@ -40191,7 +40434,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.TravelActivityGroupView travel_activity_group_view = 201;</code>
      */
     public Builder clearTravelActivityGroupView() {
-      bitField5_ = (bitField5_ & ~0x00000001);
+      bitField5_ = (bitField5_ & ~0x00000002);
       travelActivityGroupView_ = null;
       if (travelActivityGroupViewBuilder_ != null) {
         travelActivityGroupViewBuilder_.dispose();
@@ -40208,7 +40451,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.TravelActivityGroupView travel_activity_group_view = 201;</code>
      */
     public com.google.ads.googleads.v26.resources.TravelActivityGroupView.Builder getTravelActivityGroupViewBuilder() {
-      bitField5_ |= 0x00000001;
+      bitField5_ |= 0x00000002;
       onChanged();
       return internalGetTravelActivityGroupViewFieldBuilder().getBuilder();
     }
@@ -40260,7 +40503,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the travelActivityPerformanceView field is set.
      */
     public boolean hasTravelActivityPerformanceView() {
-      return ((bitField5_ & 0x00000002) != 0);
+      return ((bitField5_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -40293,7 +40536,7 @@ private static final long serialVersionUID = 0L;
       } else {
         travelActivityPerformanceViewBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000002;
+      bitField5_ |= 0x00000004;
       onChanged();
       return this;
     }
@@ -40311,7 +40554,7 @@ private static final long serialVersionUID = 0L;
       } else {
         travelActivityPerformanceViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000002;
+      bitField5_ |= 0x00000004;
       onChanged();
       return this;
     }
@@ -40324,7 +40567,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeTravelActivityPerformanceView(com.google.ads.googleads.v26.resources.TravelActivityPerformanceView value) {
       if (travelActivityPerformanceViewBuilder_ == null) {
-        if (((bitField5_ & 0x00000002) != 0) &&
+        if (((bitField5_ & 0x00000004) != 0) &&
           travelActivityPerformanceView_ != null &&
           travelActivityPerformanceView_ != com.google.ads.googleads.v26.resources.TravelActivityPerformanceView.getDefaultInstance()) {
           getTravelActivityPerformanceViewBuilder().mergeFrom(value);
@@ -40335,7 +40578,7 @@ private static final long serialVersionUID = 0L;
         travelActivityPerformanceViewBuilder_.mergeFrom(value);
       }
       if (travelActivityPerformanceView_ != null) {
-        bitField5_ |= 0x00000002;
+        bitField5_ |= 0x00000004;
         onChanged();
       }
       return this;
@@ -40348,7 +40591,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.TravelActivityPerformanceView travel_activity_performance_view = 200;</code>
      */
     public Builder clearTravelActivityPerformanceView() {
-      bitField5_ = (bitField5_ & ~0x00000002);
+      bitField5_ = (bitField5_ & ~0x00000004);
       travelActivityPerformanceView_ = null;
       if (travelActivityPerformanceViewBuilder_ != null) {
         travelActivityPerformanceViewBuilder_.dispose();
@@ -40365,7 +40608,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.TravelActivityPerformanceView travel_activity_performance_view = 200;</code>
      */
     public com.google.ads.googleads.v26.resources.TravelActivityPerformanceView.Builder getTravelActivityPerformanceViewBuilder() {
-      bitField5_ |= 0x00000002;
+      bitField5_ |= 0x00000004;
       onChanged();
       return internalGetTravelActivityPerformanceViewFieldBuilder().getBuilder();
     }
@@ -40417,7 +40660,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the experiment field is set.
      */
     public boolean hasExperiment() {
-      return ((bitField5_ & 0x00000004) != 0);
+      return ((bitField5_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -40450,7 +40693,7 @@ private static final long serialVersionUID = 0L;
       } else {
         experimentBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000004;
+      bitField5_ |= 0x00000008;
       onChanged();
       return this;
     }
@@ -40468,7 +40711,7 @@ private static final long serialVersionUID = 0L;
       } else {
         experimentBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000004;
+      bitField5_ |= 0x00000008;
       onChanged();
       return this;
     }
@@ -40481,7 +40724,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeExperiment(com.google.ads.googleads.v26.resources.Experiment value) {
       if (experimentBuilder_ == null) {
-        if (((bitField5_ & 0x00000004) != 0) &&
+        if (((bitField5_ & 0x00000008) != 0) &&
           experiment_ != null &&
           experiment_ != com.google.ads.googleads.v26.resources.Experiment.getDefaultInstance()) {
           getExperimentBuilder().mergeFrom(value);
@@ -40492,7 +40735,7 @@ private static final long serialVersionUID = 0L;
         experimentBuilder_.mergeFrom(value);
       }
       if (experiment_ != null) {
-        bitField5_ |= 0x00000004;
+        bitField5_ |= 0x00000008;
         onChanged();
       }
       return this;
@@ -40505,7 +40748,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.Experiment experiment = 133;</code>
      */
     public Builder clearExperiment() {
-      bitField5_ = (bitField5_ & ~0x00000004);
+      bitField5_ = (bitField5_ & ~0x00000008);
       experiment_ = null;
       if (experimentBuilder_ != null) {
         experimentBuilder_.dispose();
@@ -40522,7 +40765,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.Experiment experiment = 133;</code>
      */
     public com.google.ads.googleads.v26.resources.Experiment.Builder getExperimentBuilder() {
-      bitField5_ |= 0x00000004;
+      bitField5_ |= 0x00000008;
       onChanged();
       return internalGetExperimentFieldBuilder().getBuilder();
     }
@@ -40574,7 +40817,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the experimentArm field is set.
      */
     public boolean hasExperimentArm() {
-      return ((bitField5_ & 0x00000008) != 0);
+      return ((bitField5_ & 0x00000010) != 0);
     }
     /**
      * <pre>
@@ -40607,7 +40850,7 @@ private static final long serialVersionUID = 0L;
       } else {
         experimentArmBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000008;
+      bitField5_ |= 0x00000010;
       onChanged();
       return this;
     }
@@ -40625,7 +40868,7 @@ private static final long serialVersionUID = 0L;
       } else {
         experimentArmBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000008;
+      bitField5_ |= 0x00000010;
       onChanged();
       return this;
     }
@@ -40638,7 +40881,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeExperimentArm(com.google.ads.googleads.v26.resources.ExperimentArm value) {
       if (experimentArmBuilder_ == null) {
-        if (((bitField5_ & 0x00000008) != 0) &&
+        if (((bitField5_ & 0x00000010) != 0) &&
           experimentArm_ != null &&
           experimentArm_ != com.google.ads.googleads.v26.resources.ExperimentArm.getDefaultInstance()) {
           getExperimentArmBuilder().mergeFrom(value);
@@ -40649,7 +40892,7 @@ private static final long serialVersionUID = 0L;
         experimentArmBuilder_.mergeFrom(value);
       }
       if (experimentArm_ != null) {
-        bitField5_ |= 0x00000008;
+        bitField5_ |= 0x00000010;
         onChanged();
       }
       return this;
@@ -40662,7 +40905,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ExperimentArm experiment_arm = 183;</code>
      */
     public Builder clearExperimentArm() {
-      bitField5_ = (bitField5_ & ~0x00000008);
+      bitField5_ = (bitField5_ & ~0x00000010);
       experimentArm_ = null;
       if (experimentArmBuilder_ != null) {
         experimentArmBuilder_.dispose();
@@ -40679,7 +40922,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.ExperimentArm experiment_arm = 183;</code>
      */
     public com.google.ads.googleads.v26.resources.ExperimentArm.Builder getExperimentArmBuilder() {
-      bitField5_ |= 0x00000008;
+      bitField5_ |= 0x00000010;
       onChanged();
       return internalGetExperimentArmFieldBuilder().getBuilder();
     }
@@ -40731,7 +40974,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the userInterest field is set.
      */
     public boolean hasUserInterest() {
-      return ((bitField5_ & 0x00000010) != 0);
+      return ((bitField5_ & 0x00000020) != 0);
     }
     /**
      * <pre>
@@ -40764,7 +41007,7 @@ private static final long serialVersionUID = 0L;
       } else {
         userInterestBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000010;
+      bitField5_ |= 0x00000020;
       onChanged();
       return this;
     }
@@ -40782,7 +41025,7 @@ private static final long serialVersionUID = 0L;
       } else {
         userInterestBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000010;
+      bitField5_ |= 0x00000020;
       onChanged();
       return this;
     }
@@ -40795,7 +41038,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeUserInterest(com.google.ads.googleads.v26.resources.UserInterest value) {
       if (userInterestBuilder_ == null) {
-        if (((bitField5_ & 0x00000010) != 0) &&
+        if (((bitField5_ & 0x00000020) != 0) &&
           userInterest_ != null &&
           userInterest_ != com.google.ads.googleads.v26.resources.UserInterest.getDefaultInstance()) {
           getUserInterestBuilder().mergeFrom(value);
@@ -40806,7 +41049,7 @@ private static final long serialVersionUID = 0L;
         userInterestBuilder_.mergeFrom(value);
       }
       if (userInterest_ != null) {
-        bitField5_ |= 0x00000010;
+        bitField5_ |= 0x00000020;
         onChanged();
       }
       return this;
@@ -40819,7 +41062,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.UserInterest user_interest = 59;</code>
      */
     public Builder clearUserInterest() {
-      bitField5_ = (bitField5_ & ~0x00000010);
+      bitField5_ = (bitField5_ & ~0x00000020);
       userInterest_ = null;
       if (userInterestBuilder_ != null) {
         userInterestBuilder_.dispose();
@@ -40836,7 +41079,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.UserInterest user_interest = 59;</code>
      */
     public com.google.ads.googleads.v26.resources.UserInterest.Builder getUserInterestBuilder() {
-      bitField5_ |= 0x00000010;
+      bitField5_ |= 0x00000020;
       onChanged();
       return internalGetUserInterestFieldBuilder().getBuilder();
     }
@@ -40888,7 +41131,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the lifeEvent field is set.
      */
     public boolean hasLifeEvent() {
-      return ((bitField5_ & 0x00000020) != 0);
+      return ((bitField5_ & 0x00000040) != 0);
     }
     /**
      * <pre>
@@ -40921,7 +41164,7 @@ private static final long serialVersionUID = 0L;
       } else {
         lifeEventBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000020;
+      bitField5_ |= 0x00000040;
       onChanged();
       return this;
     }
@@ -40939,7 +41182,7 @@ private static final long serialVersionUID = 0L;
       } else {
         lifeEventBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000020;
+      bitField5_ |= 0x00000040;
       onChanged();
       return this;
     }
@@ -40952,7 +41195,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLifeEvent(com.google.ads.googleads.v26.resources.LifeEvent value) {
       if (lifeEventBuilder_ == null) {
-        if (((bitField5_ & 0x00000020) != 0) &&
+        if (((bitField5_ & 0x00000040) != 0) &&
           lifeEvent_ != null &&
           lifeEvent_ != com.google.ads.googleads.v26.resources.LifeEvent.getDefaultInstance()) {
           getLifeEventBuilder().mergeFrom(value);
@@ -40963,7 +41206,7 @@ private static final long serialVersionUID = 0L;
         lifeEventBuilder_.mergeFrom(value);
       }
       if (lifeEvent_ != null) {
-        bitField5_ |= 0x00000020;
+        bitField5_ |= 0x00000040;
         onChanged();
       }
       return this;
@@ -40976,7 +41219,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LifeEvent life_event = 161;</code>
      */
     public Builder clearLifeEvent() {
-      bitField5_ = (bitField5_ & ~0x00000020);
+      bitField5_ = (bitField5_ & ~0x00000040);
       lifeEvent_ = null;
       if (lifeEventBuilder_ != null) {
         lifeEventBuilder_.dispose();
@@ -40993,7 +41236,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LifeEvent life_event = 161;</code>
      */
     public com.google.ads.googleads.v26.resources.LifeEvent.Builder getLifeEventBuilder() {
-      bitField5_ |= 0x00000020;
+      bitField5_ |= 0x00000040;
       onChanged();
       return internalGetLifeEventFieldBuilder().getBuilder();
     }
@@ -41045,7 +41288,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the userList field is set.
      */
     public boolean hasUserList() {
-      return ((bitField5_ & 0x00000040) != 0);
+      return ((bitField5_ & 0x00000080) != 0);
     }
     /**
      * <pre>
@@ -41078,7 +41321,7 @@ private static final long serialVersionUID = 0L;
       } else {
         userListBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000040;
+      bitField5_ |= 0x00000080;
       onChanged();
       return this;
     }
@@ -41096,7 +41339,7 @@ private static final long serialVersionUID = 0L;
       } else {
         userListBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000040;
+      bitField5_ |= 0x00000080;
       onChanged();
       return this;
     }
@@ -41109,7 +41352,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeUserList(com.google.ads.googleads.v26.resources.UserList value) {
       if (userListBuilder_ == null) {
-        if (((bitField5_ & 0x00000040) != 0) &&
+        if (((bitField5_ & 0x00000080) != 0) &&
           userList_ != null &&
           userList_ != com.google.ads.googleads.v26.resources.UserList.getDefaultInstance()) {
           getUserListBuilder().mergeFrom(value);
@@ -41120,7 +41363,7 @@ private static final long serialVersionUID = 0L;
         userListBuilder_.mergeFrom(value);
       }
       if (userList_ != null) {
-        bitField5_ |= 0x00000040;
+        bitField5_ |= 0x00000080;
         onChanged();
       }
       return this;
@@ -41133,7 +41376,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.UserList user_list = 38;</code>
      */
     public Builder clearUserList() {
-      bitField5_ = (bitField5_ & ~0x00000040);
+      bitField5_ = (bitField5_ & ~0x00000080);
       userList_ = null;
       if (userListBuilder_ != null) {
         userListBuilder_.dispose();
@@ -41150,7 +41393,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.UserList user_list = 38;</code>
      */
     public com.google.ads.googleads.v26.resources.UserList.Builder getUserListBuilder() {
-      bitField5_ |= 0x00000040;
+      bitField5_ |= 0x00000080;
       onChanged();
       return internalGetUserListFieldBuilder().getBuilder();
     }
@@ -41202,7 +41445,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the userListCustomerType field is set.
      */
     public boolean hasUserListCustomerType() {
-      return ((bitField5_ & 0x00000080) != 0);
+      return ((bitField5_ & 0x00000100) != 0);
     }
     /**
      * <pre>
@@ -41235,7 +41478,7 @@ private static final long serialVersionUID = 0L;
       } else {
         userListCustomerTypeBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000080;
+      bitField5_ |= 0x00000100;
       onChanged();
       return this;
     }
@@ -41253,7 +41496,7 @@ private static final long serialVersionUID = 0L;
       } else {
         userListCustomerTypeBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000080;
+      bitField5_ |= 0x00000100;
       onChanged();
       return this;
     }
@@ -41266,7 +41509,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeUserListCustomerType(com.google.ads.googleads.v26.resources.UserListCustomerType value) {
       if (userListCustomerTypeBuilder_ == null) {
-        if (((bitField5_ & 0x00000080) != 0) &&
+        if (((bitField5_ & 0x00000100) != 0) &&
           userListCustomerType_ != null &&
           userListCustomerType_ != com.google.ads.googleads.v26.resources.UserListCustomerType.getDefaultInstance()) {
           getUserListCustomerTypeBuilder().mergeFrom(value);
@@ -41277,7 +41520,7 @@ private static final long serialVersionUID = 0L;
         userListCustomerTypeBuilder_.mergeFrom(value);
       }
       if (userListCustomerType_ != null) {
-        bitField5_ |= 0x00000080;
+        bitField5_ |= 0x00000100;
         onChanged();
       }
       return this;
@@ -41290,7 +41533,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.UserListCustomerType user_list_customer_type = 225;</code>
      */
     public Builder clearUserListCustomerType() {
-      bitField5_ = (bitField5_ & ~0x00000080);
+      bitField5_ = (bitField5_ & ~0x00000100);
       userListCustomerType_ = null;
       if (userListCustomerTypeBuilder_ != null) {
         userListCustomerTypeBuilder_.dispose();
@@ -41307,7 +41550,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.UserListCustomerType user_list_customer_type = 225;</code>
      */
     public com.google.ads.googleads.v26.resources.UserListCustomerType.Builder getUserListCustomerTypeBuilder() {
-      bitField5_ |= 0x00000080;
+      bitField5_ |= 0x00000100;
       onChanged();
       return internalGetUserListCustomerTypeFieldBuilder().getBuilder();
     }
@@ -41359,7 +41602,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the userLocationView field is set.
      */
     public boolean hasUserLocationView() {
-      return ((bitField5_ & 0x00000100) != 0);
+      return ((bitField5_ & 0x00000200) != 0);
     }
     /**
      * <pre>
@@ -41392,7 +41635,7 @@ private static final long serialVersionUID = 0L;
       } else {
         userLocationViewBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000100;
+      bitField5_ |= 0x00000200;
       onChanged();
       return this;
     }
@@ -41410,7 +41653,7 @@ private static final long serialVersionUID = 0L;
       } else {
         userLocationViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000100;
+      bitField5_ |= 0x00000200;
       onChanged();
       return this;
     }
@@ -41423,7 +41666,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeUserLocationView(com.google.ads.googleads.v26.resources.UserLocationView value) {
       if (userLocationViewBuilder_ == null) {
-        if (((bitField5_ & 0x00000100) != 0) &&
+        if (((bitField5_ & 0x00000200) != 0) &&
           userLocationView_ != null &&
           userLocationView_ != com.google.ads.googleads.v26.resources.UserLocationView.getDefaultInstance()) {
           getUserLocationViewBuilder().mergeFrom(value);
@@ -41434,7 +41677,7 @@ private static final long serialVersionUID = 0L;
         userLocationViewBuilder_.mergeFrom(value);
       }
       if (userLocationView_ != null) {
-        bitField5_ |= 0x00000100;
+        bitField5_ |= 0x00000200;
         onChanged();
       }
       return this;
@@ -41447,7 +41690,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.UserLocationView user_location_view = 135;</code>
      */
     public Builder clearUserLocationView() {
-      bitField5_ = (bitField5_ & ~0x00000100);
+      bitField5_ = (bitField5_ & ~0x00000200);
       userLocationView_ = null;
       if (userLocationViewBuilder_ != null) {
         userLocationViewBuilder_.dispose();
@@ -41464,7 +41707,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.UserLocationView user_location_view = 135;</code>
      */
     public com.google.ads.googleads.v26.resources.UserLocationView.Builder getUserLocationViewBuilder() {
-      bitField5_ |= 0x00000100;
+      bitField5_ |= 0x00000200;
       onChanged();
       return internalGetUserLocationViewFieldBuilder().getBuilder();
     }
@@ -41516,7 +41759,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the remarketingAction field is set.
      */
     public boolean hasRemarketingAction() {
-      return ((bitField5_ & 0x00000200) != 0);
+      return ((bitField5_ & 0x00000400) != 0);
     }
     /**
      * <pre>
@@ -41549,7 +41792,7 @@ private static final long serialVersionUID = 0L;
       } else {
         remarketingActionBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000200;
+      bitField5_ |= 0x00000400;
       onChanged();
       return this;
     }
@@ -41567,7 +41810,7 @@ private static final long serialVersionUID = 0L;
       } else {
         remarketingActionBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000200;
+      bitField5_ |= 0x00000400;
       onChanged();
       return this;
     }
@@ -41580,7 +41823,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeRemarketingAction(com.google.ads.googleads.v26.resources.RemarketingAction value) {
       if (remarketingActionBuilder_ == null) {
-        if (((bitField5_ & 0x00000200) != 0) &&
+        if (((bitField5_ & 0x00000400) != 0) &&
           remarketingAction_ != null &&
           remarketingAction_ != com.google.ads.googleads.v26.resources.RemarketingAction.getDefaultInstance()) {
           getRemarketingActionBuilder().mergeFrom(value);
@@ -41591,7 +41834,7 @@ private static final long serialVersionUID = 0L;
         remarketingActionBuilder_.mergeFrom(value);
       }
       if (remarketingAction_ != null) {
-        bitField5_ |= 0x00000200;
+        bitField5_ |= 0x00000400;
         onChanged();
       }
       return this;
@@ -41604,7 +41847,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.RemarketingAction remarketing_action = 60;</code>
      */
     public Builder clearRemarketingAction() {
-      bitField5_ = (bitField5_ & ~0x00000200);
+      bitField5_ = (bitField5_ & ~0x00000400);
       remarketingAction_ = null;
       if (remarketingActionBuilder_ != null) {
         remarketingActionBuilder_.dispose();
@@ -41621,7 +41864,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.RemarketingAction remarketing_action = 60;</code>
      */
     public com.google.ads.googleads.v26.resources.RemarketingAction.Builder getRemarketingActionBuilder() {
-      bitField5_ |= 0x00000200;
+      bitField5_ |= 0x00000400;
       onChanged();
       return internalGetRemarketingActionFieldBuilder().getBuilder();
     }
@@ -41673,7 +41916,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the topicConstant field is set.
      */
     public boolean hasTopicConstant() {
-      return ((bitField5_ & 0x00000400) != 0);
+      return ((bitField5_ & 0x00000800) != 0);
     }
     /**
      * <pre>
@@ -41706,7 +41949,7 @@ private static final long serialVersionUID = 0L;
       } else {
         topicConstantBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000400;
+      bitField5_ |= 0x00000800;
       onChanged();
       return this;
     }
@@ -41724,7 +41967,7 @@ private static final long serialVersionUID = 0L;
       } else {
         topicConstantBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000400;
+      bitField5_ |= 0x00000800;
       onChanged();
       return this;
     }
@@ -41737,7 +41980,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeTopicConstant(com.google.ads.googleads.v26.resources.TopicConstant value) {
       if (topicConstantBuilder_ == null) {
-        if (((bitField5_ & 0x00000400) != 0) &&
+        if (((bitField5_ & 0x00000800) != 0) &&
           topicConstant_ != null &&
           topicConstant_ != com.google.ads.googleads.v26.resources.TopicConstant.getDefaultInstance()) {
           getTopicConstantBuilder().mergeFrom(value);
@@ -41748,7 +41991,7 @@ private static final long serialVersionUID = 0L;
         topicConstantBuilder_.mergeFrom(value);
       }
       if (topicConstant_ != null) {
-        bitField5_ |= 0x00000400;
+        bitField5_ |= 0x00000800;
         onChanged();
       }
       return this;
@@ -41761,7 +42004,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.TopicConstant topic_constant = 31;</code>
      */
     public Builder clearTopicConstant() {
-      bitField5_ = (bitField5_ & ~0x00000400);
+      bitField5_ = (bitField5_ & ~0x00000800);
       topicConstant_ = null;
       if (topicConstantBuilder_ != null) {
         topicConstantBuilder_.dispose();
@@ -41778,7 +42021,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.TopicConstant topic_constant = 31;</code>
      */
     public com.google.ads.googleads.v26.resources.TopicConstant.Builder getTopicConstantBuilder() {
-      bitField5_ |= 0x00000400;
+      bitField5_ |= 0x00000800;
       onChanged();
       return internalGetTopicConstantFieldBuilder().getBuilder();
     }
@@ -41830,7 +42073,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the video field is set.
      */
     public boolean hasVideo() {
-      return ((bitField5_ & 0x00000800) != 0);
+      return ((bitField5_ & 0x00001000) != 0);
     }
     /**
      * <pre>
@@ -41863,7 +42106,7 @@ private static final long serialVersionUID = 0L;
       } else {
         videoBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00000800;
+      bitField5_ |= 0x00001000;
       onChanged();
       return this;
     }
@@ -41881,7 +42124,7 @@ private static final long serialVersionUID = 0L;
       } else {
         videoBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00000800;
+      bitField5_ |= 0x00001000;
       onChanged();
       return this;
     }
@@ -41894,7 +42137,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVideo(com.google.ads.googleads.v26.resources.Video value) {
       if (videoBuilder_ == null) {
-        if (((bitField5_ & 0x00000800) != 0) &&
+        if (((bitField5_ & 0x00001000) != 0) &&
           video_ != null &&
           video_ != com.google.ads.googleads.v26.resources.Video.getDefaultInstance()) {
           getVideoBuilder().mergeFrom(value);
@@ -41905,7 +42148,7 @@ private static final long serialVersionUID = 0L;
         videoBuilder_.mergeFrom(value);
       }
       if (video_ != null) {
-        bitField5_ |= 0x00000800;
+        bitField5_ |= 0x00001000;
         onChanged();
       }
       return this;
@@ -41918,7 +42161,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.Video video = 39;</code>
      */
     public Builder clearVideo() {
-      bitField5_ = (bitField5_ & ~0x00000800);
+      bitField5_ = (bitField5_ & ~0x00001000);
       video_ = null;
       if (videoBuilder_ != null) {
         videoBuilder_.dispose();
@@ -41935,7 +42178,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.Video video = 39;</code>
      */
     public com.google.ads.googleads.v26.resources.Video.Builder getVideoBuilder() {
-      bitField5_ |= 0x00000800;
+      bitField5_ |= 0x00001000;
       onChanged();
       return internalGetVideoFieldBuilder().getBuilder();
     }
@@ -41987,7 +42230,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the videoEnhancement field is set.
      */
     public boolean hasVideoEnhancement() {
-      return ((bitField5_ & 0x00001000) != 0);
+      return ((bitField5_ & 0x00002000) != 0);
     }
     /**
      * <pre>
@@ -42020,7 +42263,7 @@ private static final long serialVersionUID = 0L;
       } else {
         videoEnhancementBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00001000;
+      bitField5_ |= 0x00002000;
       onChanged();
       return this;
     }
@@ -42038,7 +42281,7 @@ private static final long serialVersionUID = 0L;
       } else {
         videoEnhancementBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00001000;
+      bitField5_ |= 0x00002000;
       onChanged();
       return this;
     }
@@ -42051,7 +42294,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVideoEnhancement(com.google.ads.googleads.v26.resources.VideoEnhancement value) {
       if (videoEnhancementBuilder_ == null) {
-        if (((bitField5_ & 0x00001000) != 0) &&
+        if (((bitField5_ & 0x00002000) != 0) &&
           videoEnhancement_ != null &&
           videoEnhancement_ != com.google.ads.googleads.v26.resources.VideoEnhancement.getDefaultInstance()) {
           getVideoEnhancementBuilder().mergeFrom(value);
@@ -42062,7 +42305,7 @@ private static final long serialVersionUID = 0L;
         videoEnhancementBuilder_.mergeFrom(value);
       }
       if (videoEnhancement_ != null) {
-        bitField5_ |= 0x00001000;
+        bitField5_ |= 0x00002000;
         onChanged();
       }
       return this;
@@ -42075,7 +42318,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.VideoEnhancement video_enhancement = 250;</code>
      */
     public Builder clearVideoEnhancement() {
-      bitField5_ = (bitField5_ & ~0x00001000);
+      bitField5_ = (bitField5_ & ~0x00002000);
       videoEnhancement_ = null;
       if (videoEnhancementBuilder_ != null) {
         videoEnhancementBuilder_.dispose();
@@ -42092,7 +42335,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.VideoEnhancement video_enhancement = 250;</code>
      */
     public com.google.ads.googleads.v26.resources.VideoEnhancement.Builder getVideoEnhancementBuilder() {
-      bitField5_ |= 0x00001000;
+      bitField5_ |= 0x00002000;
       onChanged();
       return internalGetVideoEnhancementFieldBuilder().getBuilder();
     }
@@ -42144,7 +42387,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the webpageView field is set.
      */
     public boolean hasWebpageView() {
-      return ((bitField5_ & 0x00002000) != 0);
+      return ((bitField5_ & 0x00004000) != 0);
     }
     /**
      * <pre>
@@ -42177,7 +42420,7 @@ private static final long serialVersionUID = 0L;
       } else {
         webpageViewBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00002000;
+      bitField5_ |= 0x00004000;
       onChanged();
       return this;
     }
@@ -42195,7 +42438,7 @@ private static final long serialVersionUID = 0L;
       } else {
         webpageViewBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00002000;
+      bitField5_ |= 0x00004000;
       onChanged();
       return this;
     }
@@ -42208,7 +42451,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeWebpageView(com.google.ads.googleads.v26.resources.WebpageView value) {
       if (webpageViewBuilder_ == null) {
-        if (((bitField5_ & 0x00002000) != 0) &&
+        if (((bitField5_ & 0x00004000) != 0) &&
           webpageView_ != null &&
           webpageView_ != com.google.ads.googleads.v26.resources.WebpageView.getDefaultInstance()) {
           getWebpageViewBuilder().mergeFrom(value);
@@ -42219,7 +42462,7 @@ private static final long serialVersionUID = 0L;
         webpageViewBuilder_.mergeFrom(value);
       }
       if (webpageView_ != null) {
-        bitField5_ |= 0x00002000;
+        bitField5_ |= 0x00004000;
         onChanged();
       }
       return this;
@@ -42232,7 +42475,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.WebpageView webpage_view = 162;</code>
      */
     public Builder clearWebpageView() {
-      bitField5_ = (bitField5_ & ~0x00002000);
+      bitField5_ = (bitField5_ & ~0x00004000);
       webpageView_ = null;
       if (webpageViewBuilder_ != null) {
         webpageViewBuilder_.dispose();
@@ -42249,7 +42492,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.WebpageView webpage_view = 162;</code>
      */
     public com.google.ads.googleads.v26.resources.WebpageView.Builder getWebpageViewBuilder() {
-      bitField5_ |= 0x00002000;
+      bitField5_ |= 0x00004000;
       onChanged();
       return internalGetWebpageViewFieldBuilder().getBuilder();
     }
@@ -42301,7 +42544,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the leadFormSubmissionData field is set.
      */
     public boolean hasLeadFormSubmissionData() {
-      return ((bitField5_ & 0x00004000) != 0);
+      return ((bitField5_ & 0x00008000) != 0);
     }
     /**
      * <pre>
@@ -42334,7 +42577,7 @@ private static final long serialVersionUID = 0L;
       } else {
         leadFormSubmissionDataBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00004000;
+      bitField5_ |= 0x00008000;
       onChanged();
       return this;
     }
@@ -42352,7 +42595,7 @@ private static final long serialVersionUID = 0L;
       } else {
         leadFormSubmissionDataBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00004000;
+      bitField5_ |= 0x00008000;
       onChanged();
       return this;
     }
@@ -42365,7 +42608,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLeadFormSubmissionData(com.google.ads.googleads.v26.resources.LeadFormSubmissionData value) {
       if (leadFormSubmissionDataBuilder_ == null) {
-        if (((bitField5_ & 0x00004000) != 0) &&
+        if (((bitField5_ & 0x00008000) != 0) &&
           leadFormSubmissionData_ != null &&
           leadFormSubmissionData_ != com.google.ads.googleads.v26.resources.LeadFormSubmissionData.getDefaultInstance()) {
           getLeadFormSubmissionDataBuilder().mergeFrom(value);
@@ -42376,7 +42619,7 @@ private static final long serialVersionUID = 0L;
         leadFormSubmissionDataBuilder_.mergeFrom(value);
       }
       if (leadFormSubmissionData_ != null) {
-        bitField5_ |= 0x00004000;
+        bitField5_ |= 0x00008000;
         onChanged();
       }
       return this;
@@ -42389,7 +42632,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LeadFormSubmissionData lead_form_submission_data = 192;</code>
      */
     public Builder clearLeadFormSubmissionData() {
-      bitField5_ = (bitField5_ & ~0x00004000);
+      bitField5_ = (bitField5_ & ~0x00008000);
       leadFormSubmissionData_ = null;
       if (leadFormSubmissionDataBuilder_ != null) {
         leadFormSubmissionDataBuilder_.dispose();
@@ -42406,7 +42649,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LeadFormSubmissionData lead_form_submission_data = 192;</code>
      */
     public com.google.ads.googleads.v26.resources.LeadFormSubmissionData.Builder getLeadFormSubmissionDataBuilder() {
-      bitField5_ |= 0x00004000;
+      bitField5_ |= 0x00008000;
       onChanged();
       return internalGetLeadFormSubmissionDataFieldBuilder().getBuilder();
     }
@@ -42458,7 +42701,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the localServicesLead field is set.
      */
     public boolean hasLocalServicesLead() {
-      return ((bitField5_ & 0x00008000) != 0);
+      return ((bitField5_ & 0x00010000) != 0);
     }
     /**
      * <pre>
@@ -42491,7 +42734,7 @@ private static final long serialVersionUID = 0L;
       } else {
         localServicesLeadBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00008000;
+      bitField5_ |= 0x00010000;
       onChanged();
       return this;
     }
@@ -42509,7 +42752,7 @@ private static final long serialVersionUID = 0L;
       } else {
         localServicesLeadBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00008000;
+      bitField5_ |= 0x00010000;
       onChanged();
       return this;
     }
@@ -42522,7 +42765,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLocalServicesLead(com.google.ads.googleads.v26.resources.LocalServicesLead value) {
       if (localServicesLeadBuilder_ == null) {
-        if (((bitField5_ & 0x00008000) != 0) &&
+        if (((bitField5_ & 0x00010000) != 0) &&
           localServicesLead_ != null &&
           localServicesLead_ != com.google.ads.googleads.v26.resources.LocalServicesLead.getDefaultInstance()) {
           getLocalServicesLeadBuilder().mergeFrom(value);
@@ -42533,7 +42776,7 @@ private static final long serialVersionUID = 0L;
         localServicesLeadBuilder_.mergeFrom(value);
       }
       if (localServicesLead_ != null) {
-        bitField5_ |= 0x00008000;
+        bitField5_ |= 0x00010000;
         onChanged();
       }
       return this;
@@ -42546,7 +42789,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LocalServicesLead local_services_lead = 210;</code>
      */
     public Builder clearLocalServicesLead() {
-      bitField5_ = (bitField5_ & ~0x00008000);
+      bitField5_ = (bitField5_ & ~0x00010000);
       localServicesLead_ = null;
       if (localServicesLeadBuilder_ != null) {
         localServicesLeadBuilder_.dispose();
@@ -42563,7 +42806,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LocalServicesLead local_services_lead = 210;</code>
      */
     public com.google.ads.googleads.v26.resources.LocalServicesLead.Builder getLocalServicesLeadBuilder() {
-      bitField5_ |= 0x00008000;
+      bitField5_ |= 0x00010000;
       onChanged();
       return internalGetLocalServicesLeadFieldBuilder().getBuilder();
     }
@@ -42615,7 +42858,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the localServicesLeadConversation field is set.
      */
     public boolean hasLocalServicesLeadConversation() {
-      return ((bitField5_ & 0x00010000) != 0);
+      return ((bitField5_ & 0x00020000) != 0);
     }
     /**
      * <pre>
@@ -42648,7 +42891,7 @@ private static final long serialVersionUID = 0L;
       } else {
         localServicesLeadConversationBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00010000;
+      bitField5_ |= 0x00020000;
       onChanged();
       return this;
     }
@@ -42666,7 +42909,7 @@ private static final long serialVersionUID = 0L;
       } else {
         localServicesLeadConversationBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00010000;
+      bitField5_ |= 0x00020000;
       onChanged();
       return this;
     }
@@ -42679,7 +42922,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLocalServicesLeadConversation(com.google.ads.googleads.v26.resources.LocalServicesLeadConversation value) {
       if (localServicesLeadConversationBuilder_ == null) {
-        if (((bitField5_ & 0x00010000) != 0) &&
+        if (((bitField5_ & 0x00020000) != 0) &&
           localServicesLeadConversation_ != null &&
           localServicesLeadConversation_ != com.google.ads.googleads.v26.resources.LocalServicesLeadConversation.getDefaultInstance()) {
           getLocalServicesLeadConversationBuilder().mergeFrom(value);
@@ -42690,7 +42933,7 @@ private static final long serialVersionUID = 0L;
         localServicesLeadConversationBuilder_.mergeFrom(value);
       }
       if (localServicesLeadConversation_ != null) {
-        bitField5_ |= 0x00010000;
+        bitField5_ |= 0x00020000;
         onChanged();
       }
       return this;
@@ -42703,7 +42946,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LocalServicesLeadConversation local_services_lead_conversation = 214;</code>
      */
     public Builder clearLocalServicesLeadConversation() {
-      bitField5_ = (bitField5_ & ~0x00010000);
+      bitField5_ = (bitField5_ & ~0x00020000);
       localServicesLeadConversation_ = null;
       if (localServicesLeadConversationBuilder_ != null) {
         localServicesLeadConversationBuilder_.dispose();
@@ -42720,7 +42963,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LocalServicesLeadConversation local_services_lead_conversation = 214;</code>
      */
     public com.google.ads.googleads.v26.resources.LocalServicesLeadConversation.Builder getLocalServicesLeadConversationBuilder() {
-      bitField5_ |= 0x00010000;
+      bitField5_ |= 0x00020000;
       onChanged();
       return internalGetLocalServicesLeadConversationFieldBuilder().getBuilder();
     }
@@ -42772,7 +43015,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the liftMeasurementConfig field is set.
      */
     public boolean hasLiftMeasurementConfig() {
-      return ((bitField5_ & 0x00020000) != 0);
+      return ((bitField5_ & 0x00040000) != 0);
     }
     /**
      * <pre>
@@ -42805,7 +43048,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementConfigBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00020000;
+      bitField5_ |= 0x00040000;
       onChanged();
       return this;
     }
@@ -42823,7 +43066,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementConfigBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00020000;
+      bitField5_ |= 0x00040000;
       onChanged();
       return this;
     }
@@ -42836,7 +43079,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLiftMeasurementConfig(com.google.ads.googleads.v26.resources.LiftMeasurementConfig value) {
       if (liftMeasurementConfigBuilder_ == null) {
-        if (((bitField5_ & 0x00020000) != 0) &&
+        if (((bitField5_ & 0x00040000) != 0) &&
           liftMeasurementConfig_ != null &&
           liftMeasurementConfig_ != com.google.ads.googleads.v26.resources.LiftMeasurementConfig.getDefaultInstance()) {
           getLiftMeasurementConfigBuilder().mergeFrom(value);
@@ -42847,7 +43090,7 @@ private static final long serialVersionUID = 0L;
         liftMeasurementConfigBuilder_.mergeFrom(value);
       }
       if (liftMeasurementConfig_ != null) {
-        bitField5_ |= 0x00020000;
+        bitField5_ |= 0x00040000;
         onChanged();
       }
       return this;
@@ -42860,7 +43103,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementConfig lift_measurement_config = 251;</code>
      */
     public Builder clearLiftMeasurementConfig() {
-      bitField5_ = (bitField5_ & ~0x00020000);
+      bitField5_ = (bitField5_ & ~0x00040000);
       liftMeasurementConfig_ = null;
       if (liftMeasurementConfigBuilder_ != null) {
         liftMeasurementConfigBuilder_.dispose();
@@ -42877,7 +43120,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementConfig lift_measurement_config = 251;</code>
      */
     public com.google.ads.googleads.v26.resources.LiftMeasurementConfig.Builder getLiftMeasurementConfigBuilder() {
-      bitField5_ |= 0x00020000;
+      bitField5_ |= 0x00040000;
       onChanged();
       return internalGetLiftMeasurementConfigFieldBuilder().getBuilder();
     }
@@ -42929,7 +43172,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the liftMeasurementAgeRange field is set.
      */
     public boolean hasLiftMeasurementAgeRange() {
-      return ((bitField5_ & 0x00040000) != 0);
+      return ((bitField5_ & 0x00080000) != 0);
     }
     /**
      * <pre>
@@ -42962,7 +43205,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementAgeRangeBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00040000;
+      bitField5_ |= 0x00080000;
       onChanged();
       return this;
     }
@@ -42980,7 +43223,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementAgeRangeBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00040000;
+      bitField5_ |= 0x00080000;
       onChanged();
       return this;
     }
@@ -42993,7 +43236,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLiftMeasurementAgeRange(com.google.ads.googleads.v26.resources.LiftMeasurementAgeRange value) {
       if (liftMeasurementAgeRangeBuilder_ == null) {
-        if (((bitField5_ & 0x00040000) != 0) &&
+        if (((bitField5_ & 0x00080000) != 0) &&
           liftMeasurementAgeRange_ != null &&
           liftMeasurementAgeRange_ != com.google.ads.googleads.v26.resources.LiftMeasurementAgeRange.getDefaultInstance()) {
           getLiftMeasurementAgeRangeBuilder().mergeFrom(value);
@@ -43004,7 +43247,7 @@ private static final long serialVersionUID = 0L;
         liftMeasurementAgeRangeBuilder_.mergeFrom(value);
       }
       if (liftMeasurementAgeRange_ != null) {
-        bitField5_ |= 0x00040000;
+        bitField5_ |= 0x00080000;
         onChanged();
       }
       return this;
@@ -43017,7 +43260,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementAgeRange lift_measurement_age_range = 260;</code>
      */
     public Builder clearLiftMeasurementAgeRange() {
-      bitField5_ = (bitField5_ & ~0x00040000);
+      bitField5_ = (bitField5_ & ~0x00080000);
       liftMeasurementAgeRange_ = null;
       if (liftMeasurementAgeRangeBuilder_ != null) {
         liftMeasurementAgeRangeBuilder_.dispose();
@@ -43034,7 +43277,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementAgeRange lift_measurement_age_range = 260;</code>
      */
     public com.google.ads.googleads.v26.resources.LiftMeasurementAgeRange.Builder getLiftMeasurementAgeRangeBuilder() {
-      bitField5_ |= 0x00040000;
+      bitField5_ |= 0x00080000;
       onChanged();
       return internalGetLiftMeasurementAgeRangeFieldBuilder().getBuilder();
     }
@@ -43086,7 +43329,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the liftMeasurementGender field is set.
      */
     public boolean hasLiftMeasurementGender() {
-      return ((bitField5_ & 0x00080000) != 0);
+      return ((bitField5_ & 0x00100000) != 0);
     }
     /**
      * <pre>
@@ -43119,7 +43362,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementGenderBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00080000;
+      bitField5_ |= 0x00100000;
       onChanged();
       return this;
     }
@@ -43137,7 +43380,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementGenderBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00080000;
+      bitField5_ |= 0x00100000;
       onChanged();
       return this;
     }
@@ -43150,7 +43393,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLiftMeasurementGender(com.google.ads.googleads.v26.resources.LiftMeasurementGender value) {
       if (liftMeasurementGenderBuilder_ == null) {
-        if (((bitField5_ & 0x00080000) != 0) &&
+        if (((bitField5_ & 0x00100000) != 0) &&
           liftMeasurementGender_ != null &&
           liftMeasurementGender_ != com.google.ads.googleads.v26.resources.LiftMeasurementGender.getDefaultInstance()) {
           getLiftMeasurementGenderBuilder().mergeFrom(value);
@@ -43161,7 +43404,7 @@ private static final long serialVersionUID = 0L;
         liftMeasurementGenderBuilder_.mergeFrom(value);
       }
       if (liftMeasurementGender_ != null) {
-        bitField5_ |= 0x00080000;
+        bitField5_ |= 0x00100000;
         onChanged();
       }
       return this;
@@ -43174,7 +43417,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementGender lift_measurement_gender = 261;</code>
      */
     public Builder clearLiftMeasurementGender() {
-      bitField5_ = (bitField5_ & ~0x00080000);
+      bitField5_ = (bitField5_ & ~0x00100000);
       liftMeasurementGender_ = null;
       if (liftMeasurementGenderBuilder_ != null) {
         liftMeasurementGenderBuilder_.dispose();
@@ -43191,7 +43434,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementGender lift_measurement_gender = 261;</code>
      */
     public com.google.ads.googleads.v26.resources.LiftMeasurementGender.Builder getLiftMeasurementGenderBuilder() {
-      bitField5_ |= 0x00080000;
+      bitField5_ |= 0x00100000;
       onChanged();
       return internalGetLiftMeasurementGenderFieldBuilder().getBuilder();
     }
@@ -43243,7 +43486,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the liftMeasurementDevice field is set.
      */
     public boolean hasLiftMeasurementDevice() {
-      return ((bitField5_ & 0x00100000) != 0);
+      return ((bitField5_ & 0x00200000) != 0);
     }
     /**
      * <pre>
@@ -43276,7 +43519,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementDeviceBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00100000;
+      bitField5_ |= 0x00200000;
       onChanged();
       return this;
     }
@@ -43294,7 +43537,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementDeviceBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00100000;
+      bitField5_ |= 0x00200000;
       onChanged();
       return this;
     }
@@ -43307,7 +43550,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLiftMeasurementDevice(com.google.ads.googleads.v26.resources.LiftMeasurementDevice value) {
       if (liftMeasurementDeviceBuilder_ == null) {
-        if (((bitField5_ & 0x00100000) != 0) &&
+        if (((bitField5_ & 0x00200000) != 0) &&
           liftMeasurementDevice_ != null &&
           liftMeasurementDevice_ != com.google.ads.googleads.v26.resources.LiftMeasurementDevice.getDefaultInstance()) {
           getLiftMeasurementDeviceBuilder().mergeFrom(value);
@@ -43318,7 +43561,7 @@ private static final long serialVersionUID = 0L;
         liftMeasurementDeviceBuilder_.mergeFrom(value);
       }
       if (liftMeasurementDevice_ != null) {
-        bitField5_ |= 0x00100000;
+        bitField5_ |= 0x00200000;
         onChanged();
       }
       return this;
@@ -43331,7 +43574,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementDevice lift_measurement_device = 262;</code>
      */
     public Builder clearLiftMeasurementDevice() {
-      bitField5_ = (bitField5_ & ~0x00100000);
+      bitField5_ = (bitField5_ & ~0x00200000);
       liftMeasurementDevice_ = null;
       if (liftMeasurementDeviceBuilder_ != null) {
         liftMeasurementDeviceBuilder_.dispose();
@@ -43348,7 +43591,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementDevice lift_measurement_device = 262;</code>
      */
     public com.google.ads.googleads.v26.resources.LiftMeasurementDevice.Builder getLiftMeasurementDeviceBuilder() {
-      bitField5_ |= 0x00100000;
+      bitField5_ |= 0x00200000;
       onChanged();
       return internalGetLiftMeasurementDeviceFieldBuilder().getBuilder();
     }
@@ -43400,7 +43643,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the liftMeasurementCampaign field is set.
      */
     public boolean hasLiftMeasurementCampaign() {
-      return ((bitField5_ & 0x00200000) != 0);
+      return ((bitField5_ & 0x00400000) != 0);
     }
     /**
      * <pre>
@@ -43433,7 +43676,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementCampaignBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00200000;
+      bitField5_ |= 0x00400000;
       onChanged();
       return this;
     }
@@ -43451,7 +43694,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementCampaignBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00200000;
+      bitField5_ |= 0x00400000;
       onChanged();
       return this;
     }
@@ -43464,7 +43707,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLiftMeasurementCampaign(com.google.ads.googleads.v26.resources.LiftMeasurementCampaign value) {
       if (liftMeasurementCampaignBuilder_ == null) {
-        if (((bitField5_ & 0x00200000) != 0) &&
+        if (((bitField5_ & 0x00400000) != 0) &&
           liftMeasurementCampaign_ != null &&
           liftMeasurementCampaign_ != com.google.ads.googleads.v26.resources.LiftMeasurementCampaign.getDefaultInstance()) {
           getLiftMeasurementCampaignBuilder().mergeFrom(value);
@@ -43475,7 +43718,7 @@ private static final long serialVersionUID = 0L;
         liftMeasurementCampaignBuilder_.mergeFrom(value);
       }
       if (liftMeasurementCampaign_ != null) {
-        bitField5_ |= 0x00200000;
+        bitField5_ |= 0x00400000;
         onChanged();
       }
       return this;
@@ -43488,7 +43731,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementCampaign lift_measurement_campaign = 263;</code>
      */
     public Builder clearLiftMeasurementCampaign() {
-      bitField5_ = (bitField5_ & ~0x00200000);
+      bitField5_ = (bitField5_ & ~0x00400000);
       liftMeasurementCampaign_ = null;
       if (liftMeasurementCampaignBuilder_ != null) {
         liftMeasurementCampaignBuilder_.dispose();
@@ -43505,7 +43748,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementCampaign lift_measurement_campaign = 263;</code>
      */
     public com.google.ads.googleads.v26.resources.LiftMeasurementCampaign.Builder getLiftMeasurementCampaignBuilder() {
-      bitField5_ |= 0x00200000;
+      bitField5_ |= 0x00400000;
       onChanged();
       return internalGetLiftMeasurementCampaignFieldBuilder().getBuilder();
     }
@@ -43557,7 +43800,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the liftMeasurementVideo field is set.
      */
     public boolean hasLiftMeasurementVideo() {
-      return ((bitField5_ & 0x00400000) != 0);
+      return ((bitField5_ & 0x00800000) != 0);
     }
     /**
      * <pre>
@@ -43590,7 +43833,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementVideoBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00400000;
+      bitField5_ |= 0x00800000;
       onChanged();
       return this;
     }
@@ -43608,7 +43851,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementVideoBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00400000;
+      bitField5_ |= 0x00800000;
       onChanged();
       return this;
     }
@@ -43621,7 +43864,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLiftMeasurementVideo(com.google.ads.googleads.v26.resources.LiftMeasurementVideo value) {
       if (liftMeasurementVideoBuilder_ == null) {
-        if (((bitField5_ & 0x00400000) != 0) &&
+        if (((bitField5_ & 0x00800000) != 0) &&
           liftMeasurementVideo_ != null &&
           liftMeasurementVideo_ != com.google.ads.googleads.v26.resources.LiftMeasurementVideo.getDefaultInstance()) {
           getLiftMeasurementVideoBuilder().mergeFrom(value);
@@ -43632,7 +43875,7 @@ private static final long serialVersionUID = 0L;
         liftMeasurementVideoBuilder_.mergeFrom(value);
       }
       if (liftMeasurementVideo_ != null) {
-        bitField5_ |= 0x00400000;
+        bitField5_ |= 0x00800000;
         onChanged();
       }
       return this;
@@ -43645,7 +43888,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementVideo lift_measurement_video = 264;</code>
      */
     public Builder clearLiftMeasurementVideo() {
-      bitField5_ = (bitField5_ & ~0x00400000);
+      bitField5_ = (bitField5_ & ~0x00800000);
       liftMeasurementVideo_ = null;
       if (liftMeasurementVideoBuilder_ != null) {
         liftMeasurementVideoBuilder_.dispose();
@@ -43662,7 +43905,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementVideo lift_measurement_video = 264;</code>
      */
     public com.google.ads.googleads.v26.resources.LiftMeasurementVideo.Builder getLiftMeasurementVideoBuilder() {
-      bitField5_ |= 0x00400000;
+      bitField5_ |= 0x00800000;
       onChanged();
       return internalGetLiftMeasurementVideoFieldBuilder().getBuilder();
     }
@@ -43714,7 +43957,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the liftMeasurementFlight field is set.
      */
     public boolean hasLiftMeasurementFlight() {
-      return ((bitField5_ & 0x00800000) != 0);
+      return ((bitField5_ & 0x01000000) != 0);
     }
     /**
      * <pre>
@@ -43747,7 +43990,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementFlightBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x00800000;
+      bitField5_ |= 0x01000000;
       onChanged();
       return this;
     }
@@ -43765,7 +44008,7 @@ private static final long serialVersionUID = 0L;
       } else {
         liftMeasurementFlightBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x00800000;
+      bitField5_ |= 0x01000000;
       onChanged();
       return this;
     }
@@ -43778,7 +44021,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLiftMeasurementFlight(com.google.ads.googleads.v26.resources.LiftMeasurementFlight value) {
       if (liftMeasurementFlightBuilder_ == null) {
-        if (((bitField5_ & 0x00800000) != 0) &&
+        if (((bitField5_ & 0x01000000) != 0) &&
           liftMeasurementFlight_ != null &&
           liftMeasurementFlight_ != com.google.ads.googleads.v26.resources.LiftMeasurementFlight.getDefaultInstance()) {
           getLiftMeasurementFlightBuilder().mergeFrom(value);
@@ -43789,7 +44032,7 @@ private static final long serialVersionUID = 0L;
         liftMeasurementFlightBuilder_.mergeFrom(value);
       }
       if (liftMeasurementFlight_ != null) {
-        bitField5_ |= 0x00800000;
+        bitField5_ |= 0x01000000;
         onChanged();
       }
       return this;
@@ -43802,7 +44045,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementFlight lift_measurement_flight = 266;</code>
      */
     public Builder clearLiftMeasurementFlight() {
-      bitField5_ = (bitField5_ & ~0x00800000);
+      bitField5_ = (bitField5_ & ~0x01000000);
       liftMeasurementFlight_ = null;
       if (liftMeasurementFlightBuilder_ != null) {
         liftMeasurementFlightBuilder_.dispose();
@@ -43819,7 +44062,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.LiftMeasurementFlight lift_measurement_flight = 266;</code>
      */
     public com.google.ads.googleads.v26.resources.LiftMeasurementFlight.Builder getLiftMeasurementFlightBuilder() {
-      bitField5_ |= 0x00800000;
+      bitField5_ |= 0x01000000;
       onChanged();
       return internalGetLiftMeasurementFlightFieldBuilder().getBuilder();
     }
@@ -43871,7 +44114,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the searchLiftKeywordBundle field is set.
      */
     public boolean hasSearchLiftKeywordBundle() {
-      return ((bitField5_ & 0x01000000) != 0);
+      return ((bitField5_ & 0x02000000) != 0);
     }
     /**
      * <pre>
@@ -43904,7 +44147,7 @@ private static final long serialVersionUID = 0L;
       } else {
         searchLiftKeywordBundleBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x01000000;
+      bitField5_ |= 0x02000000;
       onChanged();
       return this;
     }
@@ -43922,7 +44165,7 @@ private static final long serialVersionUID = 0L;
       } else {
         searchLiftKeywordBundleBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x01000000;
+      bitField5_ |= 0x02000000;
       onChanged();
       return this;
     }
@@ -43935,7 +44178,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSearchLiftKeywordBundle(com.google.ads.googleads.v26.resources.SearchLiftKeywordBundle value) {
       if (searchLiftKeywordBundleBuilder_ == null) {
-        if (((bitField5_ & 0x01000000) != 0) &&
+        if (((bitField5_ & 0x02000000) != 0) &&
           searchLiftKeywordBundle_ != null &&
           searchLiftKeywordBundle_ != com.google.ads.googleads.v26.resources.SearchLiftKeywordBundle.getDefaultInstance()) {
           getSearchLiftKeywordBundleBuilder().mergeFrom(value);
@@ -43946,7 +44189,7 @@ private static final long serialVersionUID = 0L;
         searchLiftKeywordBundleBuilder_.mergeFrom(value);
       }
       if (searchLiftKeywordBundle_ != null) {
-        bitField5_ |= 0x01000000;
+        bitField5_ |= 0x02000000;
         onChanged();
       }
       return this;
@@ -43959,7 +44202,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SearchLiftKeywordBundle search_lift_keyword_bundle = 267;</code>
      */
     public Builder clearSearchLiftKeywordBundle() {
-      bitField5_ = (bitField5_ & ~0x01000000);
+      bitField5_ = (bitField5_ & ~0x02000000);
       searchLiftKeywordBundle_ = null;
       if (searchLiftKeywordBundleBuilder_ != null) {
         searchLiftKeywordBundleBuilder_.dispose();
@@ -43976,7 +44219,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.SearchLiftKeywordBundle search_lift_keyword_bundle = 267;</code>
      */
     public com.google.ads.googleads.v26.resources.SearchLiftKeywordBundle.Builder getSearchLiftKeywordBundleBuilder() {
-      bitField5_ |= 0x01000000;
+      bitField5_ |= 0x02000000;
       onChanged();
       return internalGetSearchLiftKeywordBundleFieldBuilder().getBuilder();
     }
@@ -44028,7 +44271,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the androidPrivacySharedKeyGoogleAdGroup field is set.
      */
     public boolean hasAndroidPrivacySharedKeyGoogleAdGroup() {
-      return ((bitField5_ & 0x02000000) != 0);
+      return ((bitField5_ & 0x04000000) != 0);
     }
     /**
      * <pre>
@@ -44061,7 +44304,7 @@ private static final long serialVersionUID = 0L;
       } else {
         androidPrivacySharedKeyGoogleAdGroupBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x02000000;
+      bitField5_ |= 0x04000000;
       onChanged();
       return this;
     }
@@ -44079,7 +44322,7 @@ private static final long serialVersionUID = 0L;
       } else {
         androidPrivacySharedKeyGoogleAdGroupBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x02000000;
+      bitField5_ |= 0x04000000;
       onChanged();
       return this;
     }
@@ -44092,7 +44335,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeAndroidPrivacySharedKeyGoogleAdGroup(com.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleAdGroup value) {
       if (androidPrivacySharedKeyGoogleAdGroupBuilder_ == null) {
-        if (((bitField5_ & 0x02000000) != 0) &&
+        if (((bitField5_ & 0x04000000) != 0) &&
           androidPrivacySharedKeyGoogleAdGroup_ != null &&
           androidPrivacySharedKeyGoogleAdGroup_ != com.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleAdGroup.getDefaultInstance()) {
           getAndroidPrivacySharedKeyGoogleAdGroupBuilder().mergeFrom(value);
@@ -44103,7 +44346,7 @@ private static final long serialVersionUID = 0L;
         androidPrivacySharedKeyGoogleAdGroupBuilder_.mergeFrom(value);
       }
       if (androidPrivacySharedKeyGoogleAdGroup_ != null) {
-        bitField5_ |= 0x02000000;
+        bitField5_ |= 0x04000000;
         onChanged();
       }
       return this;
@@ -44116,7 +44359,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleAdGroup android_privacy_shared_key_google_ad_group = 217;</code>
      */
     public Builder clearAndroidPrivacySharedKeyGoogleAdGroup() {
-      bitField5_ = (bitField5_ & ~0x02000000);
+      bitField5_ = (bitField5_ & ~0x04000000);
       androidPrivacySharedKeyGoogleAdGroup_ = null;
       if (androidPrivacySharedKeyGoogleAdGroupBuilder_ != null) {
         androidPrivacySharedKeyGoogleAdGroupBuilder_.dispose();
@@ -44133,7 +44376,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleAdGroup android_privacy_shared_key_google_ad_group = 217;</code>
      */
     public com.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleAdGroup.Builder getAndroidPrivacySharedKeyGoogleAdGroupBuilder() {
-      bitField5_ |= 0x02000000;
+      bitField5_ |= 0x04000000;
       onChanged();
       return internalGetAndroidPrivacySharedKeyGoogleAdGroupFieldBuilder().getBuilder();
     }
@@ -44185,7 +44428,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the androidPrivacySharedKeyGoogleCampaign field is set.
      */
     public boolean hasAndroidPrivacySharedKeyGoogleCampaign() {
-      return ((bitField5_ & 0x04000000) != 0);
+      return ((bitField5_ & 0x08000000) != 0);
     }
     /**
      * <pre>
@@ -44218,7 +44461,7 @@ private static final long serialVersionUID = 0L;
       } else {
         androidPrivacySharedKeyGoogleCampaignBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x04000000;
+      bitField5_ |= 0x08000000;
       onChanged();
       return this;
     }
@@ -44236,7 +44479,7 @@ private static final long serialVersionUID = 0L;
       } else {
         androidPrivacySharedKeyGoogleCampaignBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x04000000;
+      bitField5_ |= 0x08000000;
       onChanged();
       return this;
     }
@@ -44249,7 +44492,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeAndroidPrivacySharedKeyGoogleCampaign(com.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleCampaign value) {
       if (androidPrivacySharedKeyGoogleCampaignBuilder_ == null) {
-        if (((bitField5_ & 0x04000000) != 0) &&
+        if (((bitField5_ & 0x08000000) != 0) &&
           androidPrivacySharedKeyGoogleCampaign_ != null &&
           androidPrivacySharedKeyGoogleCampaign_ != com.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleCampaign.getDefaultInstance()) {
           getAndroidPrivacySharedKeyGoogleCampaignBuilder().mergeFrom(value);
@@ -44260,7 +44503,7 @@ private static final long serialVersionUID = 0L;
         androidPrivacySharedKeyGoogleCampaignBuilder_.mergeFrom(value);
       }
       if (androidPrivacySharedKeyGoogleCampaign_ != null) {
-        bitField5_ |= 0x04000000;
+        bitField5_ |= 0x08000000;
         onChanged();
       }
       return this;
@@ -44273,7 +44516,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleCampaign android_privacy_shared_key_google_campaign = 218;</code>
      */
     public Builder clearAndroidPrivacySharedKeyGoogleCampaign() {
-      bitField5_ = (bitField5_ & ~0x04000000);
+      bitField5_ = (bitField5_ & ~0x08000000);
       androidPrivacySharedKeyGoogleCampaign_ = null;
       if (androidPrivacySharedKeyGoogleCampaignBuilder_ != null) {
         androidPrivacySharedKeyGoogleCampaignBuilder_.dispose();
@@ -44290,7 +44533,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleCampaign android_privacy_shared_key_google_campaign = 218;</code>
      */
     public com.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleCampaign.Builder getAndroidPrivacySharedKeyGoogleCampaignBuilder() {
-      bitField5_ |= 0x04000000;
+      bitField5_ |= 0x08000000;
       onChanged();
       return internalGetAndroidPrivacySharedKeyGoogleCampaignFieldBuilder().getBuilder();
     }
@@ -44342,7 +44585,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the androidPrivacySharedKeyGoogleNetworkType field is set.
      */
     public boolean hasAndroidPrivacySharedKeyGoogleNetworkType() {
-      return ((bitField5_ & 0x08000000) != 0);
+      return ((bitField5_ & 0x10000000) != 0);
     }
     /**
      * <pre>
@@ -44375,7 +44618,7 @@ private static final long serialVersionUID = 0L;
       } else {
         androidPrivacySharedKeyGoogleNetworkTypeBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x08000000;
+      bitField5_ |= 0x10000000;
       onChanged();
       return this;
     }
@@ -44393,7 +44636,7 @@ private static final long serialVersionUID = 0L;
       } else {
         androidPrivacySharedKeyGoogleNetworkTypeBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x08000000;
+      bitField5_ |= 0x10000000;
       onChanged();
       return this;
     }
@@ -44406,7 +44649,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeAndroidPrivacySharedKeyGoogleNetworkType(com.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleNetworkType value) {
       if (androidPrivacySharedKeyGoogleNetworkTypeBuilder_ == null) {
-        if (((bitField5_ & 0x08000000) != 0) &&
+        if (((bitField5_ & 0x10000000) != 0) &&
           androidPrivacySharedKeyGoogleNetworkType_ != null &&
           androidPrivacySharedKeyGoogleNetworkType_ != com.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleNetworkType.getDefaultInstance()) {
           getAndroidPrivacySharedKeyGoogleNetworkTypeBuilder().mergeFrom(value);
@@ -44417,7 +44660,7 @@ private static final long serialVersionUID = 0L;
         androidPrivacySharedKeyGoogleNetworkTypeBuilder_.mergeFrom(value);
       }
       if (androidPrivacySharedKeyGoogleNetworkType_ != null) {
-        bitField5_ |= 0x08000000;
+        bitField5_ |= 0x10000000;
         onChanged();
       }
       return this;
@@ -44430,7 +44673,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleNetworkType android_privacy_shared_key_google_network_type = 219;</code>
      */
     public Builder clearAndroidPrivacySharedKeyGoogleNetworkType() {
-      bitField5_ = (bitField5_ & ~0x08000000);
+      bitField5_ = (bitField5_ & ~0x10000000);
       androidPrivacySharedKeyGoogleNetworkType_ = null;
       if (androidPrivacySharedKeyGoogleNetworkTypeBuilder_ != null) {
         androidPrivacySharedKeyGoogleNetworkTypeBuilder_.dispose();
@@ -44447,7 +44690,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleNetworkType android_privacy_shared_key_google_network_type = 219;</code>
      */
     public com.google.ads.googleads.v26.resources.AndroidPrivacySharedKeyGoogleNetworkType.Builder getAndroidPrivacySharedKeyGoogleNetworkTypeBuilder() {
-      bitField5_ |= 0x08000000;
+      bitField5_ |= 0x10000000;
       onChanged();
       return internalGetAndroidPrivacySharedKeyGoogleNetworkTypeFieldBuilder().getBuilder();
     }
@@ -44499,7 +44742,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the youTubeVideoUpload field is set.
      */
     public boolean hasYouTubeVideoUpload() {
-      return ((bitField5_ & 0x10000000) != 0);
+      return ((bitField5_ & 0x20000000) != 0);
     }
     /**
      * <pre>
@@ -44532,7 +44775,7 @@ private static final long serialVersionUID = 0L;
       } else {
         youTubeVideoUploadBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x10000000;
+      bitField5_ |= 0x20000000;
       onChanged();
       return this;
     }
@@ -44550,7 +44793,7 @@ private static final long serialVersionUID = 0L;
       } else {
         youTubeVideoUploadBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x10000000;
+      bitField5_ |= 0x20000000;
       onChanged();
       return this;
     }
@@ -44563,7 +44806,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeYouTubeVideoUpload(com.google.ads.googleads.v26.resources.YouTubeVideoUpload value) {
       if (youTubeVideoUploadBuilder_ == null) {
-        if (((bitField5_ & 0x10000000) != 0) &&
+        if (((bitField5_ & 0x20000000) != 0) &&
           youTubeVideoUpload_ != null &&
           youTubeVideoUpload_ != com.google.ads.googleads.v26.resources.YouTubeVideoUpload.getDefaultInstance()) {
           getYouTubeVideoUploadBuilder().mergeFrom(value);
@@ -44574,7 +44817,7 @@ private static final long serialVersionUID = 0L;
         youTubeVideoUploadBuilder_.mergeFrom(value);
       }
       if (youTubeVideoUpload_ != null) {
-        bitField5_ |= 0x10000000;
+        bitField5_ |= 0x20000000;
         onChanged();
       }
       return this;
@@ -44587,7 +44830,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.YouTubeVideoUpload you_tube_video_upload = 245;</code>
      */
     public Builder clearYouTubeVideoUpload() {
-      bitField5_ = (bitField5_ & ~0x10000000);
+      bitField5_ = (bitField5_ & ~0x20000000);
       youTubeVideoUpload_ = null;
       if (youTubeVideoUploadBuilder_ != null) {
         youTubeVideoUploadBuilder_.dispose();
@@ -44604,7 +44847,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.YouTubeVideoUpload you_tube_video_upload = 245;</code>
      */
     public com.google.ads.googleads.v26.resources.YouTubeVideoUpload.Builder getYouTubeVideoUploadBuilder() {
-      bitField5_ |= 0x10000000;
+      bitField5_ |= 0x20000000;
       onChanged();
       return internalGetYouTubeVideoUploadFieldBuilder().getBuilder();
     }
@@ -44656,7 +44899,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the appliedIncentive field is set.
      */
     public boolean hasAppliedIncentive() {
-      return ((bitField5_ & 0x20000000) != 0);
+      return ((bitField5_ & 0x40000000) != 0);
     }
     /**
      * <pre>
@@ -44689,7 +44932,7 @@ private static final long serialVersionUID = 0L;
       } else {
         appliedIncentiveBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x20000000;
+      bitField5_ |= 0x40000000;
       onChanged();
       return this;
     }
@@ -44707,7 +44950,7 @@ private static final long serialVersionUID = 0L;
       } else {
         appliedIncentiveBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x20000000;
+      bitField5_ |= 0x40000000;
       onChanged();
       return this;
     }
@@ -44720,7 +44963,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeAppliedIncentive(com.google.ads.googleads.v26.resources.AppliedIncentive value) {
       if (appliedIncentiveBuilder_ == null) {
-        if (((bitField5_ & 0x20000000) != 0) &&
+        if (((bitField5_ & 0x40000000) != 0) &&
           appliedIncentive_ != null &&
           appliedIncentive_ != com.google.ads.googleads.v26.resources.AppliedIncentive.getDefaultInstance()) {
           getAppliedIncentiveBuilder().mergeFrom(value);
@@ -44731,7 +44974,7 @@ private static final long serialVersionUID = 0L;
         appliedIncentiveBuilder_.mergeFrom(value);
       }
       if (appliedIncentive_ != null) {
-        bitField5_ |= 0x20000000;
+        bitField5_ |= 0x40000000;
         onChanged();
       }
       return this;
@@ -44744,7 +44987,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.AppliedIncentive applied_incentive = 246;</code>
      */
     public Builder clearAppliedIncentive() {
-      bitField5_ = (bitField5_ & ~0x20000000);
+      bitField5_ = (bitField5_ & ~0x40000000);
       appliedIncentive_ = null;
       if (appliedIncentiveBuilder_ != null) {
         appliedIncentiveBuilder_.dispose();
@@ -44761,7 +45004,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.resources.AppliedIncentive applied_incentive = 246;</code>
      */
     public com.google.ads.googleads.v26.resources.AppliedIncentive.Builder getAppliedIncentiveBuilder() {
-      bitField5_ |= 0x20000000;
+      bitField5_ |= 0x40000000;
       onChanged();
       return internalGetAppliedIncentiveFieldBuilder().getBuilder();
     }
@@ -44813,7 +45056,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the metrics field is set.
      */
     public boolean hasMetrics() {
-      return ((bitField5_ & 0x40000000) != 0);
+      return ((bitField5_ & 0x80000000) != 0);
     }
     /**
      * <pre>
@@ -44846,7 +45089,7 @@ private static final long serialVersionUID = 0L;
       } else {
         metricsBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x40000000;
+      bitField5_ |= 0x80000000;
       onChanged();
       return this;
     }
@@ -44864,7 +45107,7 @@ private static final long serialVersionUID = 0L;
       } else {
         metricsBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x40000000;
+      bitField5_ |= 0x80000000;
       onChanged();
       return this;
     }
@@ -44877,7 +45120,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeMetrics(com.google.ads.googleads.v26.common.Metrics value) {
       if (metricsBuilder_ == null) {
-        if (((bitField5_ & 0x40000000) != 0) &&
+        if (((bitField5_ & 0x80000000) != 0) &&
           metrics_ != null &&
           metrics_ != com.google.ads.googleads.v26.common.Metrics.getDefaultInstance()) {
           getMetricsBuilder().mergeFrom(value);
@@ -44888,7 +45131,7 @@ private static final long serialVersionUID = 0L;
         metricsBuilder_.mergeFrom(value);
       }
       if (metrics_ != null) {
-        bitField5_ |= 0x40000000;
+        bitField5_ |= 0x80000000;
         onChanged();
       }
       return this;
@@ -44901,7 +45144,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.common.Metrics metrics = 4;</code>
      */
     public Builder clearMetrics() {
-      bitField5_ = (bitField5_ & ~0x40000000);
+      bitField5_ = (bitField5_ & ~0x80000000);
       metrics_ = null;
       if (metricsBuilder_ != null) {
         metricsBuilder_.dispose();
@@ -44918,7 +45161,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.common.Metrics metrics = 4;</code>
      */
     public com.google.ads.googleads.v26.common.Metrics.Builder getMetricsBuilder() {
-      bitField5_ |= 0x40000000;
+      bitField5_ |= 0x80000000;
       onChanged();
       return internalGetMetricsFieldBuilder().getBuilder();
     }
@@ -44970,7 +45213,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the segments field is set.
      */
     public boolean hasSegments() {
-      return ((bitField5_ & 0x80000000) != 0);
+      return ((bitField6_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -45003,7 +45246,7 @@ private static final long serialVersionUID = 0L;
       } else {
         segmentsBuilder_.setMessage(value);
       }
-      bitField5_ |= 0x80000000;
+      bitField6_ |= 0x00000001;
       onChanged();
       return this;
     }
@@ -45021,7 +45264,7 @@ private static final long serialVersionUID = 0L;
       } else {
         segmentsBuilder_.setMessage(builderForValue.build());
       }
-      bitField5_ |= 0x80000000;
+      bitField6_ |= 0x00000001;
       onChanged();
       return this;
     }
@@ -45034,7 +45277,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSegments(com.google.ads.googleads.v26.common.Segments value) {
       if (segmentsBuilder_ == null) {
-        if (((bitField5_ & 0x80000000) != 0) &&
+        if (((bitField6_ & 0x00000001) != 0) &&
           segments_ != null &&
           segments_ != com.google.ads.googleads.v26.common.Segments.getDefaultInstance()) {
           getSegmentsBuilder().mergeFrom(value);
@@ -45045,7 +45288,7 @@ private static final long serialVersionUID = 0L;
         segmentsBuilder_.mergeFrom(value);
       }
       if (segments_ != null) {
-        bitField5_ |= 0x80000000;
+        bitField6_ |= 0x00000001;
         onChanged();
       }
       return this;
@@ -45058,7 +45301,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.common.Segments segments = 102;</code>
      */
     public Builder clearSegments() {
-      bitField5_ = (bitField5_ & ~0x80000000);
+      bitField6_ = (bitField6_ & ~0x00000001);
       segments_ = null;
       if (segmentsBuilder_ != null) {
         segmentsBuilder_.dispose();
@@ -45075,7 +45318,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.ads.googleads.v26.common.Segments segments = 102;</code>
      */
     public com.google.ads.googleads.v26.common.Segments.Builder getSegmentsBuilder() {
-      bitField5_ |= 0x80000000;
+      bitField6_ |= 0x00000001;
       onChanged();
       return internalGetSegmentsFieldBuilder().getBuilder();
     }
