@@ -8,6 +8,12 @@ package com.google.ads.googleads.v26.resources;
 /**
  * <pre>
  * A brand lift measurement flight.
+ *
+ * Note: Queries against this resource return an empty stream (`results: []`)
+ * if the customer account is not allowlisted for Lift measurement or has no
+ * enabled or stopped Lift measurement flights. See
+ * https://developers.google.com/google-ads/api/docs/experiments/lift-reporting
+ * for reporting and diagnostic guidance.
  * </pre>
  *
  * Protobuf type {@code google.ads.googleads.v26.resources.LiftMeasurementFlight}
@@ -774,6 +780,12 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * A brand lift measurement flight.
+   *
+   * Note: Queries against this resource return an empty stream (`results: []`)
+   * if the customer account is not allowlisted for Lift measurement or has no
+   * enabled or stopped Lift measurement flights. See
+   * https://developers.google.com/google-ads/api/docs/experiments/lift-reporting
+   * for reporting and diagnostic guidance.
    * </pre>
    *
    * Protobuf type {@code google.ads.googleads.v26.resources.LiftMeasurementFlight}

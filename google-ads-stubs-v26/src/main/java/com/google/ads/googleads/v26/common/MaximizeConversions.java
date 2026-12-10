@@ -54,9 +54,9 @@ private static final long serialVersionUID = 0L;
    * <pre>
    * Maximum bid limit that can be set by the bid strategy.
    * The limit applies to all keywords managed by the strategy.
-   * Mutable for portfolio bidding strategies only. Note that for Google Ads
-   * Search campaigns, bid limits are not supported and are disregarded by the
-   * bidding system.
+   * Mutable for portfolio bidding strategies only.
+   * For Google Ads Search campaigns, the bidding system ignores this field
+   * unless `target_cpa_micros` is set.
    * </pre>
    *
    * <code>int64 cpc_bid_ceiling_micros = 2;</code>
@@ -73,9 +73,9 @@ private static final long serialVersionUID = 0L;
    * <pre>
    * Minimum bid limit that can be set by the bid strategy.
    * The limit applies to all keywords managed by the strategy.
-   * Mutable for portfolio bidding strategies only. Note that for Google Ads
-   * Search campaigns, bid limits are not supported and are disregarded by the
-   * bidding system.
+   * Mutable for portfolio bidding strategies only.
+   * For Google Ads Search campaigns, the bidding system ignores this field
+   * unless `target_cpa_micros` is set.
    * </pre>
    *
    * <code>int64 cpc_bid_floor_micros = 3;</code>
@@ -458,9 +458,9 @@ private static final long serialVersionUID = 0L;
      * <pre>
      * Maximum bid limit that can be set by the bid strategy.
      * The limit applies to all keywords managed by the strategy.
-     * Mutable for portfolio bidding strategies only. Note that for Google Ads
-     * Search campaigns, bid limits are not supported and are disregarded by the
-     * bidding system.
+     * Mutable for portfolio bidding strategies only.
+     * For Google Ads Search campaigns, the bidding system ignores this field
+     * unless `target_cpa_micros` is set.
      * </pre>
      *
      * <code>int64 cpc_bid_ceiling_micros = 2;</code>
@@ -474,9 +474,9 @@ private static final long serialVersionUID = 0L;
      * <pre>
      * Maximum bid limit that can be set by the bid strategy.
      * The limit applies to all keywords managed by the strategy.
-     * Mutable for portfolio bidding strategies only. Note that for Google Ads
-     * Search campaigns, bid limits are not supported and are disregarded by the
-     * bidding system.
+     * Mutable for portfolio bidding strategies only.
+     * For Google Ads Search campaigns, the bidding system ignores this field
+     * unless `target_cpa_micros` is set.
      * </pre>
      *
      * <code>int64 cpc_bid_ceiling_micros = 2;</code>
@@ -494,9 +494,9 @@ private static final long serialVersionUID = 0L;
      * <pre>
      * Maximum bid limit that can be set by the bid strategy.
      * The limit applies to all keywords managed by the strategy.
-     * Mutable for portfolio bidding strategies only. Note that for Google Ads
-     * Search campaigns, bid limits are not supported and are disregarded by the
-     * bidding system.
+     * Mutable for portfolio bidding strategies only.
+     * For Google Ads Search campaigns, the bidding system ignores this field
+     * unless `target_cpa_micros` is set.
      * </pre>
      *
      * <code>int64 cpc_bid_ceiling_micros = 2;</code>
@@ -514,9 +514,9 @@ private static final long serialVersionUID = 0L;
      * <pre>
      * Minimum bid limit that can be set by the bid strategy.
      * The limit applies to all keywords managed by the strategy.
-     * Mutable for portfolio bidding strategies only. Note that for Google Ads
-     * Search campaigns, bid limits are not supported and are disregarded by the
-     * bidding system.
+     * Mutable for portfolio bidding strategies only.
+     * For Google Ads Search campaigns, the bidding system ignores this field
+     * unless `target_cpa_micros` is set.
      * </pre>
      *
      * <code>int64 cpc_bid_floor_micros = 3;</code>
@@ -530,9 +530,9 @@ private static final long serialVersionUID = 0L;
      * <pre>
      * Minimum bid limit that can be set by the bid strategy.
      * The limit applies to all keywords managed by the strategy.
-     * Mutable for portfolio bidding strategies only. Note that for Google Ads
-     * Search campaigns, bid limits are not supported and are disregarded by the
-     * bidding system.
+     * Mutable for portfolio bidding strategies only.
+     * For Google Ads Search campaigns, the bidding system ignores this field
+     * unless `target_cpa_micros` is set.
      * </pre>
      *
      * <code>int64 cpc_bid_floor_micros = 3;</code>
@@ -550,9 +550,9 @@ private static final long serialVersionUID = 0L;
      * <pre>
      * Minimum bid limit that can be set by the bid strategy.
      * The limit applies to all keywords managed by the strategy.
-     * Mutable for portfolio bidding strategies only. Note that for Google Ads
-     * Search campaigns, bid limits are not supported and are disregarded by the
-     * bidding system.
+     * Mutable for portfolio bidding strategies only.
+     * For Google Ads Search campaigns, the bidding system ignores this field
+     * unless `target_cpa_micros` is set.
      * </pre>
      *
      * <code>int64 cpc_bid_floor_micros = 3;</code>
