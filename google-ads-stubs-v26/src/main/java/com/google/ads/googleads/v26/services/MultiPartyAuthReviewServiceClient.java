@@ -203,8 +203,8 @@ public class MultiPartyAuthReviewServiceClient implements BackgroundResource {
    * }</pre>
    *
    * @param customerId Required. The ID of the customer.
-   * @param operations Required. The operations to perform. Currently only one operation is
-   *     supported.
+   * @param operations Required. The operations to perform. There is a limit of 100 operations per
+   *     request.
    * @throws com.google.api.gax.rpc.ApiException if the remote call fails
    */
   public final ResolveMultiPartyAuthReviewResponse resolveMultiPartyAuthReview(

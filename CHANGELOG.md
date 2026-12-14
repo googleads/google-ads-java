@@ -1,3 +1,7 @@
+48.3.0 - 2026-12-09
+-------------------
+- Add support for v26_3 of the Google Ads API.
+
 48.2.1 - 2026-12-02
 -------------------
 - Upgrade JReleaser to 1.27.0.

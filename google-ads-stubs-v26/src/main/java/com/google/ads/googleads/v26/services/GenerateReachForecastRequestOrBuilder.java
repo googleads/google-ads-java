@@ -172,7 +172,7 @@ public interface GenerateReachForecastRequestOrBuilder extends
    * provided.
    *
    * The effective frequency value provided here will also be used as the
-   * minimum effective frequency for the reported reach metrics.
+   * minimum effective frequency for the reported reach metrics in Forecast.
    *
    * This field cannot be combined with the min_effective_frequency field.
    * </pre>
@@ -190,7 +190,7 @@ public interface GenerateReachForecastRequestOrBuilder extends
    * provided.
    *
    * The effective frequency value provided here will also be used as the
-   * minimum effective frequency for the reported reach metrics.
+   * minimum effective frequency for the reported reach metrics in Forecast.
    *
    * This field cannot be combined with the min_effective_frequency field.
    * </pre>
@@ -208,7 +208,7 @@ public interface GenerateReachForecastRequestOrBuilder extends
    * provided.
    *
    * The effective frequency value provided here will also be used as the
-   * minimum effective frequency for the reported reach metrics.
+   * minimum effective frequency for the reported reach metrics in Forecast.
    *
    * This field cannot be combined with the min_effective_frequency field.
    * </pre>

@@ -81,7 +81,8 @@ private static final long serialVersionUID = 0L;
   private volatile java.lang.Object plannableProductCode_ = "";
   /**
    * <pre>
-   * The code associated with the plannable product (for example: DEMAND_GEN).
+   * The code associated with the plannable product (for example:
+   * DEMAND_GEN_MAX_CONVERSIONS).
    * To list all plannable product codes, use
    * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
    * </pre>
@@ -104,7 +105,8 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * The code associated with the plannable product (for example: DEMAND_GEN).
+   * The code associated with the plannable product (for example:
+   * DEMAND_GEN_MAX_CONVERSIONS).
    * To list all plannable product codes, use
    * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
    * </pre>
@@ -650,7 +652,8 @@ private static final long serialVersionUID = 0L;
     private java.lang.Object plannableProductCode_ = "";
     /**
      * <pre>
-     * The code associated with the plannable product (for example: DEMAND_GEN).
+     * The code associated with the plannable product (for example:
+     * DEMAND_GEN_MAX_CONVERSIONS).
      * To list all plannable product codes, use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>
@@ -672,7 +675,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The code associated with the plannable product (for example: DEMAND_GEN).
+     * The code associated with the plannable product (for example:
+     * DEMAND_GEN_MAX_CONVERSIONS).
      * To list all plannable product codes, use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>
@@ -695,7 +699,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The code associated with the plannable product (for example: DEMAND_GEN).
+     * The code associated with the plannable product (for example:
+     * DEMAND_GEN_MAX_CONVERSIONS).
      * To list all plannable product codes, use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>
@@ -714,7 +719,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The code associated with the plannable product (for example: DEMAND_GEN).
+     * The code associated with the plannable product (for example:
+     * DEMAND_GEN_MAX_CONVERSIONS).
      * To list all plannable product codes, use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>
@@ -730,7 +736,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The code associated with the plannable product (for example: DEMAND_GEN).
+     * The code associated with the plannable product (for example:
+     * DEMAND_GEN_MAX_CONVERSIONS).
      * To list all plannable product codes, use
      * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
      * </pre>

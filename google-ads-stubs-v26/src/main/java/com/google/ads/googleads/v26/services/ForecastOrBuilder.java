@@ -204,8 +204,14 @@ public interface ForecastOrBuilder extends
 
   /**
    * <pre>
-   * Number of unique people reached that exactly matches the Targeting
-   * including co-viewers.
+   * Number of unique people reached at least
+   * GenerateReachForecastRequest.min_effective_frequency or
+   * GenerateReachForecastRequest.effective_frequency_limit times that exactly
+   * matches the Targeting including co-viewers.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * on_target_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 on_target_coview_reach = 11;</code>
@@ -214,8 +220,14 @@ public interface ForecastOrBuilder extends
   boolean hasOnTargetCoviewReach();
   /**
    * <pre>
-   * Number of unique people reached that exactly matches the Targeting
-   * including co-viewers.
+   * Number of unique people reached at least
+   * GenerateReachForecastRequest.min_effective_frequency or
+   * GenerateReachForecastRequest.effective_frequency_limit times that exactly
+   * matches the Targeting including co-viewers.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * on_target_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 on_target_coview_reach = 11;</code>
@@ -225,8 +237,15 @@ public interface ForecastOrBuilder extends
 
   /**
    * <pre>
-   * Number of unique people reached including co-viewers. This includes
-   * people that may fall outside the specified Targeting.
+   * Number of unique people reached at least
+   * GenerateReachForecastRequest.min_effective_frequency or
+   * GenerateReachForecastRequest.effective_frequency_limit times including
+   * co-viewers. This includes people that may fall outside the specified
+   * Targeting.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * total_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 total_coview_reach = 12;</code>
@@ -235,8 +254,15 @@ public interface ForecastOrBuilder extends
   boolean hasTotalCoviewReach();
   /**
    * <pre>
-   * Number of unique people reached including co-viewers. This includes
-   * people that may fall outside the specified Targeting.
+   * Number of unique people reached at least
+   * GenerateReachForecastRequest.min_effective_frequency or
+   * GenerateReachForecastRequest.effective_frequency_limit times including
+   * co-viewers. This includes people that may fall outside the specified
+   * Targeting.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * total_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 total_coview_reach = 12;</code>
@@ -291,7 +317,8 @@ public interface ForecastOrBuilder extends
   /**
    * <pre>
    * The number of conversions.
-   * This metric is only available for DEMAND_GEN plannable products.
+   * This metric is only available for DEMAND_GEN_MAX_CONVERSIONS, or for
+   * DEMAND_GEN_MAX_CLICKS when PlannedProduct.conversion_rate is set.
    *
    * See https://support.google.com/google-ads/answer/2375431 for
    * more information on conversions.
@@ -304,7 +331,8 @@ public interface ForecastOrBuilder extends
   /**
    * <pre>
    * The number of conversions.
-   * This metric is only available for DEMAND_GEN plannable products.
+   * This metric is only available for DEMAND_GEN_MAX_CONVERSIONS, or for
+   * DEMAND_GEN_MAX_CLICKS when PlannedProduct.conversion_rate is set.
    *
    * See https://support.google.com/google-ads/answer/2375431 for
    * more information on conversions.

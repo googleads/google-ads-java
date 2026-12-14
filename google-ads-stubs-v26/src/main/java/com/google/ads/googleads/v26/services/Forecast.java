@@ -302,8 +302,14 @@ private static final long serialVersionUID = 0L;
   private long onTargetCoviewReach_ = 0L;
   /**
    * <pre>
-   * Number of unique people reached that exactly matches the Targeting
-   * including co-viewers.
+   * Number of unique people reached at least
+   * GenerateReachForecastRequest.min_effective_frequency or
+   * GenerateReachForecastRequest.effective_frequency_limit times that exactly
+   * matches the Targeting including co-viewers.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * on_target_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 on_target_coview_reach = 11;</code>
@@ -315,8 +321,14 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Number of unique people reached that exactly matches the Targeting
-   * including co-viewers.
+   * Number of unique people reached at least
+   * GenerateReachForecastRequest.min_effective_frequency or
+   * GenerateReachForecastRequest.effective_frequency_limit times that exactly
+   * matches the Targeting including co-viewers.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * on_target_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 on_target_coview_reach = 11;</code>
@@ -331,8 +343,15 @@ private static final long serialVersionUID = 0L;
   private long totalCoviewReach_ = 0L;
   /**
    * <pre>
-   * Number of unique people reached including co-viewers. This includes
-   * people that may fall outside the specified Targeting.
+   * Number of unique people reached at least
+   * GenerateReachForecastRequest.min_effective_frequency or
+   * GenerateReachForecastRequest.effective_frequency_limit times including
+   * co-viewers. This includes people that may fall outside the specified
+   * Targeting.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * total_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 total_coview_reach = 12;</code>
@@ -344,8 +363,15 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Number of unique people reached including co-viewers. This includes
-   * people that may fall outside the specified Targeting.
+   * Number of unique people reached at least
+   * GenerateReachForecastRequest.min_effective_frequency or
+   * GenerateReachForecastRequest.effective_frequency_limit times including
+   * co-viewers. This includes people that may fall outside the specified
+   * Targeting.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * total_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 total_coview_reach = 12;</code>
@@ -421,7 +447,8 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * The number of conversions.
-   * This metric is only available for DEMAND_GEN plannable products.
+   * This metric is only available for DEMAND_GEN_MAX_CONVERSIONS, or for
+   * DEMAND_GEN_MAX_CLICKS when PlannedProduct.conversion_rate is set.
    *
    * See https://support.google.com/google-ads/answer/2375431 for
    * more information on conversions.
@@ -437,7 +464,8 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * The number of conversions.
-   * This metric is only available for DEMAND_GEN plannable products.
+   * This metric is only available for DEMAND_GEN_MAX_CONVERSIONS, or for
+   * DEMAND_GEN_MAX_CLICKS when PlannedProduct.conversion_rate is set.
    *
    * See https://support.google.com/google-ads/answer/2375431 for
    * more information on conversions.
@@ -1957,8 +1985,14 @@ private static final long serialVersionUID = 0L;
     private long onTargetCoviewReach_ ;
     /**
      * <pre>
-     * Number of unique people reached that exactly matches the Targeting
-     * including co-viewers.
+     * Number of unique people reached at least
+     * GenerateReachForecastRequest.min_effective_frequency or
+     * GenerateReachForecastRequest.effective_frequency_limit times that exactly
+     * matches the Targeting including co-viewers.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * on_target_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 on_target_coview_reach = 11;</code>
@@ -1970,8 +2004,14 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Number of unique people reached that exactly matches the Targeting
-     * including co-viewers.
+     * Number of unique people reached at least
+     * GenerateReachForecastRequest.min_effective_frequency or
+     * GenerateReachForecastRequest.effective_frequency_limit times that exactly
+     * matches the Targeting including co-viewers.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * on_target_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 on_target_coview_reach = 11;</code>
@@ -1983,8 +2023,14 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Number of unique people reached that exactly matches the Targeting
-     * including co-viewers.
+     * Number of unique people reached at least
+     * GenerateReachForecastRequest.min_effective_frequency or
+     * GenerateReachForecastRequest.effective_frequency_limit times that exactly
+     * matches the Targeting including co-viewers.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * on_target_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 on_target_coview_reach = 11;</code>
@@ -2000,8 +2046,14 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Number of unique people reached that exactly matches the Targeting
-     * including co-viewers.
+     * Number of unique people reached at least
+     * GenerateReachForecastRequest.min_effective_frequency or
+     * GenerateReachForecastRequest.effective_frequency_limit times that exactly
+     * matches the Targeting including co-viewers.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * on_target_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 on_target_coview_reach = 11;</code>
@@ -2017,8 +2069,15 @@ private static final long serialVersionUID = 0L;
     private long totalCoviewReach_ ;
     /**
      * <pre>
-     * Number of unique people reached including co-viewers. This includes
-     * people that may fall outside the specified Targeting.
+     * Number of unique people reached at least
+     * GenerateReachForecastRequest.min_effective_frequency or
+     * GenerateReachForecastRequest.effective_frequency_limit times including
+     * co-viewers. This includes people that may fall outside the specified
+     * Targeting.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * total_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 total_coview_reach = 12;</code>
@@ -2030,8 +2089,15 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Number of unique people reached including co-viewers. This includes
-     * people that may fall outside the specified Targeting.
+     * Number of unique people reached at least
+     * GenerateReachForecastRequest.min_effective_frequency or
+     * GenerateReachForecastRequest.effective_frequency_limit times including
+     * co-viewers. This includes people that may fall outside the specified
+     * Targeting.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * total_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 total_coview_reach = 12;</code>
@@ -2043,8 +2109,15 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Number of unique people reached including co-viewers. This includes
-     * people that may fall outside the specified Targeting.
+     * Number of unique people reached at least
+     * GenerateReachForecastRequest.min_effective_frequency or
+     * GenerateReachForecastRequest.effective_frequency_limit times including
+     * co-viewers. This includes people that may fall outside the specified
+     * Targeting.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * total_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 total_coview_reach = 12;</code>
@@ -2060,8 +2133,15 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Number of unique people reached including co-viewers. This includes
-     * people that may fall outside the specified Targeting.
+     * Number of unique people reached at least
+     * GenerateReachForecastRequest.min_effective_frequency or
+     * GenerateReachForecastRequest.effective_frequency_limit times including
+     * co-viewers. This includes people that may fall outside the specified
+     * Targeting.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * total_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 total_coview_reach = 12;</code>
@@ -2202,7 +2282,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The number of conversions.
-     * This metric is only available for DEMAND_GEN plannable products.
+     * This metric is only available for DEMAND_GEN_MAX_CONVERSIONS, or for
+     * DEMAND_GEN_MAX_CLICKS when PlannedProduct.conversion_rate is set.
      *
      * See https://support.google.com/google-ads/answer/2375431 for
      * more information on conversions.
@@ -2218,7 +2299,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The number of conversions.
-     * This metric is only available for DEMAND_GEN plannable products.
+     * This metric is only available for DEMAND_GEN_MAX_CONVERSIONS, or for
+     * DEMAND_GEN_MAX_CLICKS when PlannedProduct.conversion_rate is set.
      *
      * See https://support.google.com/google-ads/answer/2375431 for
      * more information on conversions.
@@ -2234,7 +2316,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The number of conversions.
-     * This metric is only available for DEMAND_GEN plannable products.
+     * This metric is only available for DEMAND_GEN_MAX_CONVERSIONS, or for
+     * DEMAND_GEN_MAX_CLICKS when PlannedProduct.conversion_rate is set.
      *
      * See https://support.google.com/google-ads/answer/2375431 for
      * more information on conversions.
@@ -2254,7 +2337,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The number of conversions.
-     * This metric is only available for DEMAND_GEN plannable products.
+     * This metric is only available for DEMAND_GEN_MAX_CONVERSIONS, or for
+     * DEMAND_GEN_MAX_CLICKS when PlannedProduct.conversion_rate is set.
      *
      * See https://support.google.com/google-ads/answer/2375431 for
      * more information on conversions.

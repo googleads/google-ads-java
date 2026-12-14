@@ -3846,6 +3846,33 @@ public interface GoogleAdsRowOrBuilder extends
 
   /**
    * <pre>
+   * The Partner Match user list view referenced in the query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+   * @return Whether the partnerMatchUserListView field is set.
+   */
+  boolean hasPartnerMatchUserListView();
+  /**
+   * <pre>
+   * The Partner Match user list view referenced in the query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+   * @return The partnerMatchUserListView.
+   */
+  com.google.ads.googleads.v26.resources.PartnerMatchUserListView getPartnerMatchUserListView();
+  /**
+   * <pre>
+   * The Partner Match user list view referenced in the query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.resources.PartnerMatchUserListView partner_match_user_list_view = 270;</code>
+   */
+  com.google.ads.googleads.v26.resources.PartnerMatchUserListViewOrBuilder getPartnerMatchUserListViewOrBuilder();
+
+  /**
+   * <pre>
    * The per store view referenced in the query.
    * </pre>
    *

@@ -54,7 +54,9 @@ private static final long serialVersionUID = 0L;
   private volatile java.lang.Object resourceName_ = "";
   /**
    * <pre>
-   * Returned for successful operations.
+   * Returned for successful operations that do not require multi-party
+   * authorization. Not populated when a multi-party authorization review is
+   * required.
    * </pre>
    *
    * <code>string resource_name = 1 [(.google.api.resource_reference) = { ... }</code>
@@ -75,7 +77,9 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Returned for successful operations.
+   * Returned for successful operations that do not require multi-party
+   * authorization. Not populated when a multi-party authorization review is
+   * required.
    * </pre>
    *
    * <code>string resource_name = 1 [(.google.api.resource_reference) = { ... }</code>
@@ -102,7 +106,8 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * The resource name of the multi-party authorization review associated with
-   * this mutate.
+   * this mutate. Populated only when the operation requires multi-party
+   * authorization.
    * </pre>
    *
    * <code>string multi_party_auth_review = 2 [(.google.api.resource_reference) = { ... }</code>
@@ -124,7 +129,8 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * The resource name of the multi-party authorization review associated with
-   * this mutate.
+   * this mutate. Populated only when the operation requires multi-party
+   * authorization.
    * </pre>
    *
    * <code>string multi_party_auth_review = 2 [(.google.api.resource_reference) = { ... }</code>
@@ -470,7 +476,9 @@ private static final long serialVersionUID = 0L;
     private java.lang.Object resourceName_ = "";
     /**
      * <pre>
-     * Returned for successful operations.
+     * Returned for successful operations that do not require multi-party
+     * authorization. Not populated when a multi-party authorization review is
+     * required.
      * </pre>
      *
      * <code>string resource_name = 1 [(.google.api.resource_reference) = { ... }</code>
@@ -490,7 +498,9 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Returned for successful operations.
+     * Returned for successful operations that do not require multi-party
+     * authorization. Not populated when a multi-party authorization review is
+     * required.
      * </pre>
      *
      * <code>string resource_name = 1 [(.google.api.resource_reference) = { ... }</code>
@@ -511,7 +521,9 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Returned for successful operations.
+     * Returned for successful operations that do not require multi-party
+     * authorization. Not populated when a multi-party authorization review is
+     * required.
      * </pre>
      *
      * <code>string resource_name = 1 [(.google.api.resource_reference) = { ... }</code>
@@ -528,7 +540,9 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Returned for successful operations.
+     * Returned for successful operations that do not require multi-party
+     * authorization. Not populated when a multi-party authorization review is
+     * required.
      * </pre>
      *
      * <code>string resource_name = 1 [(.google.api.resource_reference) = { ... }</code>
@@ -542,7 +556,9 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Returned for successful operations.
+     * Returned for successful operations that do not require multi-party
+     * authorization. Not populated when a multi-party authorization review is
+     * required.
      * </pre>
      *
      * <code>string resource_name = 1 [(.google.api.resource_reference) = { ... }</code>
@@ -563,7 +579,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The resource name of the multi-party authorization review associated with
-     * this mutate.
+     * this mutate. Populated only when the operation requires multi-party
+     * authorization.
      * </pre>
      *
      * <code>string multi_party_auth_review = 2 [(.google.api.resource_reference) = { ... }</code>
@@ -584,7 +601,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The resource name of the multi-party authorization review associated with
-     * this mutate.
+     * this mutate. Populated only when the operation requires multi-party
+     * authorization.
      * </pre>
      *
      * <code>string multi_party_auth_review = 2 [(.google.api.resource_reference) = { ... }</code>
@@ -606,7 +624,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The resource name of the multi-party authorization review associated with
-     * this mutate.
+     * this mutate. Populated only when the operation requires multi-party
+     * authorization.
      * </pre>
      *
      * <code>string multi_party_auth_review = 2 [(.google.api.resource_reference) = { ... }</code>
@@ -624,7 +643,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The resource name of the multi-party authorization review associated with
-     * this mutate.
+     * this mutate. Populated only when the operation requires multi-party
+     * authorization.
      * </pre>
      *
      * <code>string multi_party_auth_review = 2 [(.google.api.resource_reference) = { ... }</code>
@@ -639,7 +659,8 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * The resource name of the multi-party authorization review associated with
-     * this mutate.
+     * this mutate. Populated only when the operation requires multi-party
+     * authorization.
      * </pre>
      *
      * <code>string multi_party_auth_review = 2 [(.google.api.resource_reference) = { ... }</code>

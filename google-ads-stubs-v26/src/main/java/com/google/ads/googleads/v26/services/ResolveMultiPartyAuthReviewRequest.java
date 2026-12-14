@@ -102,8 +102,8 @@ private static final long serialVersionUID = 0L;
   private java.util.List<com.google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation> operations_;
   /**
    * <pre>
-   * Required. The operations to perform. Currently only one operation is
-   * supported.
+   * Required. The operations to perform. There is a limit of 100 operations per
+   * request.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -114,8 +114,8 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Required. The operations to perform. Currently only one operation is
-   * supported.
+   * Required. The operations to perform. There is a limit of 100 operations per
+   * request.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -127,8 +127,8 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Required. The operations to perform. Currently only one operation is
-   * supported.
+   * Required. The operations to perform. There is a limit of 100 operations per
+   * request.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -139,8 +139,8 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Required. The operations to perform. Currently only one operation is
-   * supported.
+   * Required. The operations to perform. There is a limit of 100 operations per
+   * request.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -151,8 +151,8 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Required. The operations to perform. Currently only one operation is
-   * supported.
+   * Required. The operations to perform. There is a limit of 100 operations per
+   * request.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -640,8 +640,8 @@ private static final long serialVersionUID = 0L;
 
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -655,8 +655,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -670,8 +670,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -685,8 +685,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -707,8 +707,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -726,8 +726,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -747,8 +747,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -769,8 +769,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -788,8 +788,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -807,8 +807,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -827,8 +827,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -845,8 +845,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -863,8 +863,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -875,8 +875,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -890,8 +890,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -906,8 +906,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -918,8 +918,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -931,8 +931,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Required. The operations to perform. Currently only one operation is
-     * supported.
+     * Required. The operations to perform. There is a limit of 100 operations per
+     * request.
      * </pre>
      *
      * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>

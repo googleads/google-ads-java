@@ -4582,8 +4582,8 @@ public interface MetricsOrBuilder extends
    * <pre>
    * The number of unique users who saw your ad during the requested time
    * period. This metric cannot be aggregated, and can only be requested for
-   * date ranges of 92 days or less. This metric is available for following
-   * campaign types - Display, Video, Discovery and App.
+   * date ranges of 92 days or less. Data is only available for the last 3
+   * years.
    * </pre>
    *
    * <code>optional int64 unique_users = 319;</code>
@@ -4594,8 +4594,8 @@ public interface MetricsOrBuilder extends
    * <pre>
    * The number of unique users who saw your ad during the requested time
    * period. This metric cannot be aggregated, and can only be requested for
-   * date ranges of 92 days or less. This metric is available for following
-   * campaign types - Display, Video, Discovery and App.
+   * date ranges of 92 days or less. Data is only available for the last 3
+   * years.
    * </pre>
    *
    * <code>optional int64 unique_users = 319;</code>
@@ -4607,8 +4607,8 @@ public interface MetricsOrBuilder extends
    * <pre>
    * The average number of times a unique user saw your ad during the requested
    * time period. This metric cannot be aggregated, and can only be requested
-   * for date ranges of 92 days or less. This metric is available for following
-   * campaign types - Display, Video, Discovery and App.
+   * for date ranges of 92 days or less. Data is only available for the last 3
+   * years.
    * </pre>
    *
    * <code>optional double average_impression_frequency_per_user = 320;</code>
@@ -4619,8 +4619,8 @@ public interface MetricsOrBuilder extends
    * <pre>
    * The average number of times a unique user saw your ad during the requested
    * time period. This metric cannot be aggregated, and can only be requested
-   * for date ranges of 92 days or less. This metric is available for following
-   * campaign types - Display, Video, Discovery and App.
+   * for date ranges of 92 days or less. Data is only available for the last 3
+   * years.
    * </pre>
    *
    * <code>optional double average_impression_frequency_per_user = 320;</code>
@@ -5296,9 +5296,10 @@ public interface MetricsOrBuilder extends
 
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad two
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad two or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_two_plus = 393;</code>
@@ -5307,9 +5308,10 @@ public interface MetricsOrBuilder extends
   boolean hasUniqueUsersTwoPlus();
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad two
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad two or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_two_plus = 393;</code>
@@ -5319,9 +5321,10 @@ public interface MetricsOrBuilder extends
 
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad
-   * three or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad three or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_three_plus = 394;</code>
@@ -5330,9 +5333,10 @@ public interface MetricsOrBuilder extends
   boolean hasUniqueUsersThreePlus();
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad
-   * three or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad three or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_three_plus = 394;</code>
@@ -5342,9 +5346,10 @@ public interface MetricsOrBuilder extends
 
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad four
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad four or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_four_plus = 395;</code>
@@ -5353,9 +5358,10 @@ public interface MetricsOrBuilder extends
   boolean hasUniqueUsersFourPlus();
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad four
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad four or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_four_plus = 395;</code>
@@ -5365,9 +5371,10 @@ public interface MetricsOrBuilder extends
 
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad five
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad five or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_five_plus = 396;</code>
@@ -5376,9 +5383,10 @@ public interface MetricsOrBuilder extends
   boolean hasUniqueUsersFivePlus();
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad five
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad five or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_five_plus = 396;</code>
@@ -5388,9 +5396,10 @@ public interface MetricsOrBuilder extends
 
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad six
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad six or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_six_plus = 556;</code>
@@ -5399,9 +5408,10 @@ public interface MetricsOrBuilder extends
   boolean hasUniqueUsersSixPlus();
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad six
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad six or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_six_plus = 556;</code>
@@ -5411,9 +5421,10 @@ public interface MetricsOrBuilder extends
 
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad
-   * seven or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad seven
+   * or more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_seven_plus = 557;</code>
@@ -5422,9 +5433,10 @@ public interface MetricsOrBuilder extends
   boolean hasUniqueUsersSevenPlus();
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad
-   * seven or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad seven
+   * or more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_seven_plus = 557;</code>
@@ -5434,9 +5446,10 @@ public interface MetricsOrBuilder extends
 
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad
-   * eight or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad eight or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_eight_plus = 558;</code>
@@ -5445,9 +5458,10 @@ public interface MetricsOrBuilder extends
   boolean hasUniqueUsersEightPlus();
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad
-   * eight or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad eight or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_eight_plus = 558;</code>
@@ -5457,9 +5471,10 @@ public interface MetricsOrBuilder extends
 
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad nine
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad nine or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_nine_plus = 559;</code>
@@ -5468,9 +5483,10 @@ public interface MetricsOrBuilder extends
   boolean hasUniqueUsersNinePlus();
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad nine
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad nine or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_nine_plus = 559;</code>
@@ -5480,9 +5496,10 @@ public interface MetricsOrBuilder extends
 
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad ten
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad ten or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_ten_plus = 397;</code>
@@ -5491,9 +5508,10 @@ public interface MetricsOrBuilder extends
   boolean hasUniqueUsersTenPlus();
   /**
    * <pre>
-   * This metric counts the unique individuals who were shown your video ad ten
-   * or more times within the selected date range. This metric cannot be
-   * aggregated, and can only be requested for date ranges of 31 days or less.
+   * This metric counts the unique individuals who were shown your ad ten or
+   * more times within the selected date range. This metric cannot be
+   * aggregated, and can only be requested for date ranges of 92 days or less.
+   * Data is only available for the last 3 years.
    * </pre>
    *
    * <code>optional int64 unique_users_ten_plus = 397;</code>
@@ -9467,4 +9485,115 @@ public interface MetricsOrBuilder extends
    * <code>optional .google.ads.googleads.v26.common.ReachMetricInfo unique_users_ten_plus_info = 555;</code>
    */
   com.google.ads.googleads.v26.common.ReachMetricInfoOrBuilder getUniqueUsersTenPlusInfoOrBuilder();
+
+  /**
+   * <pre>
+   * The number of impressions of ads shown to users in Partner Match user
+   * lists. An impression is counted for every Partner Match user list that
+   * contains the user who was shown the ad, so summing this metric across user
+   * lists can count the same impression more than once. This metric is only
+   * available in the `partner_match_user_list_view` report.
+   * </pre>
+   *
+   * <code>optional int64 partner_match_impressions = 567;</code>
+   * @return Whether the partnerMatchImpressions field is set.
+   */
+  boolean hasPartnerMatchImpressions();
+  /**
+   * <pre>
+   * The number of impressions of ads shown to users in Partner Match user
+   * lists. An impression is counted for every Partner Match user list that
+   * contains the user who was shown the ad, so summing this metric across user
+   * lists can count the same impression more than once. This metric is only
+   * available in the `partner_match_user_list_view` report.
+   * </pre>
+   *
+   * <code>optional int64 partner_match_impressions = 567;</code>
+   * @return The partnerMatchImpressions.
+   */
+  long getPartnerMatchImpressions();
+
+  /**
+   * <pre>
+   * The media cost of ads shown to users in Partner Match user lists, in micros
+   * of the customer's currency. The cost is counted for every Partner Match
+   * user list that contains the user who was shown the ad, so summing this
+   * metric across user lists can count the same cost more than once. This
+   * metric is only available in the `partner_match_user_list_view` report.
+   * </pre>
+   *
+   * <code>optional int64 partner_match_cost_micros = 568;</code>
+   * @return Whether the partnerMatchCostMicros field is set.
+   */
+  boolean hasPartnerMatchCostMicros();
+  /**
+   * <pre>
+   * The media cost of ads shown to users in Partner Match user lists, in micros
+   * of the customer's currency. The cost is counted for every Partner Match
+   * user list that contains the user who was shown the ad, so summing this
+   * metric across user lists can count the same cost more than once. This
+   * metric is only available in the `partner_match_user_list_view` report.
+   * </pre>
+   *
+   * <code>optional int64 partner_match_cost_micros = 568;</code>
+   * @return The partnerMatchCostMicros.
+   */
+  long getPartnerMatchCostMicros();
+
+  /**
+   * <pre>
+   * The statistical outcome of a Search Lift study query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.enums.LiftOutcomeEnum.LiftOutcome search_lift_outcome = 569;</code>
+   * @return The enum numeric value on the wire for searchLiftOutcome.
+   */
+  int getSearchLiftOutcomeValue();
+  /**
+   * <pre>
+   * The statistical outcome of a Search Lift study query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.enums.LiftOutcomeEnum.LiftOutcome search_lift_outcome = 569;</code>
+   * @return The searchLiftOutcome.
+   */
+  com.google.ads.googleads.v26.enums.LiftOutcomeEnum.LiftOutcome getSearchLiftOutcome();
+
+  /**
+   * <pre>
+   * The statistical outcome of a Conversion Lift or A/B + Lift study query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.enums.LiftOutcomeEnum.LiftOutcome conversion_lift_outcome = 570;</code>
+   * @return The enum numeric value on the wire for conversionLiftOutcome.
+   */
+  int getConversionLiftOutcomeValue();
+  /**
+   * <pre>
+   * The statistical outcome of a Conversion Lift or A/B + Lift study query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.enums.LiftOutcomeEnum.LiftOutcome conversion_lift_outcome = 570;</code>
+   * @return The conversionLiftOutcome.
+   */
+  com.google.ads.googleads.v26.enums.LiftOutcomeEnum.LiftOutcome getConversionLiftOutcome();
+
+  /**
+   * <pre>
+   * The statistical outcome of a Brand Lift study query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.enums.LiftOutcomeEnum.LiftOutcome brand_lift_outcome = 571;</code>
+   * @return The enum numeric value on the wire for brandLiftOutcome.
+   */
+  int getBrandLiftOutcomeValue();
+  /**
+   * <pre>
+   * The statistical outcome of a Brand Lift study query.
+   * </pre>
+   *
+   * <code>.google.ads.googleads.v26.enums.LiftOutcomeEnum.LiftOutcome brand_lift_outcome = 571;</code>
+   * @return The brandLiftOutcome.
+   */
+  com.google.ads.googleads.v26.enums.LiftOutcomeEnum.LiftOutcome getBrandLiftOutcome();
 }

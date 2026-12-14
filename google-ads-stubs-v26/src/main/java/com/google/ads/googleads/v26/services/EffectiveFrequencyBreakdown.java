@@ -108,8 +108,13 @@ private static final long serialVersionUID = 0L;
   private long effectiveCoviewReach_ = 0L;
   /**
    * <pre>
-   * The number of users (including co-viewing users) reached for the associated
-   * effective_frequency value.
+   * Total number of unique people reached at least effective_frequency times
+   * including co-viewers. This includes people that may fall outside the
+   * specified Targeting.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * effective_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 effective_coview_reach = 4;</code>
@@ -121,8 +126,13 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * The number of users (including co-viewing users) reached for the associated
-   * effective_frequency value.
+   * Total number of unique people reached at least effective_frequency times
+   * including co-viewers. This includes people that may fall outside the
+   * specified Targeting.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * effective_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 effective_coview_reach = 4;</code>
@@ -137,8 +147,12 @@ private static final long serialVersionUID = 0L;
   private long onTargetEffectiveCoviewReach_ = 0L;
   /**
    * <pre>
-   * The number of users (including co-viewing users) reached for the associated
-   * effective_frequency value within the specified plan demographic.
+   * The number of unique people reached at least effective_frequency times that
+   * exactly matches the Targeting including co-viewers.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * on_target_effective_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 on_target_effective_coview_reach = 5;</code>
@@ -150,8 +164,12 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * The number of users (including co-viewing users) reached for the associated
-   * effective_frequency value within the specified plan demographic.
+   * The number of unique people reached at least effective_frequency times that
+   * exactly matches the Targeting including co-viewers.
+   *
+   * Note that a minimum number of unique people must be reached in order for
+   * data to be reported. If the minimum number is not met, the
+   * on_target_effective_coview_reach value will be rounded to 0.
    * </pre>
    *
    * <code>optional int64 on_target_effective_coview_reach = 5;</code>
@@ -735,8 +753,13 @@ private static final long serialVersionUID = 0L;
     private long effectiveCoviewReach_ ;
     /**
      * <pre>
-     * The number of users (including co-viewing users) reached for the associated
-     * effective_frequency value.
+     * Total number of unique people reached at least effective_frequency times
+     * including co-viewers. This includes people that may fall outside the
+     * specified Targeting.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * effective_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 effective_coview_reach = 4;</code>
@@ -748,8 +771,13 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The number of users (including co-viewing users) reached for the associated
-     * effective_frequency value.
+     * Total number of unique people reached at least effective_frequency times
+     * including co-viewers. This includes people that may fall outside the
+     * specified Targeting.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * effective_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 effective_coview_reach = 4;</code>
@@ -761,8 +789,13 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The number of users (including co-viewing users) reached for the associated
-     * effective_frequency value.
+     * Total number of unique people reached at least effective_frequency times
+     * including co-viewers. This includes people that may fall outside the
+     * specified Targeting.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * effective_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 effective_coview_reach = 4;</code>
@@ -778,8 +811,13 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The number of users (including co-viewing users) reached for the associated
-     * effective_frequency value.
+     * Total number of unique people reached at least effective_frequency times
+     * including co-viewers. This includes people that may fall outside the
+     * specified Targeting.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * effective_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 effective_coview_reach = 4;</code>
@@ -795,8 +833,12 @@ private static final long serialVersionUID = 0L;
     private long onTargetEffectiveCoviewReach_ ;
     /**
      * <pre>
-     * The number of users (including co-viewing users) reached for the associated
-     * effective_frequency value within the specified plan demographic.
+     * The number of unique people reached at least effective_frequency times that
+     * exactly matches the Targeting including co-viewers.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * on_target_effective_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 on_target_effective_coview_reach = 5;</code>
@@ -808,8 +850,12 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The number of users (including co-viewing users) reached for the associated
-     * effective_frequency value within the specified plan demographic.
+     * The number of unique people reached at least effective_frequency times that
+     * exactly matches the Targeting including co-viewers.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * on_target_effective_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 on_target_effective_coview_reach = 5;</code>
@@ -821,8 +867,12 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The number of users (including co-viewing users) reached for the associated
-     * effective_frequency value within the specified plan demographic.
+     * The number of unique people reached at least effective_frequency times that
+     * exactly matches the Targeting including co-viewers.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * on_target_effective_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 on_target_effective_coview_reach = 5;</code>
@@ -838,8 +888,12 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The number of users (including co-viewing users) reached for the associated
-     * effective_frequency value within the specified plan demographic.
+     * The number of unique people reached at least effective_frequency times that
+     * exactly matches the Targeting including co-viewers.
+     *
+     * Note that a minimum number of unique people must be reached in order for
+     * data to be reported. If the minimum number is not met, the
+     * on_target_effective_coview_reach value will be rounded to 0.
      * </pre>
      *
      * <code>optional int64 on_target_effective_coview_reach = 5;</code>

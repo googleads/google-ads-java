@@ -8,7 +8,7 @@ package com.google.ads.googleads.v26.common;
 /**
  * <pre>
  * A mapping that can be used by custom parameter tags in a
- * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+ * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
  * </pre>
  *
  * Protobuf type {@code google.ads.googleads.v26.common.CustomParameter}
@@ -348,7 +348,7 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * A mapping that can be used by custom parameter tags in a
-   * `tracking_url_template`, `final_urls`, or `mobile_final_urls`.
+   * `tracking_url_template`, `final_urls`, or `final_mobile_urls`.
    * </pre>
    *
    * Protobuf type {@code google.ads.googleads.v26.common.CustomParameter}

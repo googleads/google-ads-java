@@ -32,8 +32,8 @@ public interface ResolveMultiPartyAuthReviewRequestOrBuilder extends
 
   /**
    * <pre>
-   * Required. The operations to perform. Currently only one operation is
-   * supported.
+   * Required. The operations to perform. There is a limit of 100 operations per
+   * request.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -42,8 +42,8 @@ public interface ResolveMultiPartyAuthReviewRequestOrBuilder extends
       getOperationsList();
   /**
    * <pre>
-   * Required. The operations to perform. Currently only one operation is
-   * supported.
+   * Required. The operations to perform. There is a limit of 100 operations per
+   * request.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -51,8 +51,8 @@ public interface ResolveMultiPartyAuthReviewRequestOrBuilder extends
   com.google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation getOperations(int index);
   /**
    * <pre>
-   * Required. The operations to perform. Currently only one operation is
-   * supported.
+   * Required. The operations to perform. There is a limit of 100 operations per
+   * request.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -60,8 +60,8 @@ public interface ResolveMultiPartyAuthReviewRequestOrBuilder extends
   int getOperationsCount();
   /**
    * <pre>
-   * Required. The operations to perform. Currently only one operation is
-   * supported.
+   * Required. The operations to perform. There is a limit of 100 operations per
+   * request.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>
@@ -70,8 +70,8 @@ public interface ResolveMultiPartyAuthReviewRequestOrBuilder extends
       getOperationsOrBuilderList();
   /**
    * <pre>
-   * Required. The operations to perform. Currently only one operation is
-   * supported.
+   * Required. The operations to perform. There is a limit of 100 operations per
+   * request.
    * </pre>
    *
    * <code>repeated .google.ads.googleads.v26.services.ResolveMultiPartyAuthReviewOperation operations = 2 [(.google.api.field_behavior) = REQUIRED];</code>

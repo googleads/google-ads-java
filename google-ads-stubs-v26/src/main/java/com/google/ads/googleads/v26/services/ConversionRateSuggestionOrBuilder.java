@@ -31,7 +31,8 @@ public interface ConversionRateSuggestionOrBuilder extends
 
   /**
    * <pre>
-   * The code associated with the plannable product (for example: DEMAND_GEN).
+   * The code associated with the plannable product (for example:
+   * DEMAND_GEN_MAX_CONVERSIONS).
    * To list all plannable product codes, use
    * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
    * </pre>
@@ -42,7 +43,8 @@ public interface ConversionRateSuggestionOrBuilder extends
   java.lang.String getPlannableProductCode();
   /**
    * <pre>
-   * The code associated with the plannable product (for example: DEMAND_GEN).
+   * The code associated with the plannable product (for example:
+   * DEMAND_GEN_MAX_CONVERSIONS).
    * To list all plannable product codes, use
    * [ReachPlanService.ListPlannableProducts][google.ads.googleads.v26.services.ReachPlanService.ListPlannableProducts].
    * </pre>

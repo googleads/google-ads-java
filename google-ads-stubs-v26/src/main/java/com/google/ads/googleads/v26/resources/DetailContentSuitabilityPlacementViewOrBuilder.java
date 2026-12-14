@@ -40,8 +40,10 @@ public interface DetailContentSuitabilityPlacementViewOrBuilder extends
 
   /**
    * <pre>
-   * Output only. The display name is URL for websites, YouTube video name for
-   * YouTube videos, and translated mobile app name for mobile apps.
+   * Output only. The human-readable display name of the placement: webpage URL
+   * for websites (for example, `http://www.example.com/page`), video title for
+   * YouTube videos (for example, `My Video Title`), or localized app name for
+   * mobile applications (for example, `Example App`).
    * </pre>
    *
    * <code>string display_name = 2 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
@@ -50,8 +52,10 @@ public interface DetailContentSuitabilityPlacementViewOrBuilder extends
   java.lang.String getDisplayName();
   /**
    * <pre>
-   * Output only. The display name is URL for websites, YouTube video name for
-   * YouTube videos, and translated mobile app name for mobile apps.
+   * Output only. The human-readable display name of the placement: webpage URL
+   * for websites (for example, `http://www.example.com/page`), video title for
+   * YouTube videos (for example, `My Video Title`), or localized app name for
+   * mobile applications (for example, `Example App`).
    * </pre>
    *
    * <code>string display_name = 2 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
@@ -62,8 +66,10 @@ public interface DetailContentSuitabilityPlacementViewOrBuilder extends
 
   /**
    * <pre>
-   * Output only. The automatic placement string at detail level, for example.
-   * website url, mobile application id, or a YouTube video id.
+   * Output only. The detail-level placement identifier: webpage URL for
+   * websites (for example, `http://www.example.com/page`), mobile application
+   * ID for mobile apps (for example, `mobileapp::2-com.example.app`), or
+   * YouTube video ID for YouTube videos (for example, `wtLJPvx7-ys`).
    * </pre>
    *
    * <code>string placement = 3 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
@@ -72,8 +78,10 @@ public interface DetailContentSuitabilityPlacementViewOrBuilder extends
   java.lang.String getPlacement();
   /**
    * <pre>
-   * Output only. The automatic placement string at detail level, for example.
-   * website url, mobile application id, or a YouTube video id.
+   * Output only. The detail-level placement identifier: webpage URL for
+   * websites (for example, `http://www.example.com/page`), mobile application
+   * ID for mobile apps (for example, `mobileapp::2-com.example.app`), or
+   * YouTube video ID for YouTube videos (for example, `wtLJPvx7-ys`).
    * </pre>
    *
    * <code>string placement = 3 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
@@ -84,8 +92,8 @@ public interface DetailContentSuitabilityPlacementViewOrBuilder extends
 
   /**
    * <pre>
-   * Output only. Represents the type of the placement, for example, Website,
-   * YouTubeVideo and MobileApplication.
+   * Output only. The type of the placement, such as `WEBSITE`, `YOUTUBE_VIDEO`,
+   * or `MOBILE_APPLICATION`.
    * </pre>
    *
    * <code>.google.ads.googleads.v26.enums.PlacementTypeEnum.PlacementType placement_type = 4 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
@@ -94,8 +102,8 @@ public interface DetailContentSuitabilityPlacementViewOrBuilder extends
   int getPlacementTypeValue();
   /**
    * <pre>
-   * Output only. Represents the type of the placement, for example, Website,
-   * YouTubeVideo and MobileApplication.
+   * Output only. The type of the placement, such as `WEBSITE`, `YOUTUBE_VIDEO`,
+   * or `MOBILE_APPLICATION`.
    * </pre>
    *
    * <code>.google.ads.googleads.v26.enums.PlacementTypeEnum.PlacementType placement_type = 4 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
@@ -105,8 +113,13 @@ public interface DetailContentSuitabilityPlacementViewOrBuilder extends
 
   /**
    * <pre>
-   * Output only. URL of the placement, for example, website, link to the mobile
-   * application in app store, or a YouTube video URL.
+   * Output only. URL of the placement. This is a historical reporting field and
+   * does not indicate a targeting rule or guarantee that ads will serve on this
+   * URL in the future. Examples: webpage URL for websites (for example,
+   * `http://www.example.com/page`), app store link for mobile apps (for
+   * example, `https://play.google.com/store/apps/details?id=com.example.app`
+   * or `https://itunes.apple.com/us/app/id123456789`), or YouTube video URL
+   * for YouTube videos (for example, `youtube.com/video/wtLJPvx7-ys`).
    * </pre>
    *
    * <code>string target_url = 5 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
@@ -115,8 +128,13 @@ public interface DetailContentSuitabilityPlacementViewOrBuilder extends
   java.lang.String getTargetUrl();
   /**
    * <pre>
-   * Output only. URL of the placement, for example, website, link to the mobile
-   * application in app store, or a YouTube video URL.
+   * Output only. URL of the placement. This is a historical reporting field and
+   * does not indicate a targeting rule or guarantee that ads will serve on this
+   * URL in the future. Examples: webpage URL for websites (for example,
+   * `http://www.example.com/page`), app store link for mobile apps (for
+   * example, `https://play.google.com/store/apps/details?id=com.example.app`
+   * or `https://itunes.apple.com/us/app/id123456789`), or YouTube video URL
+   * for YouTube videos (for example, `youtube.com/video/wtLJPvx7-ys`).
    * </pre>
    *
    * <code>string target_url = 5 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
