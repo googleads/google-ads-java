@@ -35,7 +35,9 @@ import com.google.ads.googleads.v26.services.CampaignGoalConfigOperation;
 import com.google.ads.googleads.v26.services.CampaignGoalConfigServiceClient;
 import com.google.ads.googleads.v26.services.GoalOperation;
 import com.google.ads.googleads.v26.services.GoalServiceClient;
+import com.google.ads.googleads.v26.services.MutateCampaignGoalConfigResult;
 import com.google.ads.googleads.v26.services.MutateCampaignGoalConfigsResponse;
+import com.google.ads.googleads.v26.services.MutateGoalResult;
 import com.google.ads.googleads.v26.services.MutateGoalsResponse;
 import com.google.ads.googleads.v26.utils.ResourceNames;
 import com.google.common.collect.ImmutableList;
@@ -44,12 +46,25 @@ import java.io.IOException;
 
 /**
  * Configures account-level customer lifecycle goals (New Customer Acquisition, Customer Retention,
- * and Loyalty Retention) using GoalService and attaches campaign-level configurations using
- * CampaignGoalConfigService.
+ * and Loyalty Retention) using {@code GoalService} and attaches campaign-level configurations using
+ * {@code CampaignGoalConfigService}.
  *
- * <p>Note: If your account uses cross-account conversion tracking, configure account-level Goal
- * resources in the conversion manager account while keeping CampaignGoalConfig resources in the
- * client advertising account.
+ * <p>Prerequisites:
+ *
+ * <ul>
+ *   <li>An account can have at most one {@link Goal} per lifecycle goal type, and {@code
+ *       GoalService} does not support removing goals. Re-running creation on an account that
+ *       already has a goal of that type fails with {@code GoalError.*_GOAL_ALREADY_EXISTS}; query
+ *       existing goals with {@code GoogleAdsService} and update them instead.
+ *   <li>Pass a Performance Max or Shopping campaign ID when enabling {@code
+ *       --configureRetentionGoal} or {@code --configureLoyaltyGoal}. Loyalty member benefits in
+ *       PLAs are not supported on Search campaigns, and Customer Retention requires Customer Match
+ *       user list eligibility.
+ *   <li>If your account uses cross-account conversion tracking, configure account-level {@link
+ *       Goal} resources in the conversion manager account while keeping {@link CampaignGoalConfig}
+ *       resources in the client advertising account. This example uses a single {@code
+ *       --customerId} for both services.
+ * </ul>
  */
 public class ConfigureCustomerLifecycleGoals {
 
@@ -58,17 +73,29 @@ public class ConfigureCustomerLifecycleGoals {
     @Parameter(names = ArgumentNames.CUSTOMER_ID, required = true)
     private Long customerId;
 
-    @Parameter(names = ArgumentNames.CAMPAIGN_ID, required = true)
+    @Parameter(
+        names = ArgumentNames.CAMPAIGN_ID,
+        required = true,
+        description =
+            "The ID of a supported campaign (for example, Performance Max or Shopping) to attach"
+                + " the lifecycle goal configuration to.")
     private Long campaignId;
 
     @Parameter(
-        names = "--configureRetentionGoal",
-        description = "Also configure a Customer Retention goal and campaign config.")
+        names = ArgumentNames.CONFIGURE_RETENTION_GOAL,
+        arity = 1,
+        description =
+            "A boolean value indicating whether to also configure a Customer Retention goal and"
+                + " campaign config.")
     private boolean configureRetentionGoal = false;
 
     @Parameter(
-        names = "--configureLoyaltyGoal",
-        description = "Also configure a Loyalty Retention goal and campaign config.")
+        names = ArgumentNames.CONFIGURE_LOYALTY_GOAL,
+        arity = 1,
+        description =
+            "A boolean value indicating whether to also configure a Loyalty Retention goal and"
+                + " campaign config (requires a Performance Max or Shopping campaign for PLA"
+                + " benefits).")
     private boolean configureLoyaltyGoal = false;
   }
 
@@ -79,6 +106,9 @@ public class ConfigureCustomerLifecycleGoals {
       // into the code here. See the parameter class definition above for descriptions.
       params.customerId = Long.parseLong("INSERT_CUSTOMER_ID_HERE");
       params.campaignId = Long.parseLong("INSERT_CAMPAIGN_ID_HERE");
+      // Optional: Uncomment to also configure Customer Retention or Loyalty Retention goals.
+      // params.configureRetentionGoal = true;
+      // params.configureLoyaltyGoal = true;
     }
 
     GoogleAdsClient googleAdsClient = null;
@@ -125,6 +155,7 @@ public class ConfigureCustomerLifecycleGoals {
    * @param campaignId the campaign ID to attach the lifecycle goal config to.
    * @param configureRetentionGoal whether to also configure a Customer Retention goal.
    * @param configureLoyaltyGoal whether to also configure a Loyalty Retention goal.
+   * @throws GoogleAdsException if an API request failed with one or more service errors.
    */
   private void runExample(
       GoogleAdsClient googleAdsClient,
@@ -134,6 +165,10 @@ public class ConfigureCustomerLifecycleGoals {
       boolean configureLoyaltyGoal) {
     String campaignResourceName = ResourceNames.campaign(customerId, campaignId);
 
+    // Note: Each helper below creates its own service client and sends a single operation so the
+    // [START]/[END] snippets remain self-contained. In production code, reuse GoalServiceClient
+    // and CampaignGoalConfigServiceClient instances across requests and batch independent
+    // operations into a single mutate call.
     String ncaGoalResourceName = createNcaGoal(googleAdsClient, customerId);
     updateNcaGoal(googleAdsClient, customerId, ncaGoalResourceName);
     createCampaignNcaConfig(
@@ -217,9 +252,10 @@ public class ConfigureCustomerLifecycleGoals {
         googleAdsClient.getLatestVersion().createGoalServiceClient()) {
       MutateGoalsResponse response =
           goalServiceClient.mutateGoals(Long.toString(customerId), ImmutableList.of(operation));
-      System.out.printf(
-          "Updated New Customer Acquisition goal: '%s'.%n",
-          response.getResults(0).getResourceName());
+      for (MutateGoalResult result : response.getResultsList()) {
+        System.out.printf(
+            "Updated New Customer Acquisition goal: '%s'.%n", result.getResourceName());
+      }
     }
   }
   // [END update_nca_goal]
@@ -241,6 +277,7 @@ public class ConfigureCustomerLifecycleGoals {
                     .setValueSettings(
                         CustomerLifecycleOptimizationValueSettings.newBuilder()
                             .setAdditionalValue(50.0)
+                            // High lifetime value must be greater than additionalValue.
                             .setAdditionalHighLifetimeValue(100.0)))
             .build();
 
@@ -311,7 +348,8 @@ public class ConfigureCustomerLifecycleGoals {
                 CampaignNewCustomerAcquisitionGoalSettings.newBuilder()
                     // Set the target option to target both new and existing customers.
                     .setTargetOption(CustomerLifecycleOptimizationMode.TARGET_ALL)
-                    // Optionally override value settings.
+                    // Optionally override value settings. Set only additionalValue so this
+                    // configuration works across all eligible campaign types.
                     .setValueSettingsOverride(
                         CustomerLifecycleOptimizationValueSettings.newBuilder()
                             .setAdditionalValue(60.0)))
@@ -325,8 +363,9 @@ public class ConfigureCustomerLifecycleGoals {
       MutateCampaignGoalConfigsResponse response =
           campaignGoalConfigServiceClient.mutateCampaignGoalConfigs(
               Long.toString(customerId), ImmutableList.of(operation));
-      System.out.printf(
-          "Created campaign NCA goal config: '%s'.%n", response.getResults(0).getResourceName());
+      for (MutateCampaignGoalConfigResult result : response.getResultsList()) {
+        System.out.printf("Created campaign NCA goal config: '%s'.%n", result.getResourceName());
+      }
     }
   }
   // [END create_campaign_nca_config]
@@ -351,7 +390,9 @@ public class ConfigureCustomerLifecycleGoals {
             .setGoal(goalResourceName)
             .setCampaignRetentionSettings(
                 CampaignRetentionGoalSettings.newBuilder()
-                    // To bid only for existing or lapsed customers, set TARGET_SPECIFIC instead.
+                    // Defaults to TARGET_ALL. Setting TARGET_SPECIFIC (retention-only mode)
+                    // requires allowlist access, disallows value overrides, and cannot be combined
+                    // with NCA or Loyalty Retention value configs on the same campaign.
                     .setTargetOption(CustomerLifecycleOptimizationMode.TARGET_ALL))
             .build();
 
@@ -363,9 +404,10 @@ public class ConfigureCustomerLifecycleGoals {
       MutateCampaignGoalConfigsResponse response =
           campaignGoalConfigServiceClient.mutateCampaignGoalConfigs(
               Long.toString(customerId), ImmutableList.of(operation));
-      System.out.printf(
-          "Created campaign retention goal config: '%s'.%n",
-          response.getResults(0).getResourceName());
+      for (MutateCampaignGoalConfigResult result : response.getResultsList()) {
+        System.out.printf(
+            "Created campaign retention goal config: '%s'.%n", result.getResourceName());
+      }
     }
   }
   // [END create_campaign_retention_config]
@@ -391,6 +433,8 @@ public class ConfigureCustomerLifecycleGoals {
             .setCampaignLoyaltyRetentionSettings(
                 CampaignLoyaltyRetentionGoalSettings.newBuilder()
                     // Enable bid adjustments and targeted loyalty benefits in PLAs.
+                    // Note: showTargetedLoyaltyMemberBenefitsInPla is supported for Performance
+                    // Max and Shopping campaigns, not Search campaigns.
                     .setEnableBidAdjustmentsForLoyaltyMembers(true)
                     .setShowTargetedLoyaltyMemberBenefitsInPla(true))
             .build();
@@ -403,9 +447,10 @@ public class ConfigureCustomerLifecycleGoals {
       MutateCampaignGoalConfigsResponse response =
           campaignGoalConfigServiceClient.mutateCampaignGoalConfigs(
               Long.toString(customerId), ImmutableList.of(operation));
-      System.out.printf(
-          "Created campaign loyalty retention goal config: '%s'.%n",
-          response.getResults(0).getResourceName());
+      for (MutateCampaignGoalConfigResult result : response.getResultsList()) {
+        System.out.printf(
+            "Created campaign loyalty retention goal config: '%s'.%n", result.getResourceName());
+      }
     }
   }
   // [END create_campaign_loyalty_retention_config]

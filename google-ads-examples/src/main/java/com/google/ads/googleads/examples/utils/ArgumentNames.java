@@ -40,6 +40,8 @@ public final class ArgumentNames {
   public static final String CAMPAIGN_BUDGET_ID = "--campaignBudgetId";
   public static final String CAMPAIGN_ID = "--campaignId";
   public static final String CAMPAIGN_IDS = "--campaignIds";
+  public static final String CONFIGURE_LOYALTY_GOAL = "--configureLoyaltyGoal";
+  public static final String CONFIGURE_RETENTION_GOAL = "--configureRetentionGoal";
   public static final String CONVERSION_ACTION_ID = "--conversionActionId";
   public static final String CONVERSION_ACTION_IDS = "--conversionActionIds";
   public static final String CONVERSION_CUSTOM_VARIABLE_ID = "--conversionCustomVariableId";
