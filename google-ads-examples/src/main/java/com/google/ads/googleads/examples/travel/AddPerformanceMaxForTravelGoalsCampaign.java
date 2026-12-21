@@ -30,7 +30,6 @@ import com.google.ads.googleads.v26.common.TextAsset;
 import com.google.ads.googleads.v26.enums.AdvertisingChannelTypeEnum.AdvertisingChannelType;
 import com.google.ads.googleads.v26.enums.AssetFieldTypeEnum.AssetFieldType;
 import com.google.ads.googleads.v26.enums.AssetGroupStatusEnum.AssetGroupStatus;
-import com.google.ads.googleads.v26.enums.AssetSetTypeEnum.AssetSetType;
 import com.google.ads.googleads.v26.enums.BudgetDeliveryMethodEnum.BudgetDeliveryMethod;
 import com.google.ads.googleads.v26.enums.CampaignStatusEnum.CampaignStatus;
 import com.google.ads.googleads.v26.enums.HotelAssetSuggestionStatusEnum.HotelAssetSuggestionStatus;
@@ -39,7 +38,6 @@ import com.google.ads.googleads.v26.errors.GoogleAdsException;
 import com.google.ads.googleads.v26.resources.Asset;
 import com.google.ads.googleads.v26.resources.AssetGroup;
 import com.google.ads.googleads.v26.resources.AssetGroupAsset;
-import com.google.ads.googleads.v26.resources.AssetSet;
 import com.google.ads.googleads.v26.resources.AssetSetAsset;
 import com.google.ads.googleads.v26.resources.Campaign;
 import com.google.ads.googleads.v26.resources.CampaignBudget;
@@ -47,23 +45,24 @@ import com.google.ads.googleads.v26.services.AssetGroupAssetOperation;
 import com.google.ads.googleads.v26.services.AssetGroupOperation;
 import com.google.ads.googleads.v26.services.AssetOperation;
 import com.google.ads.googleads.v26.services.AssetSetAssetOperation;
-import com.google.ads.googleads.v26.services.AssetSetOperation;
-import com.google.ads.googleads.v26.services.AssetSetServiceClient;
 import com.google.ads.googleads.v26.services.CampaignBudgetOperation;
 import com.google.ads.googleads.v26.services.CampaignOperation;
+import com.google.ads.googleads.v26.services.GoogleAdsRow;
 import com.google.ads.googleads.v26.services.GoogleAdsServiceClient;
 import com.google.ads.googleads.v26.services.HotelAssetSuggestion;
 import com.google.ads.googleads.v26.services.HotelImageAsset;
 import com.google.ads.googleads.v26.services.HotelTextAsset;
-import com.google.ads.googleads.v26.services.MutateAssetSetsResponse;
 import com.google.ads.googleads.v26.services.MutateGoogleAdsResponse;
 import com.google.ads.googleads.v26.services.MutateOperation;
 import com.google.ads.googleads.v26.services.MutateOperationResponse;
 import com.google.ads.googleads.v26.services.MutateOperationResponse.ResponseCase;
+import com.google.ads.googleads.v26.services.SearchGoogleAdsStreamRequest;
+import com.google.ads.googleads.v26.services.SearchGoogleAdsStreamResponse;
 import com.google.ads.googleads.v26.services.SuggestTravelAssetsRequest;
 import com.google.ads.googleads.v26.services.SuggestTravelAssetsResponse;
 import com.google.ads.googleads.v26.services.TravelAssetSuggestionServiceClient;
 import com.google.ads.googleads.v26.utils.ResourceNames;
+import com.google.api.gax.rpc.ServerStream;
 import com.google.common.collect.ImmutableList;
 import com.google.common.collect.ImmutableMap;
 import com.google.common.io.ByteStreams;
@@ -94,6 +93,8 @@ import org.joda.time.DateTime;
  *   <li>You must have at least one conversion action in the account. For more about conversion
  *       actions, see
  *       https://developers.google.com/google-ads/api/docs/conversions/overview#conversion_actions.
+ *   <li>You must have a Hotel Center account linked to your Google Ads account so an enabled
+ *       HOTEL_PROPERTY asset set is provisioned automatically.
  * </ul>
  *
  * <p>Notes:
@@ -248,15 +249,15 @@ public class AddPerformanceMaxForTravelGoalsCampaign {
         createMultipleTextAssets(
             googleAdsClient, customerId, AssetFieldType.DESCRIPTION, hotelAssetSuggestion);
 
-    // Creates a hotel property asset set, which will be used later to link with a newly created
-    // campaign.
-    String hotelPropertyAssetSetResourceName = createHotelAssetSet(googleAdsClient, customerId);
+    // Retrieves an existing Hotel Center-linked hotel property asset set, which will be used later
+    // to link with a newly created campaign.
+    String hotelPropertyAssetSetResourceName = getHotelAssetSet(googleAdsClient, customerId);
 
-    // Creates a hotel property asset and link it with the previously created hotel property asset
-    // set. This asset will also be linked to an asset group in the later steps. In the real-world
+    // Creates a hotel property asset and links it with the retrieved hotel property asset set.
+    // This asset will also be linked to an asset group in the later steps. In the real-world
     // scenario, you'd need to create many assets for all your hotel properties. We use one hotel
-    // property here for simplicity. Both asset and asset set need to be created before creating a
-    // campaign, so we cannot bundle them with other mutate operations below.
+    // property here for simplicity. The hotel asset must be created before creating a campaign, so
+    // we cannot bundle it with other mutate operations below.
     String hotelPropertyAssetResourceName =
         createHotelAsset(googleAdsClient, customerId, placeId, hotelPropertyAssetSetResourceName);
 
@@ -402,34 +403,55 @@ public class AddPerformanceMaxForTravelGoalsCampaign {
   }
 
   /**
-   * Creates a hotel property asset set.
+   * Retrieves a Hotel Center-linked hotel property asset set.
+   *
+   * <p>HOTEL_PROPERTY asset sets are automatically provisioned when you link a Hotel Center account
+   * to Google Ads; external callers cannot create them via AssetSetService.MutateAssetSets.
    *
    * @param googleAdsClient the Google Ads API client.
    * @param customerId the client customer ID.
-   * @return the created hotel property asset set resource name.
+   * @return the resource name of an enabled, Hotel Center-linked HOTEL_PROPERTY asset set.
    */
-  // [START create_hotel_asset_set]
-  private String createHotelAssetSet(GoogleAdsClient googleAdsClient, long customerId) {
-    // Creates an asset set operation for a hotel property asset set.
-    AssetSetOperation assetSetOperation =
-        AssetSetOperation.newBuilder()
-            .setCreate(
-                AssetSet.newBuilder()
-                    .setName(
-                        "My Hotel propery asset set #" + CodeSampleHelper.getPrintableDateTime())
-                    .setType(AssetSetType.HOTEL_PROPERTY))
-            .build();
-    try (AssetSetServiceClient assetSetServiceClient =
-        googleAdsClient.getLatestVersion().createAssetSetServiceClient()) {
-      MutateAssetSetsResponse mutateAssetSetsResponse =
-          assetSetServiceClient.mutateAssetSets(
-              Long.toString(customerId), ImmutableList.of(assetSetOperation));
-      String assetSetResourceName = mutateAssetSetsResponse.getResults(0).getResourceName();
-      System.out.printf("Created an asset set with resource name: '%s'%n", assetSetResourceName);
-      return assetSetResourceName;
+  // [START get_hotel_asset_set]
+  private String getHotelAssetSet(GoogleAdsClient googleAdsClient, long customerId) {
+    String query =
+        "SELECT asset_set.resource_name, asset_set.hotel_property_data.hotel_center_id "
+            + "FROM asset_set "
+            + "WHERE asset_set.type = 'HOTEL_PROPERTY' AND asset_set.status = 'ENABLED'";
+
+    try (GoogleAdsServiceClient googleAdsServiceClient =
+        googleAdsClient.getLatestVersion().createGoogleAdsServiceClient()) {
+      SearchGoogleAdsStreamRequest request =
+          SearchGoogleAdsStreamRequest.newBuilder()
+              .setCustomerId(Long.toString(customerId))
+              .setQuery(query)
+              .build();
+
+      ServerStream<SearchGoogleAdsStreamResponse> stream =
+          googleAdsServiceClient.searchStreamCallable().call(request);
+
+      for (SearchGoogleAdsStreamResponse response : stream) {
+        for (GoogleAdsRow googleAdsRow : response.getResultsList()) {
+          if (googleAdsRow.getAssetSet().hasHotelPropertyData()
+              && googleAdsRow.getAssetSet().getHotelPropertyData().getHotelCenterId() > 0) {
+            String assetSetResourceName = googleAdsRow.getAssetSet().getResourceName();
+            System.out.printf(
+                "Found a Hotel Center-linked hotel property asset set with resource name: '%s'%n",
+                assetSetResourceName);
+            return assetSetResourceName;
+          }
+        }
+      }
     }
+
+    throw new IllegalStateException(
+        String.format(
+            "No enabled HOTEL_PROPERTY asset set linked to a Hotel Center account was found for"
+                + " customer ID %d. Link a Hotel Center account to Google Ads before creating a"
+                + " Performance Max for travel goals campaign.",
+            customerId));
   }
-  // [END create_hotel_asset_set]
+  // [END get_hotel_asset_set]
 
   /**
    * Creates a hotel property asset using the specified place ID. The place ID must belong to a
