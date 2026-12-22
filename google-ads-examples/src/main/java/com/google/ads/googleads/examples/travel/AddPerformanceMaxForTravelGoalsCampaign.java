@@ -177,6 +177,9 @@ public class AddPerformanceMaxForTravelGoalsCampaign {
                 + " Places database. See https://developers.google.com/places/web-service/place-id"
                 + " to learn more.")
     private String placeId;
+
+    @Parameter(names = ArgumentNames.HOTEL_CENTER_ACCOUNT_ID, required = true)
+    private Long hotelCenterAccountId;
   }
 
   public static void main(String[] args) {
@@ -188,6 +191,7 @@ public class AddPerformanceMaxForTravelGoalsCampaign {
       // into the code here. See the parameter class definition above for descriptions.
       params.customerId = Long.parseLong("INSERT_CUSTOMER_ID_HERE");
       params.placeId = "INSERT_PLACE_ID_HERE";
+      params.hotelCenterAccountId = Long.parseLong("INSERT_HOTEL_CENTER_ACCOUNT_ID_HERE");
     }
 
     GoogleAdsClient googleAdsClient = null;
@@ -204,7 +208,8 @@ public class AddPerformanceMaxForTravelGoalsCampaign {
 
     try {
       new AddPerformanceMaxForTravelGoalsCampaign()
-          .runExample(googleAdsClient, params.customerId, params.placeId);
+          .runExample(
+              googleAdsClient, params.customerId, params.placeId, params.hotelCenterAccountId);
     } catch (GoogleAdsException gae) {
       // GoogleAdsException is the base class for most exceptions thrown by an API request.
       // Instances of this exception have a message and a GoogleAdsFailure that contains a
@@ -227,12 +232,15 @@ public class AddPerformanceMaxForTravelGoalsCampaign {
    * @param googleAdsClient the Google Ads API client.
    * @param customerId the client customer ID.
    * @param placeId the place ID for a hotel property asset.
+   * @param hotelCenterAccountId the Hotel Center account ID linked to the Google Ads account.
    */
-  private void runExample(GoogleAdsClient googleAdsClient, long customerId, String placeId) {
+  private void runExample(
+      GoogleAdsClient googleAdsClient, long customerId, String placeId, long hotelCenterAccountId) {
     // Retrieves an existing Hotel Center-linked hotel property asset set first so missing Hotel
     // Center prerequisites fail fast before creating any assets. This asset set will be used later
     // to link with a newly created campaign.
-    String hotelPropertyAssetSetResourceName = getHotelAssetSet(googleAdsClient, customerId);
+    String hotelPropertyAssetSetResourceName =
+        getHotelAssetSet(googleAdsClient, customerId, hotelCenterAccountId);
 
     // Gets hotel asset suggestion using the TravelAssetSuggestionService.
     HotelAssetSuggestion hotelAssetSuggestion =
@@ -409,7 +417,7 @@ public class AddPerformanceMaxForTravelGoalsCampaign {
   }
 
   /**
-   * Retrieves a Hotel Center-linked hotel property asset set.
+   * Retrieves the Hotel Center-linked hotel property asset set.
    *
    * <p>{@code HOTEL_PROPERTY} asset sets are automatically provisioned when you link a Hotel Center
    * account to Google Ads; external callers cannot create them via {@code
@@ -417,20 +425,24 @@ public class AddPerformanceMaxForTravelGoalsCampaign {
    *
    * @param googleAdsClient the Google Ads API client.
    * @param customerId the client customer ID.
-   * @return the resource name of an enabled, Hotel Center-linked {@code HOTEL_PROPERTY} asset set.
-   * @throws IllegalStateException if no enabled {@code HOTEL_PROPERTY} asset set linked to a Hotel
-   *     Center account is found for the customer.
+   * @param hotelCenterAccountId the Hotel Center account ID linked to the Google Ads account.
+   * @return the resource name of the enabled {@code HOTEL_PROPERTY} asset set linked to the
+   *     specified Hotel Center account.
+   * @throws IllegalStateException if no enabled {@code HOTEL_PROPERTY} asset set linked to the
+   *     specified Hotel Center account is found for the customer.
    */
   // [START get_hotel_asset_set]
-  private String getHotelAssetSet(GoogleAdsClient googleAdsClient, long customerId) {
+  private String getHotelAssetSet(
+      GoogleAdsClient googleAdsClient, long customerId, long hotelCenterAccountId) {
     String query =
-        "SELECT asset_set.resource_name, asset_set.hotel_property_data.hotel_center_id "
-            + "FROM asset_set "
-            + "WHERE asset_set.type = 'HOTEL_PROPERTY' "
-            + "AND asset_set.status = 'ENABLED' "
-            + "AND asset_set.hotel_property_data.hotel_center_id > 0 "
-            + "ORDER BY asset_set.id "
-            + "LIMIT 1";
+        String.format(
+            "SELECT asset_set.resource_name "
+                + "FROM asset_set "
+                + "WHERE asset_set.type = 'HOTEL_PROPERTY' "
+                + "AND asset_set.status = 'ENABLED' "
+                + "AND asset_set.hotel_property_data.hotel_center_id = %d "
+                + "LIMIT 1",
+            hotelCenterAccountId);
 
     try (GoogleAdsServiceClient googleAdsServiceClient =
         googleAdsClient.getLatestVersion().createGoogleAdsServiceClient()) {
@@ -440,21 +452,20 @@ public class AddPerformanceMaxForTravelGoalsCampaign {
       for (GoogleAdsRow googleAdsRow : response.iterateAll()) {
         AssetSet assetSet = googleAdsRow.getAssetSet();
         String assetSetResourceName = assetSet.getResourceName();
-        long hotelCenterId = assetSet.getHotelPropertyData().getHotelCenterId();
         System.out.printf(
             "Found a Hotel Center-linked hotel property asset set with resource name: '%s'"
-                + " (Hotel Center ID: %d).%n",
-            assetSetResourceName, hotelCenterId);
+                + " (Hotel Center account ID: %d).%n",
+            assetSetResourceName, hotelCenterAccountId);
         return assetSetResourceName;
       }
     }
 
     throw new IllegalStateException(
         String.format(
-            "No enabled HOTEL_PROPERTY asset set linked to a Hotel Center account was found for"
-                + " customer ID %d. Link a Hotel Center account to Google Ads before creating a"
-                + " Performance Max for travel goals campaign.",
-            customerId));
+            "No enabled HOTEL_PROPERTY asset set linked to Hotel Center account ID %d was found"
+                + " for customer ID %d. Link Hotel Center account %d to Google Ads before creating"
+                + " a Performance Max for travel goals campaign.",
+            hotelCenterAccountId, customerId, hotelCenterAccountId));
   }
 
   // [END get_hotel_asset_set]
