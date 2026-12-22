@@ -235,22 +235,27 @@ public class AddDemandGenCampaign {
    * @param budgetResourceName the resource name of the budget.
    * @return the campaign budget operation.
    */
+  // [START add_demand_gen_campaign_budget]
   private CampaignBudgetOperation createCampaignBudgetOperation(String budgetResourceName) {
     // Creates the campaign budget.
     CampaignBudget budget =
         CampaignBudget.newBuilder()
+            // Sets a temporary ID in the budget's resource name so it can be referenced
+            // by the campaign in later steps.
             .setResourceName(budgetResourceName)
             .setName("Demand Gen campaign budget #" + System.currentTimeMillis())
             .setDeliveryMethod(BudgetDeliveryMethod.STANDARD)
-            // A budget of 50,000,000 micros (50 USD) is created.
+            // The budget period already defaults to DAILY.
             .setAmountMicros(50_000_000L)
-            // An explicit budget must be shared.
-            .setExplicitlyShared(true)
+            // A Demand Gen campaign cannot use a shared campaign budget.
+            .setExplicitlyShared(false)
             .build();
 
     // Creates the operation.
     return CampaignBudgetOperation.newBuilder().setCreate(budget).build();
   }
+
+  // [END add_demand_gen_campaign_budget]
 
   /**
    * Creates a new Demand Gen campaign operation.
